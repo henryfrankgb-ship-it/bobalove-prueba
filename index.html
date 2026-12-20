@@ -3379,7 +3379,7 @@ var mideBarra=(()=>{const tb=document.querySelector(".topbar"),r=document.docume
   </div>
 </dialog>
 
-<script src="productos-info.js?v=mxw7998y"></script>
+<script src="productos-info.js?v=mxw7hs0t"></script>
 <script>/* datos legales del pie (vienen de NEGOCIO en productos.js); si faltan, no se muestran; el Libro solo aparece si NEGOCIO.libro tiene enlace */
 (()=>{const N=typeof NEGOCIO==="object"?NEGOCIO:{};
  document.querySelectorAll("[data-si]").forEach(el=>{if(!N[el.dataset.si])el.remove()});
@@ -4102,7 +4102,7 @@ function acomoda(){t.style.setProperty("--ty","0px");var r=t.getBoundingClientRe
 <script>/* LAPTOP · el botón Contáctanos va en el MEDIO del lado derecho solo mientras se ve el inicio; al bajar vuelve abajo a la derecha (Henry, 23/11/2026) */(function(){
 if(!matchMedia("(min-width:761px)").matches)return;var f=document.getElementById("redesFab"),ini=document.getElementById("inicio");if(!f||!ini)return;
 function m(){var on=scrollY<200&&document.documentElement.dataset.vista!=="cat";f.classList.toggle("fab-medio",on);
- if(on){var cw=document.querySelectorAll(".hero .cup-wrap,#inicio .cup-wrap,.cups .vas");var t=1e9,b=-1e9;cw.forEach(function(e){var r=e.getBoundingClientRect();if(r.width&&r.height){t=Math.min(t,r.top);b=Math.max(b,r.bottom)}});
+ if(on){var cw=document.querySelectorAll(".hero .cup-wrap,#inicio .cup-wrap,.cups .vas");var t=1e9,b=-1e9;cw.forEach(function(e){var w=e.closest(".cup-wrap")||e,s1=w.style.scale,t1=w.style.translate;w.style.scale="none";w.style.translate="none";var r=e.getBoundingClientRect();w.style.scale=s1;w.style.translate=t1;if(r.width&&r.height){t=Math.min(t,r.top);b=Math.max(b,r.bottom)}});
   if(b>t)f.style.setProperty("--fab-y",Math.round((t+b)/2)+"px")}}
 addEventListener("scroll",m,{passive:true});addEventListener("resize",m);addEventListener("load",m);m();setTimeout(m,400);
 })();</script>
@@ -4330,13 +4330,16 @@ var LW=0;function ponLuces(){var tb=document.querySelector(".topbar");if(!tb)ret
  for(var k=1;k<nb;k++){var pt=p.getPointAtLength(L*k/nb),c="c"+(k%3+1);svg.insertAdjacentHTML("beforeend",'<g class="bombi"><rect x="'+(pt.x-2.5)+'" y="'+(pt.y-1)+'" width="5" height="5" rx="1" fill="#2a1838"/><ellipse class="'+c+'" cx="'+pt.x+'" cy="'+(pt.y+9)+'" rx="4.2" ry="6.5"/></g>')}}
 /* ubica el reno según lo que tiene alrededor (logo y vasitos en el celular, vasitos en la laptop) */
 var SH=0;function ubica(){if(!CONT)return;var rn=CONT.querySelector(".nav-reno");if(!rn)return;
- var cwp=CONT.querySelector(".cup-wrap"),C2=cwp?cwp.getBoundingClientRect():null,P=rn.offsetParent?rn.offsetParent.getBoundingClientRect():CONT.getBoundingClientRect(),s=rn.style,w;if(!C2)return;
+ var cwp=CONT.querySelector(".cup-wrap");if(cwp&&!CEL){cwp.style.scale="none";cwp.style.translate="none"}var C2=cwp?cwp.getBoundingClientRect():null,P=rn.offsetParent?rn.offsetParent.getBoundingClientRect():CONT.getBoundingClientRect(),s=rn.style,w;if(!C2)return;
  if(CEL){w=124;s.setProperty("--rw",w+"px");s.setProperty("--rx",Math.round(C2.left-P.left+C2.width/2-w/2)+"px");s.setProperty("--ry",Math.round(C2.bottom-P.top-w*1.25-2)+"px");return}
  /* laptop: corre los vasitos a la derecha (sin tocar el botón Contáctanos) y sienta al reno en el hueco que queda junto al título */
- var vs=cwp.querySelectorAll(".vas"),l0=1e9,r0=-1e9;vs.forEach(function(v){var x=C2.left-SH+v.offsetLeft;l0=Math.min(l0,x);r0=Math.max(r0,x+v.offsetWidth)});
- var TY=parseFloat(String(cwp.style.translate||"0 0").split(" ")[1])||0,fb=document.querySelector(".rf-btn"),fl=fb?fb.getBoundingClientRect().left:innerWidth;SH=Math.max(0,Math.min(90,Math.round(fl-28-r0)));/* laptop: vasitos 84 px más abajo para que los gorros no toquen las luces (Henry 20/12/2026) */cwp.style.translate=SH+"px 84px";
- var h1=CONT.querySelector("h1"),hr=h1?h1.getBoundingClientRect().right:l0-160,gap=l0+SH-hr;w=Math.round(Math.max(112,Math.min(150,gap-6)));
- s.setProperty("--rw",w+"px");s.setProperty("--rx",Math.round(hr+(gap-w)/2+6-P.left)+"px");s.setProperty("--ry",Math.round(C2.bottom-TY-P.top-w*1.25)+"px")}
+ var vs=cwp.querySelectorAll(".vas"),l0=1e9,r0=-1e9;vs.forEach(function(v){var x=C2.left+v.offsetLeft;l0=Math.min(l0,x);r0=Math.max(r0,x+v.offsetWidth)});
+ var TY=0,fb=document.querySelector(".rf-btn"),fl=fb?fb.getBoundingClientRect().left:innerWidth;SH=Math.max(0,Math.min(90,Math.round(fl-28-r0)));/* laptop (Henry 20/12/2026): los 2 vasitos NO tocan las luces de arriba ni las letras de abajo en ningún momento del salto: se achican lo justo anclados por los pies (los gorros suben ~12 % del alto al saltar) */
+ var Hc=C2.height,top0=C2.top-.12*Hc,bot0=C2.top+1.008*Hc,lu=document.querySelector(".nav-luces"),At=(lu?lu.getBoundingClientRect().bottom:C2.top)+12,hc=document.getElementById("heroChips"),Ab=hc&&hc.getBoundingClientRect().height?hc.getBoundingClientRect().top-12:bot0,
+  K=Math.min(1,(Ab-At)/(bot0-top0)),nb=Math.min(bot0,Ab);if(nb-K*(bot0-top0)<At)nb=At+K*(bot0-top0);
+ cwp.style.transformOrigin="50% "+Math.round(bot0-C2.top)+"px";cwp.style.scale=K.toFixed(3);cwp.style.translate=SH+"px "+Math.round(nb-bot0)+"px";
+ var h1=CONT.querySelector("h1"),hr=h1?h1.getBoundingClientRect().right:l0-160,cxw=C2.left+C2.width/2,gap=cxw+(l0-cxw)*K+SH-hr;w=Math.round(Math.max(112,Math.min(150,gap-30)));
+ s.setProperty("--rw",w+"px");s.setProperty("--rx",Math.round(hr+(gap-w)/2-P.left)+"px");s.setProperty("--ry",Math.round(C2.bottom-TY-P.top-w*1.25)+"px")}
 /* gorros: cuando los vasitos brindan (fiesta 60–78 %) el gorro se ladea hacia afuera para que no choquen; va sincronizado con la animación del vasito */
 var GA=[];function sincGorros(){if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;document.querySelectorAll(".vas").forEach(function(v,i){var f=v.getAnimations().filter(function(a){return /^fiesta/.test(a.animationName)})[0];if(!f)return;var d=f.effect.getTiming().duration,sg=v.classList.contains("v1")?-1:1;
  v.querySelectorAll(".nav-gorro").forEach(function(g,j){var k=i*4+j*2;if(!GA[k]){var b=parseFloat(getComputedStyle(g).rotate)||0,R=function(x){return(b+sg*x)+"deg"},K=function(o,r,sx,sy){return{offset:o,rotate:R(r),transform:"scale("+sx+","+sy+")"}};
