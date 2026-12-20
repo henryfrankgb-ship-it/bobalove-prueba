@@ -2977,36 +2977,19 @@ footer a.foot-priv{color:inherit;text-decoration:underline;text-underline-offset
 .nav-nieve,.nav-reno,.nav-luces{display:none}
 /* paleta: acento = el color que NO es la portada; dorado = mango de la marca */
 html[data-navc]{--tq:#d62839;--tqA:#e83a4b;--tqB:#c81d30;--tqD:#a8182c;--tqL:#ff9aa5;--g:#17603a;--g2:#2e9c5d}
-/* ELEGIDA por la jefa (Henry 20/12/2026): opción 3 Lila Boba Love navideño: portada lila de la marca; rojo en lo que se toca y verde pino de segundo color. Celular sin cambios; laptop con el MISMO lila profundo del celular */
-@media (min-width:761px){html[data-navc="C"]:not([data-navf="2"]):root body #inicio{background:radial-gradient(ellipse at 62% 30%,#8a5bc4 0%,#5a2f94 52%,#2a1838 100%)!important}}
-/* OPCIONES-FONDO-LAPTOP inicio css (Henry 20/12/2026): 1 lila profundo (actual) · 2 fondo original de bobaloveperu.com · 3 degradado lila claro arriba → profundo abajo */
-@media (min-width:761px){html[data-navc="C"][data-navf="3"]:root body #inicio{background:linear-gradient(180deg,#f1e6fc 0,#d3b6f3 170px,#8a5bc4 330px,#5a2f94 420px,#2a1838 100%)!important}}
-.op-panel-f,.op-dot-f{display:none}
-@media (min-width:761px){
- html.op-on-f .op-dot-f{display:grid;position:fixed;left:18px;bottom:70px;z-index:2100;width:52px;height:52px;place-items:center;border:3px solid #fff;border-radius:50%;background:linear-gradient(115deg,#ffe066,#ffd23f 45%,#ffab3d);color:#2a1838;font:900 1.35rem/1 var(--body);box-shadow:0 8px 22px -6px rgba(0,0,0,.5);cursor:pointer}
- html.op-on-f.op-abierto-f .op-panel-f{display:block;position:fixed;left:18px;bottom:132px;z-index:2100;width:320px;padding:14px;border-radius:20px;background:#fff;color:#2a1838;border:2px solid #2a1838;box-shadow:6px 6px 0 #6d3fa8,0 20px 40px -12px rgba(0,0,0,.45)}
- .op-panel-f h4{margin:0 0 8px;font:900 1rem/1.2 var(--body)}
- .op-panel-f p{margin:10px 0 6px;font:800 .68rem/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#6d3fa8}
- .op-panel-f .op-g{display:grid;gap:6px}
- .op-panel-f button{display:flex;align-items:center;gap:8px;width:100%;padding:9px 10px;border:2px solid #e3cffa;border-radius:12px;background:#f7f1fd;color:#2a1838;font:700 .84rem/1.2 var(--body);text-align:left;cursor:pointer}
- .op-panel-f button b{display:grid;place-items:center;width:24px;height:24px;flex:none;border-radius:50%;background:#e3cffa;font-size:.76rem}
- .op-panel-f button i{display:block;font:500 .72rem/1.3 var(--body);font-style:normal;opacity:.8}
- .op-panel-f button[aria-pressed="true"]{background:#2a1838;color:#fff;border-color:#2a1838}
- .op-panel-f button[aria-pressed="true"] b{background:#ffd23f;color:#2a1838}
- .op-panel-f small{display:block;margin-top:10px;font:500 .72rem/1.35 var(--body);color:#6b5a77}
-}
-/* OPCIONES-FONDO-LAPTOP fin css */
+/* ELEGIDA por la jefa (Henry 20/12/2026): opción 3 Lila Boba Love navideño: portada lila de la marca; rojo en lo que se toca y verde pino de segundo color. Celular sin cambios; laptop con el MISMO lila profundo del celular (fondo 1, confirmado por Henry 20/12/2026) */
+@media (min-width:761px){html[data-navc="C"]:root body #inicio{background:radial-gradient(ellipse at 62% 30%,#8a5bc4 0%,#5a2f94 52%,#2a1838 100%)!important}}
 html[data-navc="C"]{--sec:#d62839;--sec2:#9e1426;--sec3:#ff6b78;--b1:#ff3b4d;--b2:#ffd23f;--b3:#fff1c4}
 /* laptop: sin las perlas oscuras sueltas de la portada (Henry 20/12/2026) */
 /* laptop: sobre el lila profundo, letras claras (como en modo oscuro) y burbujas/corazones claros, sin bolas oscuras, en modo claro y oscuro */
 @media (min-width:761px){
- html[data-navc="C"]:not([data-navf="2"]):root body #inicio{--ink:#f3eaf8;--muted:#cdbfd8;--taro:#c7a3ee;--taro-deep:#d9c0f5;--pink:#ffd9ef;color:#f3eaf8}
- html[data-navc="C"]:not([data-navf="2"]):root body #inicio .shop{color:#fff!important}
- html[data-navc="C"]:not([data-navf="2"]):root body #inicio .bub{background:rgba(255,255,255,.5)!important}
- html[data-navc="C"]:not([data-navf="2"]):root body #heroChips .hc-est{color:#ffd23f!important}
- html[data-navc="C"]:not([data-navf="2"]):root body #heroChips .hc-sub{color:#ece6f2!important}
- html[data-navc="C"]:not([data-navf="2"]):root body #heroChips li,html[data-navc="C"]:not([data-navf="2"]):root body #heroChips li span,html[data-navc="C"]:not([data-navf="2"]):root body #heroChips a,html[data-navc="C"]:not([data-navf="2"]):root body #heroChips a *{color:#ece6f2!important}
- html[data-navc="C"]:not([data-navf="2"]):root body #heroChips .hc-est{color:#ffd23f!important}
+ html[data-navc="C"]:root body #inicio{--ink:#f3eaf8;--muted:#cdbfd8;--taro:#c7a3ee;--taro-deep:#d9c0f5;--pink:#ffd9ef;color:#f3eaf8}
+ html[data-navc="C"]:root body #inicio .shop{color:#fff!important}
+ html[data-navc="C"]:root body #inicio .bub{background:rgba(255,255,255,.5)!important}
+ html[data-navc="C"]:root body #heroChips .hc-est{color:#ffd23f!important}
+ html[data-navc="C"]:root body #heroChips .hc-sub{color:#ece6f2!important}
+ html[data-navc="C"]:root body #heroChips li,html[data-navc="C"]:root body #heroChips li span,html[data-navc="C"]:root body #heroChips a,html[data-navc="C"]:root body #heroChips a *{color:#ece6f2!important}
+ html[data-navc="C"]:root body #heroChips .hc-est{color:#ffd23f!important}
 }
 @media (min-width:761px){html[data-navc]:root body #inicio .hero-fx .rb.perla{display:none!important}}
 /* PORTADA · celular (fondo oscuro intenso) */
@@ -3396,7 +3379,7 @@ var mideBarra=(()=>{const tb=document.querySelector(".topbar"),r=document.docume
   </div>
 </dialog>
 
-<script src="productos-info.js?v=mxw7lt9m"></script>
+<script src="productos-info.js?v=mxw7w59y"></script>
 <script>/* datos legales del pie (vienen de NEGOCIO en productos.js); si faltan, no se muestran; el Libro solo aparece si NEGOCIO.libro tiene enlace */
 (()=>{const N=typeof NEGOCIO==="object"?NEGOCIO:{};
  document.querySelectorAll("[data-si]").forEach(el=>{if(!N[el.dataset.si])el.remove()});
@@ -4311,9 +4294,9 @@ function ponHero(){var h=CEL?document.querySelector(".m-hero"):document.getEleme
 function fuegos(){if(matchMedia("(prefers-reduced-motion:reduce)").matches||!CONT||CONT.querySelector(".nav-fuegos"))return;
  var cv=document.createElement("canvas");cv.className="nav-fuegos";cv.setAttribute("aria-hidden","true");CONT.insertBefore(cv,CONT.firstChild);
  var cx=cv.getContext("2d"),W=0,Hh=0,DPR=Math.min(2,devicePixelRatio||1),ps=[],rk=[],corre=false,visible=true,pend=false,
-  claro=false,cl=function(){return !CEL&&R.dataset.navf==="2"&&!matchMedia("(prefers-color-scheme:dark)").matches},
+  claro=false,
   PAL=[];
- function pal(){var L=cl()?["#e01e37","#f2b705","#8a4fd1","#ff4f7b","#d62839"]:["#ff3b4d","#ffd23f","#ffffff","#4fd88a","#ff8ac2"];return L[Math.floor(Math.random()*L.length)]}
+ function pal(){var L=["#ff3b4d","#ffd23f","#ffffff","#4fd88a","#ff8ac2"];return L[Math.floor(Math.random()*L.length)]}
  function mide(){var r=CONT.getBoundingClientRect();W=r.width;Hh=Math.min(r.height,CEL?r.height:innerHeight);cv.style.height=Hh+"px";cv.width=Math.round(W*DPR);cv.height=Math.round(Hh*DPR);cx.setTransform(DPR,0,0,DPR,0,0)}
  mide();addEventListener("resize",mide);
  function A(a,b){return a+Math.random()*(b-a)}
@@ -4322,11 +4305,11 @@ function fuegos(){if(matchMedia("(prefers-reduced-motion:reduce)").matches||!CON
   if(t<.45){for(k=0;k<n;k++){a=Math.random()*6.283;v=A(1.2,CEL?5.6:7.6);ps.push({x:r.x,y:r.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,d:A(.008,.013),c:k%3?c1:c2,g:.04,w:2.8})}}
   else if(t<.75){for(k=0;k<n;k++){a=k/n*6.283;v=CEL?4.8:6.4;ps.push({x:r.x,y:r.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v*.92,l:1,d:.011,c:c1,g:.03,w:3})}
    for(k=0;k<24;k++){a=Math.random()*6.283;v=A(.4,1.6);ps.push({x:r.x,y:r.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,d:.02,c:c2,g:.03,w:2})}}
-  else{var dor=cl()?"#e0a100":"#ffd23f";for(k=0;k<n;k++){a=Math.random()*6.283;v=A(1,CEL?4.6:6.2);ps.push({x:r.x,y:r.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,d:A(.005,.008),c:dor,g:.045,w:2.2,s:1})}}
-  ps.push({x:r.x,y:r.y,vx:0,vy:0,l:1,d:.08,c:cl()?"#fff8d0":"#ffffff",g:0,w:0,f:1})}
- function paso(){cx.clearRect(0,0,W,Hh);cx.globalCompositeOperation=cl()?"source-over":"lighter";cx.lineCap="round";
+  else{var dor=claro?"#e0a100":"#ffd23f";for(k=0;k<n;k++){a=Math.random()*6.283;v=A(1,CEL?4.6:6.2);ps.push({x:r.x,y:r.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,d:A(.005,.008),c:dor,g:.045,w:2.2,s:1})}}
+  ps.push({x:r.x,y:r.y,vx:0,vy:0,l:1,d:.08,c:claro?"#fff8d0":"#ffffff",g:0,w:0,f:1})}
+ function paso(){cx.clearRect(0,0,W,Hh);cx.globalCompositeOperation=claro?"source-over":"lighter";cx.lineCap="round";
   for(var i=rk.length-1;i>=0;i--){var r=rk[i],ox=r.x,oy=r.y;r.x+=r.vx;r.y+=r.vy;r.vy+=.09;cx.strokeStyle=r.c;cx.globalAlpha=.9;cx.lineWidth=2.4;cx.beginPath();cx.moveTo(ox,oy+6);cx.lineTo(r.x,r.y);cx.stroke();
-   if(Math.random()<.6)ps.push({x:r.x,y:r.y,vx:A(-.4,.4),vy:A(.5,1.4),l:.7,d:.05,c:cl()?"#f2b705":"#ffe8a3",g:.02,w:1.4});
+   if(Math.random()<.6)ps.push({x:r.x,y:r.y,vx:A(-.4,.4),vy:A(.5,1.4),l:.7,d:.05,c:claro?"#f2b705":"#ffe8a3",g:.02,w:1.4});
    if(r.vy>=-1.2||r.y<=r.ty){estalla(r);rk.splice(i,1)}}
   for(var j=ps.length-1;j>=0;j--){var p=ps[j];if(p.f){cx.globalAlpha=p.l*.55;var gr=cx.createRadialGradient(p.x,p.y,0,p.x,p.y,CEL?80:120);gr.addColorStop(0,p.c);gr.addColorStop(1,"rgba(255,255,255,0)");cx.fillStyle=gr;cx.fillRect(p.x-120,p.y-120,240,240);p.l-=p.d;if(p.l<=0)ps.splice(j,1);continue}
    var px=p.x,py=p.y;p.vx*=.982;p.vy=p.vy*.982+p.g;p.x+=p.vx;p.y+=p.vy;p.l-=p.d;if(p.l<=0){ps.splice(j,1);continue}
@@ -4352,7 +4335,7 @@ var SH=0;function ubica(){if(!CONT)return;var rn=CONT.querySelector(".nav-reno")
  /* laptop: corre los vasitos a la derecha (sin tocar el botón Contáctanos) y sienta al reno en el hueco que queda junto al título */
  var vs=cwp.querySelectorAll(".vas"),l0=1e9,r0=-1e9;vs.forEach(function(v){var x=C2.left+v.offsetLeft;l0=Math.min(l0,x);r0=Math.max(r0,x+v.offsetWidth)});
  var TY=0,fb=document.querySelector(".rf-btn"),fl=fb?fb.getBoundingClientRect().left:innerWidth;SH=Math.max(0,Math.min(90,Math.round(fl-28-r0)));/* laptop (Henry 20/12/2026): los 2 vasitos NO tocan las luces de arriba ni las letras de abajo en ningún momento del salto: se achican lo justo anclados por los pies (los gorros suben ~12 % del alto al saltar) */
- var Hc=C2.height,top0=C2.top-.12*Hc,bot0=C2.top+1.008*Hc,lu=document.querySelector(".nav-luces"),At=(lu?lu.getBoundingClientRect().bottom:C2.top)+12,hc=document.getElementById("heroChips"),Ab=hc&&hc.getBoundingClientRect().height?hc.getBoundingClientRect().top-12:bot0,
+ var Hc=C2.height,top0=C2.top-.12*Hc,bot0=C2.top+1.008*Hc,lb=0;document.querySelectorAll(".nav-luces svg *").forEach(function(e){var r=e.getBoundingClientRect();if(r.width)lb=Math.max(lb,r.bottom)});var At=(lb||C2.top)+8,li=document.querySelector("#heroChips li"),Ab=li&&li.getBoundingClientRect().height?li.getBoundingClientRect().top-8:bot0,
   K=Math.min(1,(Ab-At)/(bot0-top0)),nb=Math.min(bot0,Ab);if(nb-K*(bot0-top0)<At)nb=At+K*(bot0-top0);
  cwp.style.transformOrigin="50% "+Math.round(bot0-C2.top)+"px";cwp.style.scale=K.toFixed(3);cwp.style.translate=SH+"px "+Math.round(nb-bot0)+"px";
  var h1=CONT.querySelector("h1"),hr=h1?h1.getBoundingClientRect().right:l0-160,cxw=C2.left+C2.width/2,gap=cxw+(l0-cxw)*K+SH-hr;w=Math.round(Math.max(112,Math.min(150,gap-30)));
@@ -4370,18 +4353,6 @@ var GA=[];function sincGorros(){if(matchMedia("(prefers-reduced-motion:reduce)")
 (function pestanea(){var r=document.querySelector(".nav-reno");if(r){r.classList.add("parpadea");setTimeout(function(){r.classList.remove("parpadea");if(Math.random()<.25)setTimeout(function(){r.classList.add("parpadea");setTimeout(function(){r.classList.remove("parpadea")},130)},180)},140)}setTimeout(pestanea,1800+Math.random()*3200)})();
 function aplica(){R.dataset.navc=st.c;setTimeout(fuegos,0);R.dataset.navv=st.v;R.dataset.navn=st.d.indexOf("n")>-1?"1":"0";R.dataset.navl=st.d.indexOf("l")>-1?"1":"0";R.dataset.navr=st.r;
  ponVasitos();if(!ponHero()){setTimeout(aplica,250);return}ubica()}
-/* OPCIONES-FONDO-LAPTOP script (Henry 20/12/2026): panel ✦ solo en laptop para elegir el fondo */
-R.dataset.navf=({"1":"1","2":"2","3":"3"})[q.get("navf")]||"1";
-if(!CEL){R.classList.add("op-on-f");
-var dotf=document.createElement("button");dotf.type="button";dotf.className="op-dot-f";dotf.setAttribute("aria-label","Opciones para elegir");dotf.textContent="✦";
-var pnf=document.createElement("div");pnf.className="op-panel-f";pnf.setAttribute("role","dialog");pnf.setAttribute("aria-label","Opciones para elegir");
-pnf.innerHTML='<h4>Opciones para elegir</h4><p>Fondo de la laptop</p><div class="op-g"><button type="button" data-f="1"><b>1</b><span>Lila profundo<i>El de la Navidad, igual al celular (actual)</i></span></button><button type="button" data-f="2"><b>2</b><span>Fondo original<i>El de bobaloveperu.com</i></span></button><button type="button" data-f="3"><b>3</b><span>Lila claro a profundo<i>Claro arriba y profundo abajo</i></span></button></div><small>Toca una opción y la web cambia. Este panel no aparece en la web publicada.</small>';
-document.body.appendChild(pnf);document.body.appendChild(dotf);
-var marcaf=function(){pnf.querySelectorAll("[data-f]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.f===R.dataset.navf)})};marcaf();
-var abf=true;try{abf=sessionStorage.getItem("op-abierto-f")!=="0"}catch(e){}R.classList.toggle("op-abierto-f",abf);
-dotf.onclick=function(){abf=!R.classList.contains("op-abierto-f");R.classList.toggle("op-abierto-f",abf);try{sessionStorage.setItem("op-abierto-f",abf?"1":"0")}catch(e){}};
-pnf.addEventListener("click",function(e){var b=e.target.closest("button");if(!b||!b.dataset.f)return;R.dataset.navf=b.dataset.f;marcaf();var u=new URLSearchParams(location.search);u.set("navf",b.dataset.f);history.replaceState(null,"",location.pathname+"?"+u.toString());scrollTo({top:0,behavior:"smooth"})})}
-/* OPCIONES-FONDO-LAPTOP fin script */
 aplica();addEventListener("resize",ubica);addEventListener("load",ubica);setInterval(ubica,1500);setInterval(sincGorros,700);sincGorros();
 })();</script>
 <!-- OPCIONES-NAVIDAD fin -->
