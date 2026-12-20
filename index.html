@@ -2990,6 +2990,12 @@ footer a.foot-priv{color:inherit;text-decoration:underline;text-underline-offset
  html[data-navc="C"]:root body #inicio{background:radial-gradient(ellipse at 62% 22%,#f2fff7 0%,#b6eac6 38%,#3aa86a 100%)!important}
  html[data-navc="D"]:root body #inicio{background:radial-gradient(ellipse at 62% 22%,#f4f6ff 0%,#c0ccfb 38%,#5a6fc2 100%)!important}
  html[data-navr="1"] body .nav-reno{left:calc(50% - 40px);top:190px;width:115px}
+}
+/* laptop y tablet en MODO OSCURO: colores intensos como en el celular (con fondo claro, las letras blancas no se leían; captura de Henry 20/12/2026) */
+@media (min-width:761px) and (prefers-color-scheme:dark){
+ html[data-navc="B"]:root body #inicio{background:radial-gradient(ellipse at 62% 30%,#e8475a 0%,#a8182c 50%,#3d0712 100%)!important}
+ html[data-navc="C"]:root body #inicio{background:radial-gradient(ellipse at 62% 30%,#3f9e68 0%,#17603a 52%,#06210f 100%)!important}
+ html[data-navc="D"]:root body #inicio{background:radial-gradient(ellipse at 62% 30%,#5d72c4 0%,#24306b 52%,#0a0f2e 100%)!important}
  html[data-navn="1"] body .nav-nieve i{background:#fff;box-shadow:0 0 3px rgba(109,63,168,.55)}
 }
 /* VASITOS: gorro de Papá Noel o astas de reno (se mueven con el vasito) */
@@ -3314,7 +3320,7 @@ var mideBarra=(()=>{const tb=document.querySelector(".topbar"),r=document.docume
   </div>
 </dialog>
 
-<script src="productos-info.js?v=mxw0mu7j"></script>
+<script src="productos-info.js?v=mxw0tku4"></script>
 <script>/* datos legales del pie (vienen de NEGOCIO en productos.js); si faltan, no se muestran; el Libro solo aparece si NEGOCIO.libro tiene enlace */
 (()=>{const N=typeof NEGOCIO==="object"?NEGOCIO:{};
  document.querySelectorAll("[data-si]").forEach(el=>{if(!N[el.dataset.si])el.remove()});
