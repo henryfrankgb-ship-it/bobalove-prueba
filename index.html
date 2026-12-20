@@ -2977,6 +2977,34 @@ footer a.foot-priv{color:inherit;text-decoration:underline;text-underline-offset
 .nav-nieve,.nav-reno,.nav-luces{display:none}
 /* paleta: acento = el color que NO es la portada; dorado = mango de la marca */
 html[data-navc="A"]{--sec:#d62839;--sec2:#9e1426;--sec3:#ff6b78;--b1:#ff3b4d;--b2:#ffd23f;--b3:#fff1c4}
+html[data-navc]{--tq:#d62839;--tqA:#e83a4b;--tqB:#c81d30;--tqD:#a8182c;--tqL:#ff9aa5;--g:#17603a;--g2:#2e9c5d}
+/* OPCIÓN 2 · Rojo navideño: fondo rojo y lo que era rojo pasa a verde pino */
+html[data-navc="B"]{--b1:#3fdc7c;--b2:#ffd23f;--b3:#fff1c4;--sec:#2e9c5d;--sec2:#17603a;--sec3:#6fd395;--tq:#17603a;--tqA:#2e9c5d;--tqB:#17603a;--tqD:#0b3d22;--tqL:#7fd39c;--g:#d62839;--g2:#d62839}
+/* OPCIÓN 3 · Lila Boba Love navideño (sugerencia): portada lila de la marca; rojo en lo que se toca y verde pino de segundo color */
+html[data-navc="C"]{--sec:#d62839;--sec2:#9e1426;--sec3:#ff6b78;--b1:#ff3b4d;--b2:#ffd23f;--b3:#fff1c4}
+@media (max-width:760px){html[data-navc="B"]:root body .m-hero{background:radial-gradient(circle at 50% 40%,#e6505e 0%,#b01c2e 52%,#4a0610 100%)!important}}
+@media (min-width:761px){html[data-navc="B"]:root body #inicio{background:radial-gradient(ellipse at 62% 22%,#fff6f6 0%,#f7c3c8 38%,#cf2a3c 100%)!important}}
+@media (min-width:761px) and (prefers-color-scheme:dark){html[data-navc="B"]:root body #inicio{background:radial-gradient(ellipse at 62% 30%,#e6505e 0%,#b01c2e 52%,#4a0610 100%)!important}}
+/* laptop: sin las perlas oscuras sueltas de la portada (Henry 20/12/2026) */
+@media (min-width:761px){html[data-navc]:root body #inicio .hero-fx .rb.perla{display:none!important}}
+/* PANEL ✦ (celular, tablet y laptop) · OPCIONES-NAVIDAD-PANEL */
+.op-panel-m,.op-dot-m{display:none}
+html.op-on-m .op-dot-m{display:grid;position:fixed;left:14px;bottom:calc(118px + env(safe-area-inset-bottom,0px));z-index:2100;width:52px;height:52px;place-items:center;border:3px solid #fff;border-radius:50%;background:linear-gradient(115deg,#ffe066,#ffd23f 45%,#ffab3d);color:#2a1838;font:900 1.35rem/1 var(--body);box-shadow:0 8px 22px -6px rgba(0,0,0,.5);cursor:pointer}
+html.op-on-m.op-abierto-m .op-panel-m{display:block;position:fixed;left:12px;right:12px;bottom:calc(178px + env(safe-area-inset-bottom,0px));z-index:2100;max-height:60vh;overflow:auto;padding:14px;border-radius:20px;background:#fff;color:#2a1838;border:2px solid #2a1838;box-shadow:6px 6px 0 #6d3fa8,0 20px 40px -12px rgba(0,0,0,.45)}
+@media (min-width:761px){
+ html.op-on-m .op-dot-m{left:18px;bottom:70px}
+ html.op-on-m.op-abierto-m .op-panel-m{right:auto;width:330px;left:18px;bottom:132px;max-height:calc(100vh - 170px)}
+}
+.op-panel-m h4{margin:0 0 8px;font:900 1rem/1.2 var(--body)}
+.op-panel-m p{margin:10px 0 6px;font:800 .68rem/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#6d3fa8}
+.op-panel-m .op-g{display:grid;gap:6px}
+.op-panel-m button{display:flex;align-items:center;gap:8px;width:100%;padding:9px 10px;border:2px solid #e3cffa;border-radius:12px;background:#f7f1fd;color:#2a1838;font:700 .84rem/1.2 var(--body);text-align:left;cursor:pointer}
+.op-panel-m button b{display:grid;place-items:center;width:24px;height:24px;flex:none;border-radius:50%;background:#e3cffa;font-size:.76rem}
+.op-panel-m button i{display:block;font:500 .72rem/1.3 var(--body);font-style:normal;opacity:.8}
+.op-panel-m button[aria-pressed="true"]{background:#2a1838;color:#fff;border-color:#2a1838}
+.op-panel-m button[aria-pressed="true"] b{background:#ffd23f;color:#2a1838}
+.op-panel-m small{display:block;margin-top:10px;font:500 .72rem/1.35 var(--body);color:#6b5a77}
+/* OPCIONES-NAVIDAD-PANEL fin css */
 /* PORTADA · celular (fondo oscuro intenso) */
 @media (max-width:760px){
  html[data-navc="A"]:root body .m-hero{background:radial-gradient(circle at 50% 40%,#3f9e68 0%,#17603a 52%,#06210f 100%)!important}
@@ -3028,43 +3056,43 @@ html[data-navr="1"] body .nav-reno{display:block;position:absolute;left:var(--rx
 .nav-reno .rn-nariz{animation:navNariz 2.2s ease-in-out infinite}
 .nav-reno .rn-cora{opacity:0;transform-box:view-box;transform-origin:61px 26px;animation:navCora 6s ease-out infinite}
 /* BOTONES navideños (Henry 20/12/2026): Contáctanos rojo con ícono blanco (laptop y celular); laptop: Inicio/Carta/Videos/Visítanos blancos con letra lila y el activo rojo */
-html:root[data-navc] body .redes-fab:not(.nv-x) .rf-btn.rf-btn{background:linear-gradient(145deg,#e83a4b,#c81d30)!important;color:#fff!important;border-color:#fff!important}
-html:root[data-navc] body .redes-fab:not(.nv-x) .rf-btn.rf-btn::after{background:#d62839!important}
+html:root[data-navc] body .redes-fab:not(.nv-x) .rf-btn.rf-btn{background:linear-gradient(145deg,var(--tqA),var(--tqB))!important;color:#fff!important;border-color:#fff!important}
+html:root[data-navc] body .redes-fab:not(.nv-x) .rf-btn.rf-btn::after{background:var(--tq)!important}
 @media (min-width:761px){
  html:root[data-navc] body nav[aria-label="Secciones"] a:not(.on){background:#fff!important;color:#5a2f94!important;box-shadow:0 0 0 1.5px #e3cffa inset}
- html:root[data-navc] body nav[aria-label="Secciones"] a:not(.on):hover{background:#fff1f2!important;color:#c81d30!important}
- html:root[data-navc] body nav[aria-label="Secciones"] a.on{background:#d62839!important;color:#fff!important}
+ html:root[data-navc] body nav[aria-label="Secciones"] a:not(.on):hover{background:#fff1f2!important;color:var(--tqB)!important}
+ html:root[data-navc] body nav[aria-label="Secciones"] a.on{background:var(--tq)!important;color:#fff!important}
 }
 /* "¡LLÉVAME!" rojo con letra blanca y RAYA DEL PIE rojo → blanco → verde (Henry 20/12/2026) */
-html:root[data-navc] body .fig-vaso .fv-glob{background:#d62839!important;color:#fff!important}
-html:root[data-navc] body footer .foot-der::before{background:linear-gradient(90deg,#d62839,#fff 50%,#2e9c5d)!important}
-@media (min-width:761px){html:root[data-navc] body footer .foot-der{border-image:linear-gradient(#d62839,#fff 50%,#2e9c5d) 1!important}}
+html:root[data-navc] body .fig-vaso .fv-glob{background:var(--tq)!important;color:#fff!important}
+html:root[data-navc] body footer .foot-der::before{background:linear-gradient(90deg,var(--tq),#fff 50%,var(--g2))!important}
+@media (min-width:761px){html:root[data-navc] body footer .foot-der{border-image:linear-gradient(var(--tq),#fff 50%,var(--g2)) 1!important}}
 /* TEMPORADA · mango → rojo en lo que se toca (Henry 20/12/2026): flechas de la carta, "Cómo llegar", "← Volver", flecha del buscador; el mango se queda como dorado en la franja, títulos sticker y estrellas */
 @media (min-width:761px){
- html:root[data-navc] body .fila-b{background:radial-gradient(circle at 32% 26%,#ff9aa5 0,#e8283b 40%,#a8182c 100%)!important;color:#fff!important;box-shadow:0 10px 22px -6px rgba(90,10,25,.55),inset 0 -5px 8px rgba(110,0,20,.35)!important}
- html:root[data-navc] body .fila-b:hover{box-shadow:0 14px 26px -6px rgba(90,10,25,.6),0 0 0 6px rgba(214,40,57,.35)!important}
+ html:root[data-navc] body .fila-b{background:radial-gradient(circle at 32% 26%,var(--tqL) 0,var(--tqA) 40%,var(--tqD) 100%)!important;color:#fff!important;box-shadow:0 10px 22px -6px rgba(90,10,25,.55),inset 0 -5px 8px rgba(110,0,20,.35)!important}
+ html:root[data-navc] body .fila-b:hover{box-shadow:0 14px 26px -6px rgba(90,10,25,.6),0 0 0 6px color-mix(in srgb,var(--tq) 35%,transparent)!important}
 }
-html:root[data-navc] body .chip-dir b,html:root[data-navc] body .chip-dir:hover b,html:root[data-navc] body .chip-dir:focus-visible b{background:#d62839!important;color:#fff!important}
-html:root[data-navc] body .m-ubi .m-btn{background:#d62839!important;color:#fff!important;box-shadow:0 10px 20px -12px rgba(214,40,57,.6)!important}
-html[data-vista="cat"][data-navc]:root body #menu .cv-back,html[data-vista="cat"][data-navc]:root body .cv-back{background:#d62839!important;color:#fff!important;border-color:#fff!important;box-shadow:3px 3px 0 #17603a!important}
+html:root[data-navc] body .chip-dir b,html:root[data-navc] body .chip-dir:hover b,html:root[data-navc] body .chip-dir:focus-visible b{background:var(--tq)!important;color:#fff!important}
+html:root[data-navc] body .m-ubi .m-btn{background:var(--tq)!important;color:#fff!important;box-shadow:0 10px 20px -12px color-mix(in srgb,var(--tq) 60%,transparent)!important}
+html[data-vista="cat"][data-navc]:root body #menu .cv-back,html[data-vista="cat"][data-navc]:root body .cv-back{background:var(--tq)!important;color:#fff!important;border-color:#fff!important;box-shadow:3px 3px 0 var(--g)!important}
 html[data-vista="cat"][data-navc]:root body .cv-back::before{color:#fff!important}
-html:root[data-navc] body .buscador-pantalla .bp-ir{background:#d62839!important;color:#fff!important}
+html:root[data-navc] body .buscador-pantalla .bp-ir{background:var(--tq)!important;color:#fff!important}
 /* CARTILLA "Ofertas y promociones" del celular en rojo navideño + verde pino sobre blanco nieve (Henry 20/12/2026); la tira de la hora toma el mismo blanco nieve del fondo, como pide la REGLA PERMANENTE */
 @media (max-width:760px){
- html[data-vista="promo"][data-navc]:root body #promos{background:radial-gradient(circle at 100% 0,#2e9c5d 0 90px,transparent 91px),radial-gradient(circle at 0 100%,rgba(214,40,57,.1) 0 120px,transparent 121px),linear-gradient(180deg,#fbf7ef 0%,#eef7f0 100%)!important}
+ html[data-vista="promo"][data-navc]:root body #promos{background:radial-gradient(circle at 100% 0,var(--g2) 0 90px,transparent 91px),radial-gradient(circle at 0 100%,color-mix(in srgb,var(--tq) 10%,transparent) 0 120px,transparent 121px),linear-gradient(180deg,#fbf7ef 0%,#eef7f0 100%)!important}
  html[data-vista="promo"][data-navc]:root body .tinte-barra-estado{background:#fbf7ef!important}
- html[data-navc]:root body #promos h2{color:#17603a!important}
- html[data-navc]:root body #promos .pr-x{background:#d62839!important;color:#fff!important;box-shadow:0 0 0 3px #fff,0 6px 14px -6px rgba(90,10,25,.6)!important}
- html[data-navc]:root body #promos .pr-card{border-left-color:#2e9c5d!important}
- html[data-navc]:root body #promos .pr-card b{background:#d62839!important;color:#fff!important;box-shadow:0 0 0 4px rgba(214,40,57,.22)!important}
- html[data-navc]:root body #promos .pr-card .pr-bolt{background:#17603a!important}
+ html[data-navc]:root body #promos h2{color:var(--g)!important}
+ html[data-navc]:root body #promos .pr-x{background:var(--tq)!important;color:#fff!important;box-shadow:0 0 0 3px #fff,0 6px 14px -6px rgba(90,10,25,.6)!important}
+ html[data-navc]:root body #promos .pr-card{border-left-color:var(--g2)!important}
+ html[data-navc]:root body #promos .pr-card b{background:var(--tq)!important;color:#fff!important;box-shadow:0 0 0 4px color-mix(in srgb,var(--tq) 22%,transparent)!important}
+ html[data-navc]:root body #promos .pr-card .pr-bolt{background:var(--g)!important}
  html[data-navc]:root body #promos .pr-card .pr-bolt svg{color:#fff!important;stroke:#fff!important}
  html[data-navc]:root body #promos .pr-card .pr-bolt svg path{fill:#fff!important}
- html[data-navc]:root body #promos h3{color:#d62839!important}
- html[data-navc]:root body #promos h3::after{background:linear-gradient(90deg,#d62839,transparent)!important}
- html[data-navc]:root body #promos li::before{background:#2e9c5d!important;color:#fff!important}
- html[data-navc]:root body #promos .pr-wa{background:#d62839!important;color:#fff!important;box-shadow:0 12px 20px -12px rgba(150,15,35,.7)!important}
- html[data-navc]:root body #promos .pr-vcf{background:#17603a!important;color:#fff!important}
+ html[data-navc]:root body #promos h3{color:var(--tq)!important}
+ html[data-navc]:root body #promos h3::after{background:linear-gradient(90deg,var(--tq),transparent)!important}
+ html[data-navc]:root body #promos li::before{background:var(--g2)!important;color:#fff!important}
+ html[data-navc]:root body #promos .pr-wa{background:var(--tq)!important;color:#fff!important;box-shadow:0 12px 20px -12px rgba(150,15,35,.7)!important}
+ html[data-navc]:root body #promos .pr-vcf{background:var(--g)!important;color:#fff!important}
 }
 /* FUEGOS ARTIFICIALES en la portada (Henry 20/12/2026): lienzo detrás del logo y de los vasitos */
 .nav-fuegos{position:absolute;inset:0;z-index:1;pointer-events:none;width:100%;height:100%}
@@ -3072,8 +3100,8 @@ html:root[data-navc] body .buscador-pantalla .bp-ir{background:#d62839!important
 @media (prefers-reduced-motion:reduce){.nav-fuegos{display:none}}
 /* MENÚ del celular (Henry 20/12/2026): letras blancas con punto rojo navideño; al tocar, fondo rojo */
 html:root[data-navc] body .mb-menu a{color:#fff!important}
-html:root[data-navc] body .mb-menu a::before{content:"";display:inline-block;width:7px;height:7px;margin:0 10px 0 -17px;border-radius:50%;background:#e8283b;box-shadow:0 0 6px #ff4a5c;vertical-align:.12em}
-html:root[data-navc] body .mb-menu a:hover,html:root[data-navc] body .mb-menu a:active{background:#d62839!important;color:#fff!important}
+html:root[data-navc] body .mb-menu a::before{content:"";display:inline-block;width:7px;height:7px;margin:0 10px 0 -17px;border-radius:50%;background:var(--tqA);box-shadow:0 0 6px var(--tqL);vertical-align:.12em}
+html:root[data-navc] body .mb-menu a:hover,html:root[data-navc] body .mb-menu a:active{background:var(--tq)!important;color:#fff!important}
 html:root[data-navc] body .mb-menu a:hover::before,html:root[data-navc] body .mb-menu a:active::before{background:#fff;box-shadow:none}
 @keyframes navCae{0%{transform:translate(0,0)}50%{transform:translate(14px,45vh)}100%{transform:translate(-6px,110vh)}}
 @keyframes navPompon{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(7deg)}}
@@ -3369,7 +3397,7 @@ var mideBarra=(()=>{const tb=document.querySelector(".topbar"),r=document.docume
   </div>
 </dialog>
 
-<script src="productos-info.js?v=mxw47y15"></script>
+<script src="productos-info.js?v=mxw4hlii"></script>
 <script>/* datos legales del pie (vienen de NEGOCIO en productos.js); si faltan, no se muestran; el Libro solo aparece si NEGOCIO.libro tiene enlace */
 (()=>{const N=typeof NEGOCIO==="object"?NEGOCIO:{};
  document.querySelectorAll("[data-si]").forEach(el=>{if(!N[el.dataset.si])el.remove()});
@@ -4212,7 +4240,7 @@ document.addEventListener("click",function(e){if(e.target.closest("[data-ck-abri
 <script>/* TODOS LOS DISPOSITIVOS · PRUEBA navideña (todo elegido) (Henry, 20/12/2026): PORTADA verde pino fija, RENO fijo "toma su bubble tea", gorro de lana en el sorbete, nieve y luces; ya sin panel ✦. Solo en pruebas: nunca en bobaloveperu.com */(function(){
 var H=location.hostname;if(/(^|\.)bobaloveperu\.com$/.test(H)||H==="webtestblp221026.netlify.app")return;
 var R=document.documentElement,q=new URLSearchParams(location.search),CEL=matchMedia("(max-width:760px)").matches;
-var st={c:"A",v:"2",d:"nl",r:"1"};
+var st={c:({"1":"A","2":"B","3":"C"})[q.get("navc")]||"A",v:"2",d:"nl",r:"1"};
 var gid=0;
 function piel(x0,x1,y,h,n,cv){var w=(x1-x0)/n,f=function(x){var t=(x-(x0+x1)/2)/((x1-x0)/2);return(y-cv*(1-t*t)).toFixed(1)},d="M"+x0+" "+f(x0),i,r;
  for(i=0;i<n;i++){var xa=x0+w*(i+1);r=(w*(i%2?.66:.58)).toFixed(1);d+=" A"+r+" "+r+" 0 0 1 "+xa.toFixed(1)+" "+f(xa)}
@@ -4285,12 +4313,13 @@ function fuegos(){if(matchMedia("(prefers-reduced-motion:reduce)").matches||!CON
  var cv=document.createElement("canvas");cv.className="nav-fuegos";cv.setAttribute("aria-hidden","true");CONT.insertBefore(cv,CONT.firstChild);
  var cx=cv.getContext("2d"),W=0,Hh=0,DPR=Math.min(2,devicePixelRatio||1),ps=[],rk=[],corre=false,visible=true,pend=false,
   claro=!CEL&&!matchMedia("(prefers-color-scheme:dark)").matches,
-  PAL=claro?["#e01e37","#f2b705","#8a4fd1","#ff4f7b","#d62839"]:["#ff3b4d","#ffd23f","#ffffff","#ff8ac2","#c7a3ee","#ff3b4d"];
+  PAL=[];
+ function pal(){var c=R.dataset.navc,L=c==="B"?(claro?["#1f8a4c","#f2b705","#8a4fd1","#2e9c5d","#ff8a00"]:["#ffd23f","#ffffff","#7ee8a6","#ffe9a8","#c7f5d6"]):c==="C"?(claro?["#e01e37","#f2b705","#1f8a4c","#ff4f7b","#d62839"]:["#ff3b4d","#ffd23f","#ffffff","#4fd88a","#ff8ac2"]):(claro?["#e01e37","#f2b705","#8a4fd1","#ff4f7b","#d62839"]:["#ff3b4d","#ffd23f","#ffffff","#ff8ac2","#c7a3ee","#ff3b4d"]);return L[Math.floor(Math.random()*L.length)]}
  function mide(){var r=CONT.getBoundingClientRect();W=r.width;Hh=Math.min(r.height,CEL?r.height:innerHeight);cv.style.height=Hh+"px";cv.width=Math.round(W*DPR);cv.height=Math.round(Hh*DPR);cx.setTransform(DPR,0,0,DPR,0,0)}
  mide();addEventListener("resize",mide);
  function A(a,b){return a+Math.random()*(b-a)}
- function cohete(){var x=A(.15,.85)*W;var ty=A(.08,.26)*Hh;rk.push({x:x,y:Hh+8,vx:A(-.5,.5),vy:-Math.sqrt(2*.09*(Hh+8-ty))*1.03,ty:ty,c:PAL[Math.floor(Math.random()*PAL.length)]});arranca()}
- function estalla(r){var t=Math.random(),n=CEL?90:130,c1=r.c,c2=PAL[Math.floor(Math.random()*PAL.length)],k,a,v;
+ function cohete(){var x=A(.15,.85)*W;var ty=A(.08,.26)*Hh;rk.push({x:x,y:Hh+8,vx:A(-.5,.5),vy:-Math.sqrt(2*.09*(Hh+8-ty))*1.03,ty:ty,c:pal()});arranca()}
+ function estalla(r){var t=Math.random(),n=CEL?90:130,c1=r.c,c2=pal(),k,a,v;
   if(t<.45){for(k=0;k<n;k++){a=Math.random()*6.283;v=A(1.2,CEL?5.6:7.6);ps.push({x:r.x,y:r.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,d:A(.008,.013),c:k%3?c1:c2,g:.04,w:2.8})}}
   else if(t<.75){for(k=0;k<n;k++){a=k/n*6.283;v=CEL?4.8:6.4;ps.push({x:r.x,y:r.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v*.92,l:1,d:.011,c:c1,g:.03,w:3})}
    for(k=0;k<24;k++){a=Math.random()*6.283;v=A(.4,1.6);ps.push({x:r.x,y:r.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,d:.02,c:c2,g:.03,w:2})}}
@@ -4339,6 +4368,18 @@ var GA=[];function sincGorros(){if(matchMedia("(prefers-reduced-motion:reduce)")
 (function pestanea(){var r=document.querySelector(".nav-reno");if(r){r.classList.add("parpadea");setTimeout(function(){r.classList.remove("parpadea");if(Math.random()<.25)setTimeout(function(){r.classList.add("parpadea");setTimeout(function(){r.classList.remove("parpadea")},130)},180)},140)}setTimeout(pestanea,1800+Math.random()*3200)})();
 function aplica(){R.dataset.navc=st.c;setTimeout(fuegos,0);R.dataset.navv=st.v;R.dataset.navn=st.d.indexOf("n")>-1?"1":"0";R.dataset.navl=st.d.indexOf("l")>-1?"1":"0";R.dataset.navr=st.r;
  ponVasitos();if(!ponHero()){setTimeout(aplica,250);return}ubica()}
+/* OPCIONES-NAVIDAD-PANEL script: colores de la temporada (Henry 20/12/2026) */
+R.classList.add("op-on-m");
+var dot=document.createElement("button");dot.type="button";dot.className="op-dot-m";dot.setAttribute("aria-label","Opciones para elegir");dot.textContent="✦";
+var pn=document.createElement("div");pn.className="op-panel-m";pn.setAttribute("role","dialog");pn.setAttribute("aria-label","Opciones para elegir");
+pn.innerHTML='<h4>Opciones para elegir</h4><p>Colores de Navidad</p><div class="op-g"><button type="button" data-c="A"><b>1</b><span>Verde pino<i>Fondo verde pino y rojo navideño en lo que se toca (actual)</i></span></button><button type="button" data-c="B"><b>2</b><span>Rojo navideño<i>Fondo rojo y verde pino en lo que se toca</i></span></button><button type="button" data-c="C"><b>3</b><span>Lila Boba Love navideño<i>Fondo lila de la marca, rojo en lo que se toca y verde pino de segundo color</i></span></button></div><small>Toca una opción y la web cambia. Este panel no aparece en la web publicada.</small>';
+document.body.appendChild(pn);document.body.appendChild(dot);
+function marca(){pn.querySelectorAll("[data-c]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.c===st.c)})}
+var ab=true;try{ab=sessionStorage.getItem("op-abierto-m")!=="0"}catch(e){}R.classList.toggle("op-abierto-m",ab);
+dot.onclick=function(){ab=!R.classList.contains("op-abierto-m");R.classList.toggle("op-abierto-m",ab);try{sessionStorage.setItem("op-abierto-m",ab?"1":"0")}catch(e){}};
+pn.addEventListener("click",function(e){var b=e.target.closest("button");if(!b||!b.dataset.c)return;st.c=b.dataset.c;R.dataset.navc=st.c;marca();var u=new URLSearchParams(location.search);["navv","navd","navr"].forEach(function(k){u.delete(k)});u.set("navc",{A:"1",B:"2",C:"3"}[st.c]);history.replaceState(null,"",location.pathname+"?"+u.toString())});
+marca();
+/* OPCIONES-NAVIDAD-PANEL fin script */
 aplica();addEventListener("resize",ubica);addEventListener("load",ubica);setInterval(ubica,1500);setInterval(sincGorros,700);sincGorros();
 })();</script>
 <!-- OPCIONES-NAVIDAD fin -->
