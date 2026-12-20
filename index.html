@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="es">
-<head>
-<meta name="robots" content="noindex,nofollow">
+<head><meta name="robots" content="noindex">
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -3040,6 +3039,37 @@ html:root[data-navc] body .redes-fab:not(.nv-x) .rf-btn.rf-btn::after{background
 html:root[data-navc] body .fig-vaso .fv-glob{background:#d62839!important;color:#fff!important}
 html:root[data-navc] body footer .foot-der::before{background:linear-gradient(90deg,#d62839,#fff 50%,#2e9c5d)!important}
 @media (min-width:761px){html:root[data-navc] body footer .foot-der{border-image:linear-gradient(#d62839,#fff 50%,#2e9c5d) 1!important}}
+/* TEMPORADA · mango → rojo en lo que se toca (Henry 20/12/2026): flechas de la carta, "Cómo llegar", "← Volver", flecha del buscador; el mango se queda como dorado en la franja, títulos sticker y estrellas */
+@media (min-width:761px){
+ html:root[data-navc] body .fila-b{background:radial-gradient(circle at 32% 26%,#ff9aa5 0,#e8283b 40%,#a8182c 100%)!important;color:#fff!important;box-shadow:0 10px 22px -6px rgba(90,10,25,.55),inset 0 -5px 8px rgba(110,0,20,.35)!important}
+ html:root[data-navc] body .fila-b:hover{box-shadow:0 14px 26px -6px rgba(90,10,25,.6),0 0 0 6px rgba(214,40,57,.35)!important}
+}
+html:root[data-navc] body .chip-dir b,html:root[data-navc] body .chip-dir:hover b,html:root[data-navc] body .chip-dir:focus-visible b{background:#d62839!important;color:#fff!important}
+html:root[data-navc] body .m-ubi .m-btn{background:#d62839!important;color:#fff!important;box-shadow:0 10px 20px -12px rgba(214,40,57,.6)!important}
+html[data-vista="cat"][data-navc]:root body #menu .cv-back,html[data-vista="cat"][data-navc]:root body .cv-back{background:#d62839!important;color:#fff!important;border-color:#fff!important;box-shadow:3px 3px 0 #17603a!important}
+html[data-vista="cat"][data-navc]:root body .cv-back::before{color:#fff!important}
+html:root[data-navc] body .buscador-pantalla .bp-ir{background:#d62839!important;color:#fff!important}
+/* CARTILLA "Ofertas y promociones" del celular en rojo navideño + verde pino sobre blanco nieve (Henry 20/12/2026); la tira de la hora toma el mismo blanco nieve del fondo, como pide la REGLA PERMANENTE */
+@media (max-width:760px){
+ html[data-vista="promo"][data-navc]:root body #promos{background:radial-gradient(circle at 100% 0,#2e9c5d 0 90px,transparent 91px),radial-gradient(circle at 0 100%,rgba(214,40,57,.1) 0 120px,transparent 121px),linear-gradient(180deg,#fbf7ef 0%,#eef7f0 100%)!important}
+ html[data-vista="promo"][data-navc]:root body .tinte-barra-estado{background:#fbf7ef!important}
+ html[data-navc]:root body #promos h2{color:#17603a!important}
+ html[data-navc]:root body #promos .pr-x{background:#d62839!important;color:#fff!important;box-shadow:0 0 0 3px #fff,0 6px 14px -6px rgba(90,10,25,.6)!important}
+ html[data-navc]:root body #promos .pr-card{border-left-color:#2e9c5d!important}
+ html[data-navc]:root body #promos .pr-card b{background:#d62839!important;color:#fff!important;box-shadow:0 0 0 4px rgba(214,40,57,.22)!important}
+ html[data-navc]:root body #promos .pr-card .pr-bolt{background:#17603a!important}
+ html[data-navc]:root body #promos .pr-card .pr-bolt svg{color:#fff!important;stroke:#fff!important}
+ html[data-navc]:root body #promos .pr-card .pr-bolt svg path{fill:#fff!important}
+ html[data-navc]:root body #promos h3{color:#d62839!important}
+ html[data-navc]:root body #promos h3::after{background:linear-gradient(90deg,#d62839,transparent)!important}
+ html[data-navc]:root body #promos li::before{background:#2e9c5d!important;color:#fff!important}
+ html[data-navc]:root body #promos .pr-wa{background:#d62839!important;color:#fff!important;box-shadow:0 12px 20px -12px rgba(150,15,35,.7)!important}
+ html[data-navc]:root body #promos .pr-vcf{background:#17603a!important;color:#fff!important}
+}
+/* FUEGOS ARTIFICIALES en la portada (Henry 20/12/2026): lienzo detrás del logo y de los vasitos */
+.nav-fuegos{position:absolute;inset:0;z-index:1;pointer-events:none;width:100%;height:100%}
+@media (min-width:761px){.nav-fuegos{z-index:0}}
+@media (prefers-reduced-motion:reduce){.nav-fuegos{display:none}}
 /* MENÚ del celular (Henry 20/12/2026): letras blancas con punto rojo navideño; al tocar, fondo rojo */
 html:root[data-navc] body .mb-menu a{color:#fff!important}
 html:root[data-navc] body .mb-menu a::before{content:"";display:inline-block;width:7px;height:7px;margin:0 10px 0 -17px;border-radius:50%;background:#e8283b;box-shadow:0 0 6px #ff4a5c;vertical-align:.12em}
@@ -3339,7 +3369,7 @@ var mideBarra=(()=>{const tb=document.querySelector(".topbar"),r=document.docume
   </div>
 </dialog>
 
-<script src="productos-info.js?v=mxw3qmef"></script>
+<script src="productos-info.js?v=mxw47y15"></script>
 <script>/* datos legales del pie (vienen de NEGOCIO en productos.js); si faltan, no se muestran; el Libro solo aparece si NEGOCIO.libro tiene enlace */
 (()=>{const N=typeof NEGOCIO==="object"?NEGOCIO:{};
  document.querySelectorAll("[data-si]").forEach(el=>{if(!N[el.dataset.si])el.remove()});
@@ -4250,6 +4280,35 @@ function ponHero(){var h=CEL?document.querySelector(".m-hero"):document.getEleme
  var rh=document.createElement("div");rh.className="nav-reno";rh.setAttribute("aria-hidden","true");rh.innerHTML=RENO;h.appendChild(rh);
  ponLuces();addEventListener("resize",ponLuces);
  return true}
+/* FUEGOS ARTIFICIALES: espectáculo corto (3–5 cohetes en ~4 s) al abrir y luego cada 35–60 s al azar, solo si la portada está a la vista; tipos: peonía, anillo y sauce dorado */
+function fuegos(){if(matchMedia("(prefers-reduced-motion:reduce)").matches||!CONT||CONT.querySelector(".nav-fuegos"))return;
+ var cv=document.createElement("canvas");cv.className="nav-fuegos";cv.setAttribute("aria-hidden","true");CONT.insertBefore(cv,CONT.firstChild);
+ var cx=cv.getContext("2d"),W=0,Hh=0,DPR=Math.min(2,devicePixelRatio||1),ps=[],rk=[],corre=false,visible=true,pend=false,
+  claro=!CEL&&!matchMedia("(prefers-color-scheme:dark)").matches,
+  PAL=claro?["#e01e37","#f2b705","#8a4fd1","#ff4f7b","#d62839"]:["#ff3b4d","#ffd23f","#ffffff","#ff8ac2","#c7a3ee","#ff3b4d"];
+ function mide(){var r=CONT.getBoundingClientRect();W=r.width;Hh=Math.min(r.height,CEL?r.height:innerHeight);cv.style.height=Hh+"px";cv.width=Math.round(W*DPR);cv.height=Math.round(Hh*DPR);cx.setTransform(DPR,0,0,DPR,0,0)}
+ mide();addEventListener("resize",mide);
+ function A(a,b){return a+Math.random()*(b-a)}
+ function cohete(){var x=A(.15,.85)*W;var ty=A(.08,.26)*Hh;rk.push({x:x,y:Hh+8,vx:A(-.5,.5),vy:-Math.sqrt(2*.09*(Hh+8-ty))*1.03,ty:ty,c:PAL[Math.floor(Math.random()*PAL.length)]});arranca()}
+ function estalla(r){var t=Math.random(),n=CEL?90:130,c1=r.c,c2=PAL[Math.floor(Math.random()*PAL.length)],k,a,v;
+  if(t<.45){for(k=0;k<n;k++){a=Math.random()*6.283;v=A(1.2,CEL?5.6:7.6);ps.push({x:r.x,y:r.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,d:A(.008,.013),c:k%3?c1:c2,g:.04,w:2.8})}}
+  else if(t<.75){for(k=0;k<n;k++){a=k/n*6.283;v=CEL?4.8:6.4;ps.push({x:r.x,y:r.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v*.92,l:1,d:.011,c:c1,g:.03,w:3})}
+   for(k=0;k<24;k++){a=Math.random()*6.283;v=A(.4,1.6);ps.push({x:r.x,y:r.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,d:.02,c:c2,g:.03,w:2})}}
+  else{var dor=claro?"#e0a100":"#ffd23f";for(k=0;k<n;k++){a=Math.random()*6.283;v=A(1,CEL?4.6:6.2);ps.push({x:r.x,y:r.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,d:A(.005,.008),c:dor,g:.045,w:2.2,s:1})}}
+  ps.push({x:r.x,y:r.y,vx:0,vy:0,l:1,d:.08,c:claro?"#fff8d0":"#ffffff",g:0,w:0,f:1})}
+ function paso(){cx.clearRect(0,0,W,Hh);cx.globalCompositeOperation=claro?"source-over":"lighter";cx.lineCap="round";
+  for(var i=rk.length-1;i>=0;i--){var r=rk[i],ox=r.x,oy=r.y;r.x+=r.vx;r.y+=r.vy;r.vy+=.09;cx.strokeStyle=r.c;cx.globalAlpha=.9;cx.lineWidth=2.4;cx.beginPath();cx.moveTo(ox,oy+6);cx.lineTo(r.x,r.y);cx.stroke();
+   if(Math.random()<.6)ps.push({x:r.x,y:r.y,vx:A(-.4,.4),vy:A(.5,1.4),l:.7,d:.05,c:claro?"#f2b705":"#ffe8a3",g:.02,w:1.4});
+   if(r.vy>=-1.2||r.y<=r.ty){estalla(r);rk.splice(i,1)}}
+  for(var j=ps.length-1;j>=0;j--){var p=ps[j];if(p.f){cx.globalAlpha=p.l*.55;var gr=cx.createRadialGradient(p.x,p.y,0,p.x,p.y,CEL?80:120);gr.addColorStop(0,p.c);gr.addColorStop(1,"rgba(255,255,255,0)");cx.fillStyle=gr;cx.fillRect(p.x-120,p.y-120,240,240);p.l-=p.d;if(p.l<=0)ps.splice(j,1);continue}
+   var px=p.x,py=p.y;p.vx*=.982;p.vy=p.vy*.982+p.g;p.x+=p.vx;p.y+=p.vy;p.l-=p.d;if(p.l<=0){ps.splice(j,1);continue}
+   cx.globalAlpha=Math.max(0,p.l)*(p.s&&Math.random()<.3?.4:1);cx.strokeStyle=p.c;cx.lineWidth=p.w*(.6+p.l*.6);cx.beginPath();cx.moveTo(px-p.vx*(p.s?3:1.6),py-p.vy*(p.s?3:1.6));cx.lineTo(p.x,p.y);cx.stroke()}
+  cx.globalAlpha=1;if(rk.length||ps.length)requestAnimationFrame(paso);else{corre=false;cx.clearRect(0,0,W,Hh)}}
+ function arranca(){if(!corre){corre=true;requestAnimationFrame(paso)}}
+ function show(){if(!visible||document.hidden){pend=true;return}pend=false;mide();var n=3+Math.floor(Math.random()*3),t=0;for(var k=0;k<n;k++){t+=A(350,1100);setTimeout(cohete,t)}setTimeout(show,A(35000,60000))}
+ if("IntersectionObserver"in window)new IntersectionObserver(function(e){visible=e[0].isIntersecting;if(visible&&pend)setTimeout(show,1500)},{threshold:.35}).observe(CONT);
+ document.addEventListener("visibilitychange",function(){if(!document.hidden&&pend&&visible)setTimeout(show,1500)});
+ setTimeout(show,3800)}
 /* luces: colgadas bajo la barra de arriba (.topbar, fija/pegajosa) para que se vean al rolear, en celular y laptop */
 var LW=0;function ponLuces(){var tb=document.querySelector(".topbar");if(!tb)return;var W=Math.max(320,Math.round(tb.offsetWidth));if(W===LW&&tb.querySelector(".nav-luces"))return;LW=W;
  var old=tb.querySelector(".nav-luces");if(old)old.remove();if(getComputedStyle(tb).position==="static")tb.style.position="relative";
@@ -4278,7 +4337,7 @@ var GA=[];function sincGorros(){if(matchMedia("(prefers-reduced-motion:reduce)")
   [GA[k],GA[k+1]].forEach(function(A){if(!A)return;if(Math.abs((A.currentTime||0)%d-(f.currentTime||0)%d)>40)A.currentTime=(f.currentTime||0)%d;f.playState==="paused"?A.pause():A.play()})})})}
 /* parpadeo natural (al azar, a veces doble) */
 (function pestanea(){var r=document.querySelector(".nav-reno");if(r){r.classList.add("parpadea");setTimeout(function(){r.classList.remove("parpadea");if(Math.random()<.25)setTimeout(function(){r.classList.add("parpadea");setTimeout(function(){r.classList.remove("parpadea")},130)},180)},140)}setTimeout(pestanea,1800+Math.random()*3200)})();
-function aplica(){R.dataset.navc=st.c;R.dataset.navv=st.v;R.dataset.navn=st.d.indexOf("n")>-1?"1":"0";R.dataset.navl=st.d.indexOf("l")>-1?"1":"0";R.dataset.navr=st.r;
+function aplica(){R.dataset.navc=st.c;setTimeout(fuegos,0);R.dataset.navv=st.v;R.dataset.navn=st.d.indexOf("n")>-1?"1":"0";R.dataset.navl=st.d.indexOf("l")>-1?"1":"0";R.dataset.navr=st.r;
  ponVasitos();if(!ponHero()){setTimeout(aplica,250);return}ubica()}
 aplica();addEventListener("resize",ubica);addEventListener("load",ubica);setInterval(ubica,1500);setInterval(sincGorros,700);sincGorros();
 })();</script>
