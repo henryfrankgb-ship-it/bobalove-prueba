@@ -2973,27 +2973,23 @@ footer a.foot-priv{color:inherit;text-decoration:underline;text-underline-offset
 .foot-ck{background:none;border:0;padding:0;margin:0;color:inherit;font:inherit;font-size:.8em;opacity:.85;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 </style>
 <!-- COOKIES-GA fin css -->
-<!-- OPCIONES-NAVIDAD inicio (Henry, 20/12/2026, v2): PRUEBA navideña en TODOS los dispositivos con panel ✦. Portada: A Verde pino (acento rojo) o B Rojo Navidad (acento verde); el acento va en gorros, luces y bufanda del reno; el dorado (mango de la marca) es el tercer color. Solo en pruebas; al elegir, dejar fijo lo elegido y borrar todo entre estos marcadores. La franja mango y la zona de la hora NO cambian (REGLA PERMANENTE) -->
+<!-- OPCIONES-NAVIDAD inicio (Henry, 20/12/2026, v2): PRUEBA navideña en TODOS los dispositivos con panel ✦. Portada FIJA Verde pino (elegido por Henry 20/12/2026; Rojo Navidad descartado); acento rojo en gorros, trineo, luces y bufanda del reno; dorado mango #ffd23f es el tercer color. Solo en pruebas; al elegir, dejar fijo lo elegido y borrar todo entre estos marcadores. La franja mango y la zona de la hora NO cambian (REGLA PERMANENTE) -->
 <style id="op-navidad-css">
 .nav-gorro,.nav-nieve,.nav-reno,.nav-trineo,.nav-luces,.op-panel-m,.op-dot-m{display:none}
 /* paleta: acento = el color que NO es la portada; dorado = mango de la marca */
 html[data-navc="A"]{--sec:#d62839;--sec2:#9e1426;--sec3:#ff6b78;--b1:#ff3b4d;--b2:#ffd23f;--b3:#fff1c4}
-html[data-navc="B"]{--sec:#2e9c5d;--sec2:#155c36;--sec3:#6fd69a;--b1:#3ad16f;--b2:#ffd23f;--b3:#fff1c4}
 /* PORTADA · celular (fondo oscuro intenso) */
 @media (max-width:760px){
  html[data-navc="A"]:root body .m-hero{background:radial-gradient(circle at 50% 40%,#3f9e68 0%,#17603a 52%,#06210f 100%)!important}
- html[data-navc="B"]:root body .m-hero{background:radial-gradient(circle at 50% 40%,#e8475a 0%,#a8182c 50%,#3d0712 100%)!important}
  html[data-navc]:root body .m-logo-g img{box-shadow:0 0 0 calc(var(--lw,300px)*.0275) #fff,0 0 0 calc(var(--lw,300px)*.0275 + 3px) #ffd23f}
 }
 /* PORTADA · laptop y tablet (claro arriba, fuerte abajo; en modo oscuro, intenso como el celular) */
 @media (min-width:761px){
  html[data-navc="A"]:root body #inicio{background:radial-gradient(ellipse at 62% 22%,#f2fff7 0%,#b6eac6 38%,#3aa86a 100%)!important}
- html[data-navc="B"]:root body #inicio{background:radial-gradient(ellipse at 62% 22%,#fff4f6 0%,#ffc2cc 38%,#ee5c6d 100%)!important}
  html[data-navn="1"] body .nav-nieve i{box-shadow:0 0 3px rgba(40,20,60,.45)}
 }
 @media (min-width:761px) and (prefers-color-scheme:dark){
  html[data-navc="A"]:root body #inicio{background:radial-gradient(ellipse at 62% 30%,#3f9e68 0%,#17603a 52%,#06210f 100%)!important}
- html[data-navc="B"]:root body #inicio{background:radial-gradient(ellipse at 62% 30%,#e8475a 0%,#a8182c 50%,#3d0712 100%)!important}
 }
 /* VASITOS · gorro de Papá Noel estilizado: va SOBRE la tapa, la banda de piel termina antes de las pestañas y del moño */
 html[data-navv="2"] body .vas .nav-gorro{display:block;position:absolute;z-index:3;pointer-events:none;width:60%;left:22%;top:-11%;rotate:-10deg;filter:drop-shadow(0 4px 4px rgba(0,0,0,.28))}
@@ -3332,7 +3328,7 @@ var mideBarra=(()=>{const tb=document.querySelector(".topbar"),r=document.docume
   </div>
 </dialog>
 
-<script src="productos-info.js?v=mxw1jh1m"></script>
+<script src="productos-info.js?v=mxw1xije"></script>
 <script>/* datos legales del pie (vienen de NEGOCIO en productos.js); si faltan, no se muestran; el Libro solo aparece si NEGOCIO.libro tiene enlace */
 (()=>{const N=typeof NEGOCIO==="object"?NEGOCIO:{};
  document.querySelectorAll("[data-si]").forEach(el=>{if(!N[el.dataset.si])el.remove()});
@@ -4175,8 +4171,8 @@ document.addEventListener("click",function(e){if(e.target.closest("[data-ck-abri
 <script>/* TODOS LOS DISPOSITIVOS · PRUEBA navideña v2 con panel ✦ (Henry, 20/12/2026): PORTADA (A verde pino / B rojo Navidad), VASITOS (1 sin / 2 gorro), DETALLES (nieve, luces; se combinan) y RENO (0 sin, 1 se asoma, 2 trineo, 3 baila). Solo en pruebas: nunca en bobaloveperu.com */(function(){
 var H=location.hostname;if(/(^|\.)bobaloveperu\.com$/.test(H)||H==="webtestblp221026.netlify.app")return;
 var R=document.documentElement,q=new URLSearchParams(location.search),CEL=matchMedia("(max-width:760px)").matches;
-var C=[["A","Verde pino (acento rojo)"],["B","Rojo Navidad (acento verde)"]],V=[["1","Sin accesorios"],["2","Gorro de Papá Noel"]],D=[["n","Nieve cayendo"],["l","Luces de colores"]],RN=[["0","Sin reno"],["1","Se asoma y saluda"],["2","Cruza volando en trineo"],["3","Baila junto a los vasitos"]];
-var st={c:q.get("navc")||"A",v:q.get("navv")||"2",d:q.has("navd")?q.get("navd"):"nl",r:q.get("navr")||"1"};
+V=[["1","Sin accesorios"],["2","Gorro de Papá Noel"]],D=[["n","Nieve cayendo"],["l","Luces de colores"]],RN=[["0","Sin reno"],["1","Se asoma y saluda"],["2","Cruza volando en trineo"],["3","Baila junto a los vasitos"]];
+var st={c:"A",v:q.get("navv")||"2",d:q.has("navd")?q.get("navd"):"nl",r:q.get("navr")||"1"};
 if(!/^[AB]$/.test(st.c))st.c="A";if(!/^[12]$/.test(st.v))st.v="2";if(!/^[0-3]$/.test(st.r))st.r="1";
 var gid=0;function GORRO(){gid++;var g="navG"+gid;return '<svg class="nav-gorro" viewBox="0 0 120 100" aria-hidden="true"><defs><linearGradient id="'+g+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--sec3)"/><stop offset=".45" style="stop-color:var(--sec)"/><stop offset="1" style="stop-color:var(--sec2)"/></linearGradient><radialGradient id="'+g+'p" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#dcd6e6"/></radialGradient></defs>'
  +'<path d="M16 76 C20 46 40 20 70 13 C90 9 106 15 112 30 C104 27 96 28 90 34 C82 46 80 60 84 76 Z" fill="url(#'+g+')"/>'
@@ -4222,12 +4218,12 @@ function ubica(){if(!CONT)return;var H=CONT.getBoundingClientRect(),rn=CONT.quer
   if(CEL){s.setProperty("--rx",Math.round(C2.left-P.left+C2.width/2-w3/2)+"px");s.setProperty("--ry",Math.round(C2.bottom-P.top-w3*1.32-4)+"px")}
   else{s.setProperty("--rx",Math.round(C2.left-P.left-w3+20)+"px");s.setProperty("--ry",Math.round(C2.bottom-P.top-w3*1.32)+"px")}}}
 function aplica(){R.dataset.navc=st.c;R.dataset.navv=st.v;R.dataset.navn=st.d.indexOf("n")>-1?"1":"0";R.dataset.navl=st.d.indexOf("l")>-1?"1":"0";R.dataset.navr=st.r;
- ponVasitos();if(!ponHero()){setTimeout(aplica,250);return}ubica();marca();var u=new URLSearchParams(location.search);u.set("navc",st.c);u.set("navv",st.v);u.set("navd",st.d);u.set("navr",st.r);history.replaceState(null,"",location.pathname+"?"+u.toString())}
+ ponVasitos();if(!ponHero()){setTimeout(aplica,250);return}ubica();marca();var u=new URLSearchParams(location.search);u.delete("navc");u.set("navv",st.v);u.set("navd",st.d);u.set("navr",st.r);history.replaceState(null,"",location.pathname+"?"+u.toString())}
 R.classList.add("op-on-m");
 var dot=document.createElement("button");dot.type="button";dot.className="op-dot-m";dot.setAttribute("aria-label","Opciones para elegir");dot.textContent="✦";
 var pn=document.createElement("div");pn.className="op-panel-m";pn.setAttribute("role","dialog");pn.setAttribute("aria-label","Opciones para elegir");
 var bt=function(k,arr){return arr.map(function(o){return'<button type="button" data-'+k+'="'+o[0]+'"><b>'+o[0].toUpperCase()+'</b>'+o[1]+'</button>'}).join("")};
-pn.innerHTML='<h4>Opciones para elegir</h4><p>Colores de la portada</p><div class="op-g">'+bt("c",C)+'</div><p>Vasitos</p><div class="op-g">'+bt("v",V)+'</div><p>Detalles (se pueden combinar)</p><div class="op-g">'+bt("d",D)+'</div><p>Reno</p><div class="op-g">'+bt("r",RN)+'</div><small>Toca una opción y la web cambia. Este panel no aparece en la web publicada.</small>';
+pn.innerHTML='<h4>Opciones para elegir</h4><p>Vasitos</p><div class="op-g">'+bt("v",V)+'</div><p>Detalles (se pueden combinar)</p><div class="op-g">'+bt("d",D)+'</div><p>Reno</p><div class="op-g">'+bt("r",RN)+'</div><small>Toca una opción y la web cambia. Este panel no aparece en la web publicada.</small>';
 document.body.appendChild(pn);document.body.appendChild(dot);
 function marca(){pn.querySelectorAll("[data-c]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.c===st.c)});pn.querySelectorAll("[data-v]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.v===st.v)});pn.querySelectorAll("[data-d]").forEach(function(b){b.setAttribute("aria-pressed",st.d.indexOf(b.dataset.d)>-1)});pn.querySelectorAll("[data-r]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.r===st.r)})}
 var ab=true;try{ab=sessionStorage.getItem("op-abierto-m")!=="0"}catch(e){}R.classList.toggle("op-abierto-m",ab);
