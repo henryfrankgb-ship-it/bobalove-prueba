@@ -2975,7 +2975,7 @@ footer a.foot-priv{color:inherit;text-decoration:underline;text-underline-offset
 <!-- COOKIES-GA fin css -->
 <!-- OPCIONES-NAVIDAD inicio (Henry, 20/12/2026, v2): PRUEBA navideña en TODOS los dispositivos con panel ✦. Portada FIJA Verde pino (elegido por Henry 20/12/2026; Rojo Navidad descartado); acento rojo en gorros, trineo, luces y bufanda del reno; dorado mango #ffd23f es el tercer color. Solo en pruebas; al elegir, dejar fijo lo elegido y borrar todo entre estos marcadores. La franja mango y la zona de la hora NO cambian (REGLA PERMANENTE) -->
 <style id="op-navidad-css">
-.nav-nieve,.nav-reno,.nav-luces,.op-panel-m,.op-dot-m{display:none}
+.nav-nieve,.nav-reno,.nav-luces{display:none}
 /* paleta: acento = el color que NO es la portada; dorado = mango de la marca */
 html[data-navc="A"]{--sec:#d62839;--sec2:#9e1426;--sec3:#ff6b78;--b1:#ff3b4d;--b2:#ffd23f;--b3:#fff1c4}
 /* PORTADA · celular (fondo oscuro intenso) */
@@ -2991,17 +2991,12 @@ html[data-navc="A"]{--sec:#d62839;--sec2:#9e1426;--sec3:#ff6b78;--b1:#ff3b4d;--b
 @media (min-width:761px) and (prefers-color-scheme:dark){
  html[data-navc="A"]:root body #inicio{background:radial-gradient(ellipse at 62% 30%,#3f9e68 0%,#17603a 52%,#06210f 100%)!important}
 }
-/* VASITOS · 2 gorro de lana caído (la punta se dobla hacia afuera y el pompón se mece) · 3 gorrito ladeado pequeño. Ambos sobre la tapa, sin tapar ojos, pestañas ni moño */
+/* VASITOS · gorro de lana caído (elegido por Henry 20/12/2026): va PUESTO EN EL SORBETE (el sorbete entra bajo la piel blanca) y se tambalea sobre ese punto; la punta y el pompón caen hacia ADENTRO para no tapar los corazones lilas */
 .nav-gorro{display:none}
-html[data-navv="2"] body .vas .nav-gorro.g-lana,html[data-navv="3"] body .vas .nav-gorro.g-mini{display:block;position:absolute;z-index:3;pointer-events:none;filter:drop-shadow(0 4px 4px rgba(0,0,0,.25))}
-html[data-navv="2"] body .vas .nav-gorro.g-lana{width:62%;left:30%;top:-8%;rotate:9deg}
-html[data-navv="2"] body .vas.v1 .nav-gorro.g-lana{scale:-1 1;left:8%;rotate:-9deg}
-html[data-navv="3"] body .vas .nav-gorro.g-mini{width:40%;left:54%;top:-10%;rotate:20deg}
-html[data-navv="3"] body .vas.v1 .nav-gorro.g-mini{scale:-1 1;left:6%;rotate:-20deg}
-.nav-gorro{transform-origin:50% 88%}
+html[data-navv="2"] body .vas .nav-gorro.g-lana{display:block;position:absolute;z-index:3;pointer-events:none;filter:drop-shadow(0 4px 4px rgba(0,0,0,.25));width:54%;top:-6%}
+html[data-navv="2"] body .vas.v1 .nav-gorro.g-lana{left:34.4%;rotate:12deg;transform-origin:42.7% 64.6%}
+html[data-navv="2"] body .vas.v2 .nav-gorro.g-lana{left:13.1%;rotate:-3deg;transform-origin:57.3% 64.6%}
 .nav-gorro .g-punta{transform-box:view-box;transform-origin:var(--po,96px 48px)}
-.nav-gorro.g-mini .g-punta{--po:92px 50px}
-.vas.v2 .nav-gorro .g-punta{animation-delay:-1.4s}
 /* DETALLES · nieve y luces */
 /* nieve en TODA la web (Henry 20/12/2026): capa fija sobre la pantalla, debajo de la barra de arriba; con sombra suave para verse sobre fondos claros */
 html[data-navn="1"] body .nav-nieve{display:block;position:fixed;inset:0;z-index:25;pointer-events:none;overflow:hidden}
@@ -3046,21 +3041,6 @@ html:root[data-navc] body .mb-menu a{color:#fff!important}
 html:root[data-navc] body .mb-menu a::before{content:"";display:inline-block;width:7px;height:7px;margin:0 10px 0 -17px;border-radius:50%;background:#e8283b;box-shadow:0 0 6px #ff4a5c;vertical-align:.12em}
 html:root[data-navc] body .mb-menu a:hover,html:root[data-navc] body .mb-menu a:active{background:#d62839!important;color:#fff!important}
 html:root[data-navc] body .mb-menu a:hover::before,html:root[data-navc] body .mb-menu a:active::before{background:#fff;box-shadow:none}
-/* panel ✦ (celular, tablet y laptop) */
-html.op-on-m .op-dot-m{display:grid;position:fixed;left:14px;bottom:calc(118px + env(safe-area-inset-bottom,0px));z-index:2100;width:52px;height:52px;place-items:center;border:3px solid #fff;border-radius:50%;background:linear-gradient(115deg,#ffe066,#ffd23f 45%,#ffab3d);color:#2a1838;font:900 1.35rem/1 var(--body);box-shadow:0 8px 22px -6px rgba(0,0,0,.5);cursor:pointer}
-html.op-on-m.op-abierto-m .op-panel-m{display:block;position:fixed;left:12px;right:12px;bottom:calc(178px + env(safe-area-inset-bottom,0px));z-index:2100;max-height:60vh;overflow:auto;padding:14px;border-radius:20px;background:#fff;color:#2a1838;border:2px solid #2a1838;box-shadow:6px 6px 0 #6d3fa8,0 20px 40px -12px rgba(0,0,0,.45)}
-@media (min-width:761px){
- html.op-on-m .op-dot-m{left:18px;bottom:70px}
- html.op-on-m.op-abierto-m .op-panel-m{right:auto;width:360px;left:18px;bottom:132px;max-height:calc(100vh - 170px)}
-}
-.op-panel-m h4{margin:0 0 8px;font:900 1rem/1.2 var(--body)}
-.op-panel-m p{margin:10px 0 6px;font:800 .68rem/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#6d3fa8}
-.op-panel-m .op-g{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-.op-panel-m button{display:flex;align-items:center;gap:7px;width:100%;padding:8px 9px;border:2px solid #e3cffa;border-radius:12px;background:#f7f1fd;color:#2a1838;font:700 .8rem/1.15 var(--body);text-align:left;cursor:pointer}
-.op-panel-m button b{display:grid;place-items:center;width:22px;height:22px;flex:none;border-radius:50%;background:#e3cffa;font-size:.74rem}
-.op-panel-m button[aria-pressed="true"]{background:#2a1838;color:#fff;border-color:#2a1838}
-.op-panel-m button[aria-pressed="true"] b{background:#ffd23f;color:#2a1838}
-.op-panel-m small{display:block;margin-top:10px;font:500 .72rem/1.35 var(--body);color:#6b5a77}
 @keyframes navCae{0%{transform:translate(0,0)}50%{transform:translate(14px,45vh)}100%{transform:translate(-6px,110vh)}}
 @keyframes navPompon{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(7deg)}}
 @keyframes navRespira{0%,100%{transform:scale(1,1)}50%{transform:scale(1.025,.985)}}
@@ -3355,7 +3335,7 @@ var mideBarra=(()=>{const tb=document.querySelector(".topbar"),r=document.docume
   </div>
 </dialog>
 
-<script src="productos-info.js?v=mxw3eeex"></script>
+<script src="productos-info.js?v=mxw3mhmv"></script>
 <script>/* datos legales del pie (vienen de NEGOCIO en productos.js); si faltan, no se muestran; el Libro solo aparece si NEGOCIO.libro tiene enlace */
 (()=>{const N=typeof NEGOCIO==="object"?NEGOCIO:{};
  document.querySelectorAll("[data-si]").forEach(el=>{if(!N[el.dataset.si])el.remove()});
@@ -4195,12 +4175,10 @@ document.addEventListener("click",function(e){if(e.target.closest("[data-ck-abri
 })();</script>
 <!-- COOKIES-GA fin -->
 <!-- OPCIONES-NAVIDAD inicio script -->
-<script>/* TODOS LOS DISPOSITIVOS · PRUEBA navideña v2 con panel ✦ (Henry, 20/12/2026): PORTADA verde pino fija, RENO fijo "toma su bubble tea", VASITOS (1 sin / 2 gorro de lana / 3 gorrito ladeado) y DETALLES (nieve, luces). Solo en pruebas: nunca en bobaloveperu.com */(function(){
+<script>/* TODOS LOS DISPOSITIVOS · PRUEBA navideña (todo elegido) (Henry, 20/12/2026): PORTADA verde pino fija, RENO fijo "toma su bubble tea", gorro de lana en el sorbete, nieve y luces; ya sin panel ✦. Solo en pruebas: nunca en bobaloveperu.com */(function(){
 var H=location.hostname;if(/(^|\.)bobaloveperu\.com$/.test(H)||H==="webtestblp221026.netlify.app")return;
 var R=document.documentElement,q=new URLSearchParams(location.search),CEL=matchMedia("(max-width:760px)").matches;
-var V=[["1","Sin accesorios"],["2","Gorro de lana caído"],["3","Gorrito ladeado"]],D=[["n","Nieve cayendo"],["l","Luces de colores"]];
-var st={c:"A",v:q.get("navv")||"2",d:q.has("navd")?q.get("navd"):"nl",r:"1"};
-if(!/^[AB]$/.test(st.c))st.c="A";if(!/^[123]$/.test(st.v))st.v="2";
+var st={c:"A",v:"2",d:"nl",r:"1"};
 var gid=0;
 function piel(x0,x1,y,h,n,cv){var w=(x1-x0)/n,f=function(x){var t=(x-(x0+x1)/2)/((x1-x0)/2);return(y-cv*(1-t*t)).toFixed(1)},d="M"+x0+" "+f(x0),i,r;
  for(i=0;i<n;i++){var xa=x0+w*(i+1);r=(w*(i%2?.66:.58)).toFixed(1);d+=" A"+r+" "+r+" 0 0 1 "+xa.toFixed(1)+" "+f(xa)}
@@ -4209,9 +4187,9 @@ function piel(x0,x1,y,h,n,cv){var w=(x1-x0)/n,f=function(x){var t=(x-(x0+x1)/2)/
  return d+" A"+h/2+" "+h/2+" 0 0 1 "+x0+" "+f(x0)+"Z"}
 function pompon(cx,cy,r,g){var s='<g>',k;for(k=0;k<9;k++){var a=k*0.698,rr=r*(k%2?.5:.56);s+='<circle cx="'+(cx+Math.cos(a)*r*.55).toFixed(1)+'" cy="'+(cy+Math.sin(a)*r*.55).toFixed(1)+'" r="'+rr.toFixed(1)+'" fill="url(#'+g+'p)"/>'}
  return s+'<circle cx="'+cx+'" cy="'+cy+'" r="'+(r*.72).toFixed(1)+'" fill="url(#'+g+'p)"/><circle cx="'+(cx-r*.3).toFixed(1)+'" cy="'+(cy-r*.32).toFixed(1)+'" r="'+(r*.22).toFixed(1)+'" fill="#fff"/></g>'}
-function GORRO(t){gid++;var g="navG"+gid,mini=t==="mini";
+function GORRO(esp){gid++;var g="navG"+gid,M=esp?'<g transform="translate(150,0) scale(-1,1)">':"<g>";
  var defs='<defs><linearGradient id="'+g+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--sec3)"/><stop offset=".5" style="stop-color:var(--sec)"/><stop offset="1" style="stop-color:var(--sec2)"/></linearGradient><radialGradient id="'+g+'p" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".7" stop-color="#f4f0f8"/><stop offset="1" stop-color="#d8d0e2"/></radialGradient><linearGradient id="'+g+'f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e2dbeb"/></linearGradient></defs>';
- if(!mini)return '<svg class="nav-gorro g-lana" viewBox="0 30 150 96" aria-hidden="true">'+defs
+ return '<svg class="nav-gorro g-lana" viewBox="0 30 150 96" aria-hidden="true">'+defs+M
   +'<path d="M18 86 C22 64 40 46 64 42 C82 39 94 42 102 50 C100 62 100 74 104 86 Z" fill="url(#'+g+')"/>'
   +'<path d="M32 80 C36 64 46 52 62 46 C55 56 52 68 52 80 Z" fill="#fff" opacity=".14"/>'
   +'<path d="M95 46 C99 58 99 70 103 80 C96 70 93 58 90 48 Z" style="fill:var(--sec2)" opacity=".45"/>'
@@ -4220,14 +4198,7 @@ function GORRO(t){gid++;var g="navG"+gid,mini=t==="mini";
   +'<path d="M103 74 C115 80 124 92 131 106 C122 96 112 88 102 84 Z" style="fill:var(--sec2)" opacity=".55"/>'
   +pompon(130,111,11,g)+'</g>'
   +'<path d="'+piel(8,120,84,17,7,6)+'" fill="url(#'+g+'f)"/>'
-  +'<g fill="none" stroke="#cfc6db" stroke-width="1.6" stroke-linecap="round"><path d="M22 93 q3 -3 6 0"/><path d="M50 91 q3 -3 6 0"/><path d="M80 91 q3 -3 6 0"/><path d="M102 93 q3 -3 6 0"/></g></svg>';
- return '<svg class="nav-gorro g-mini" viewBox="22 30 100 66" aria-hidden="true">'+defs
-  +'<path d="M34 84 C36 64 50 46 70 42 C82 40 90 44 94 50 C92 60 92 72 95 84 Z" fill="url(#'+g+')"/>'
-  +'<path d="M44 78 C47 64 55 52 66 47 C60 57 57 67 57 78 Z" fill="#fff" opacity=".15"/>'
-  +'<g class="g-punta"><path d="M88 46 C100 45 109 54 110 66 C111 71 110 75 108 79 C103 72 98 69 93 69 C92 61 91 53 88 46 Z" fill="url(#'+g+')"/>'
-  +'<path d="M93 69 C99 69 104 73 108 79 C102 76 97 75 93 75 Z" style="fill:var(--sec2)" opacity=".6"/>'
-  +pompon(108,83,9,g)+'</g>'
-  +'<path d="'+piel(26,103,84,13,5,5)+'" fill="url(#'+g+'f)"/></svg>'}
+  +'<g fill="none" stroke="#cfc6db" stroke-width="1.6" stroke-linecap="round"><path d="M22 93 q3 -3 6 0"/><path d="M50 91 q3 -3 6 0"/><path d="M80 91 q3 -3 6 0"/><path d="M102 93 q3 -3 6 0"/></g></g></svg>'}
 var RENO='<svg viewBox="0 0 120 150" aria-hidden="true"><g stroke="#2a1838" stroke-width="1.6" stroke-linejoin="round">'
  +'<g class="rn-cuerpo">'
  +'<ellipse cx="38" cy="142" rx="15" ry="7.5" fill="#a86b38"/><ellipse cx="82" cy="142" rx="15" ry="7.5" fill="#a86b38"/><ellipse cx="28" cy="144.5" rx="6" ry="4" fill="#3b2414"/><ellipse cx="92" cy="144.5" rx="6" ry="4" fill="#3b2414"/>'
@@ -4267,7 +4238,7 @@ var RENO='<svg viewBox="0 0 120 150" aria-hidden="true"><g stroke="#2a1838" stro
  +'<g class="rn-labios"><ellipse class="rn-sorbe" cx="60" cy="79.5" rx="3.6" ry="3" fill="#5b2a2a"/></g>'
  +'<g class="rn-cora" stroke="none"><path d="M54 22 C54 17 60 16 61 21 C62 16 68 17 68 22 C68 27 61 31 61 31 C61 31 54 27 54 22 Z" fill="#ff5a7a"/></g>'
  +'</g></svg>';
-function ponVasitos(){document.querySelectorAll(".vas").forEach(function(v){if(!v.querySelector(".nav-gorro"))v.insertAdjacentHTML("beforeend",GORRO("lana")+GORRO("mini"))})}
+function ponVasitos(){document.querySelectorAll(".vas").forEach(function(v){if(!v.querySelector(".nav-gorro"))v.insertAdjacentHTML("beforeend",GORRO(v.classList.contains("v2")))})}
 var CONT=null;
 function ponHero(){var h=CEL?document.querySelector(".m-hero"):document.getElementById("inicio");if(!h)return false;CONT=h;if(h.querySelector(".nav-reno"))return true;
  var n='<div class="nav-nieve" aria-hidden="true">',NC=CEL?44:64;for(var i=0;i<NC;i++){var cop=Math.random()<.3,s=(cop?6+Math.random()*6:3.5+Math.random()*5).toFixed(1);n+='<i'+(cop?' class="cop"':'')+' style="--x:'+(Math.random()*100).toFixed(1)+'%;--s:'+s+'px;--o:'+(.7+Math.random()*.3).toFixed(2)+';--d:'+(8+Math.random()*9).toFixed(1)+'s;--t:-'+(Math.random()*17).toFixed(1)+'s">'+(cop?'\u273B':'')+'</i>'}
@@ -4294,11 +4265,9 @@ var SH=0;function ubica(){if(!CONT)return;var rn=CONT.querySelector(".nav-reno")
  s.setProperty("--rw",w+"px");s.setProperty("--rx",Math.round(hr+(gap-w)/2+6-P.left)+"px");s.setProperty("--ry",Math.round(C2.bottom-P.top-w*1.25)+"px")}
 /* gorros: cuando los vasitos brindan (fiesta 60–78 %) el gorro se ladea hacia afuera para que no choquen; va sincronizado con la animación del vasito */
 var GA=[];function sincGorros(){if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;document.querySelectorAll(".vas").forEach(function(v,i){var f=v.getAnimations().filter(function(a){return /^fiesta/.test(a.animationName)})[0];if(!f)return;var d=f.effect.getTiming().duration,sg=v.classList.contains("v1")?-1:1;
- v.querySelectorAll(".nav-gorro").forEach(function(g,j){var k=i*4+j*2;if(!GA[k]){var b=parseFloat(getComputedStyle(g).rotate)||0,R=function(x){return(b+sg*x)+"deg"},K=function(o,tx,ty,r,sx,sy){return{offset:o,translate:(sg*tx)+"% "+ty+"%",rotate:R(r),transform:"scale("+sx+","+sy+")"}};
+ v.querySelectorAll(".nav-gorro").forEach(function(g,j){var k=i*4+j*2;if(!GA[k]){var b=parseFloat(getComputedStyle(g).rotate)||0,R=function(x){return(b+sg*x)+"deg"},K=function(o,r,sx,sy){return{offset:o,rotate:R(r),transform:"scale("+sx+","+sy+")"}};
    /* gorro: sigue al vasito con retraso (se estira al saltar, se aplasta al caer, se ladea hacia afuera al brindar y rebota al volver) */
-   GA[k]=g.animate([K(0,0,0,0,1,1),K(.1,0,-3,-4,.97,1.06),K(.14,0,0,3,1.02,.97),K(.18,0,0,-1.5,1,1),K(.22,0,-2,-3,.98,1.04),K(.27,0,0,2,1.03,.96),K(.31,0,0,0,1,1),
-    K(.36,0,2,0,1.06,.92),K(.4,0,-5,0,.96,1.08),K(.44,0,2,0,1.06,.92),K(.48,0,-5,0,.96,1.08),K(.52,0,2,0,1.05,.94),K(.56,0,0,0,.99,1.02),K(.59,0,0,0,1,1),
-    K(.65,28,10,24,1,1),K(.69,23,9,17,1,1),K(.73,26,9,21,1,1),K(.8,0,0,-5,1.02,.97),K(.84,0,0,3,1,1),K(.88,0,0,-1.5,1,1),K(.92,0,0,0,1,1),K(1,0,0,0,1,1)],{duration:d,iterations:Infinity,easing:"ease-in-out"});
+   GA[k]=g.animate([K(0,0,1,1),K(.1,-5,.98,1.04),K(.14,4,1.02,.98),K(.18,-2,1,1),K(.22,-4,.99,1.03),K(.27,3,1.02,.97),K(.31,0,1,1),K(.36,0,1.05,.94),K(.4,0,.97,1.05),K(.44,0,1.05,.94),K(.48,0,.97,1.05),K(.52,0,1.04,.95),K(.56,0,.99,1.02),K(.59,0,1,1),K(.65,15,1,1),K(.69,9,1,1),K(.73,12,1,1),K(.8,-6,1.02,.98),K(.84,3,1,1),K(.88,-1.5,1,1),K(.92,0,1,1),K(1,0,1,1)],{duration:d,iterations:Infinity,easing:"ease-in-out"});
    /* pompón: oscila amortiguado después de cada movimiento */
    var pu=g.querySelector(".g-punta"),P=function(o,r){return{offset:o,transform:"rotate("+r+"deg)"}};
    if(pu)GA[k+1]=pu.animate([P(0,0),P(.1,-14),P(.15,10),P(.2,-6),P(.25,3),P(.3,-9),P(.35,12),P(.4,-10),P(.45,10),P(.5,-9),P(.55,6),P(.6,-2),P(.66,22),P(.71,-11),P(.76,7),P(.82,-15),P(.87,8),P(.92,-3),P(.96,1),P(1,0)],{duration:d,iterations:Infinity,easing:"ease-in-out"})}
@@ -4306,17 +4275,7 @@ var GA=[];function sincGorros(){if(matchMedia("(prefers-reduced-motion:reduce)")
 /* parpadeo natural (al azar, a veces doble) */
 (function pestanea(){var r=document.querySelector(".nav-reno");if(r){r.classList.add("parpadea");setTimeout(function(){r.classList.remove("parpadea");if(Math.random()<.25)setTimeout(function(){r.classList.add("parpadea");setTimeout(function(){r.classList.remove("parpadea")},130)},180)},140)}setTimeout(pestanea,1800+Math.random()*3200)})();
 function aplica(){R.dataset.navc=st.c;R.dataset.navv=st.v;R.dataset.navn=st.d.indexOf("n")>-1?"1":"0";R.dataset.navl=st.d.indexOf("l")>-1?"1":"0";R.dataset.navr=st.r;
- ponVasitos();if(!ponHero()){setTimeout(aplica,250);return}ubica();marca();var u=new URLSearchParams(location.search);u.delete("navc");u.set("navv",st.v);u.set("navd",st.d);u.delete("navr");history.replaceState(null,"",location.pathname+"?"+u.toString())}
-R.classList.add("op-on-m");
-var dot=document.createElement("button");dot.type="button";dot.className="op-dot-m";dot.setAttribute("aria-label","Opciones para elegir");dot.textContent="✦";
-var pn=document.createElement("div");pn.className="op-panel-m";pn.setAttribute("role","dialog");pn.setAttribute("aria-label","Opciones para elegir");
-var bt=function(k,arr){return arr.map(function(o){return'<button type="button" data-'+k+'="'+o[0]+'"><b>'+o[0].toUpperCase()+'</b>'+o[1]+'</button>'}).join("")};
-pn.innerHTML='<h4>Opciones para elegir</h4><p>Vasitos</p><div class="op-g">'+bt("v",V)+'</div><p>Detalles (se pueden combinar)</p><div class="op-g">'+bt("d",D)+'</div><small>Toca una opción y la web cambia. Este panel no aparece en la web publicada.</small>';
-document.body.appendChild(pn);document.body.appendChild(dot);
-function marca(){pn.querySelectorAll("[data-c]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.c===st.c)});pn.querySelectorAll("[data-v]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.v===st.v)});pn.querySelectorAll("[data-d]").forEach(function(b){b.setAttribute("aria-pressed",st.d.indexOf(b.dataset.d)>-1)});pn.querySelectorAll("[data-r]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.r===st.r)})}
-var ab=true;try{ab=sessionStorage.getItem("op-abierto-m")!=="0"}catch(e){}R.classList.toggle("op-abierto-m",ab);
-dot.onclick=function(){ab=!R.classList.contains("op-abierto-m");R.classList.toggle("op-abierto-m",ab);try{sessionStorage.setItem("op-abierto-m",ab?"1":"0")}catch(e){}};
-pn.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;if(b.dataset.c)st.c=b.dataset.c;if(b.dataset.v)st.v=b.dataset.v;if(b.dataset.r)st.r=b.dataset.r;if(b.dataset.d){var x=b.dataset.d;st.d=st.d.indexOf(x)>-1?st.d.replace(x,""):st.d+x}aplica();scrollTo({top:0,behavior:"smooth"})});
+ ponVasitos();if(!ponHero()){setTimeout(aplica,250);return}ubica()}
 aplica();addEventListener("resize",ubica);addEventListener("load",ubica);setInterval(ubica,1500);setInterval(sincGorros,700);sincGorros();
 })();</script>
 <!-- OPCIONES-NAVIDAD fin -->
