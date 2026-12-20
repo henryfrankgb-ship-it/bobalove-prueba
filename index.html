@@ -2976,47 +2976,27 @@ footer a.foot-priv{color:inherit;text-decoration:underline;text-underline-offset
 <style id="op-navidad-css">
 .nav-nieve,.nav-reno,.nav-luces{display:none}
 /* paleta: acento = el color que NO es la portada; dorado = mango de la marca */
-html[data-navc="A"]{--sec:#d62839;--sec2:#9e1426;--sec3:#ff6b78;--b1:#ff3b4d;--b2:#ffd23f;--b3:#fff1c4}
 html[data-navc]{--tq:#d62839;--tqA:#e83a4b;--tqB:#c81d30;--tqD:#a8182c;--tqL:#ff9aa5;--g:#17603a;--g2:#2e9c5d}
-/* OPCIÓN 2 · Rojo navideño: fondo rojo y lo que era rojo pasa a verde pino */
-html[data-navc="B"]{--b1:#3fdc7c;--b2:#ffd23f;--b3:#fff1c4;--sec:#2e9c5d;--sec2:#17603a;--sec3:#6fd395;--tq:#17603a;--tqA:#2e9c5d;--tqB:#17603a;--tqD:#0b3d22;--tqL:#7fd39c;--g:#d62839;--g2:#d62839}
-/* OPCIÓN 3 · Lila Boba Love navideño (sugerencia): portada lila de la marca; rojo en lo que se toca y verde pino de segundo color */
+/* ELEGIDA por la jefa (Henry 20/12/2026): opción 3 Lila Boba Love navideño: portada lila de la marca; rojo en lo que se toca y verde pino de segundo color. Celular sin cambios; laptop con el MISMO lila profundo del celular */
+@media (min-width:761px){html[data-navc="C"]:root body #inicio{background:radial-gradient(ellipse at 62% 30%,#8a5bc4 0%,#5a2f94 52%,#2a1838 100%)!important}}
 html[data-navc="C"]{--sec:#d62839;--sec2:#9e1426;--sec3:#ff6b78;--b1:#ff3b4d;--b2:#ffd23f;--b3:#fff1c4}
-@media (max-width:760px){html[data-navc="B"]:root body .m-hero{background:radial-gradient(circle at 50% 40%,#e6505e 0%,#b01c2e 52%,#4a0610 100%)!important}}
-@media (min-width:761px){html[data-navc="B"]:root body #inicio{background:radial-gradient(ellipse at 62% 22%,#fff6f6 0%,#f7c3c8 38%,#cf2a3c 100%)!important}}
-@media (min-width:761px) and (prefers-color-scheme:dark){html[data-navc="B"]:root body #inicio{background:radial-gradient(ellipse at 62% 30%,#e6505e 0%,#b01c2e 52%,#4a0610 100%)!important}}
 /* laptop: sin las perlas oscuras sueltas de la portada (Henry 20/12/2026) */
-@media (min-width:761px){html[data-navc]:root body #inicio .hero-fx .rb.perla{display:none!important}}
-/* PANEL ✦ (celular, tablet y laptop) · OPCIONES-NAVIDAD-PANEL */
-.op-panel-m,.op-dot-m{display:none}
-html.op-on-m .op-dot-m{display:grid;position:fixed;left:14px;bottom:calc(118px + env(safe-area-inset-bottom,0px));z-index:2100;width:52px;height:52px;place-items:center;border:3px solid #fff;border-radius:50%;background:linear-gradient(115deg,#ffe066,#ffd23f 45%,#ffab3d);color:#2a1838;font:900 1.35rem/1 var(--body);box-shadow:0 8px 22px -6px rgba(0,0,0,.5);cursor:pointer}
-html.op-on-m.op-abierto-m .op-panel-m{display:block;position:fixed;left:12px;right:12px;bottom:calc(178px + env(safe-area-inset-bottom,0px));z-index:2100;max-height:60vh;overflow:auto;padding:14px;border-radius:20px;background:#fff;color:#2a1838;border:2px solid #2a1838;box-shadow:6px 6px 0 #6d3fa8,0 20px 40px -12px rgba(0,0,0,.45)}
+/* laptop: sobre el lila profundo, letras claras (como en modo oscuro) y burbujas/corazones claros, sin bolas oscuras, en modo claro y oscuro */
 @media (min-width:761px){
- html.op-on-m .op-dot-m{left:18px;bottom:70px}
- html.op-on-m.op-abierto-m .op-panel-m{right:auto;width:330px;left:18px;bottom:132px;max-height:calc(100vh - 170px)}
+ html[data-navc="C"]:root body #inicio{--ink:#f3eaf8;--muted:#cdbfd8;--taro:#c7a3ee;--taro-deep:#d9c0f5;--pink:#ffd9ef;color:#f3eaf8}
+ html[data-navc="C"]:root body #inicio .shop{color:#fff!important}
+ html[data-navc="C"]:root body #inicio .bub{background:rgba(255,255,255,.5)!important}
+ html[data-navc="C"]:root body #heroChips .hc-est{color:#ffd23f!important}
+ html[data-navc="C"]:root body #heroChips .hc-sub{color:#ece6f2!important}
 }
-.op-panel-m h4{margin:0 0 8px;font:900 1rem/1.2 var(--body)}
-.op-panel-m p{margin:10px 0 6px;font:800 .68rem/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#6d3fa8}
-.op-panel-m .op-g{display:grid;gap:6px}
-.op-panel-m button{display:flex;align-items:center;gap:8px;width:100%;padding:9px 10px;border:2px solid #e3cffa;border-radius:12px;background:#f7f1fd;color:#2a1838;font:700 .84rem/1.2 var(--body);text-align:left;cursor:pointer}
-.op-panel-m button b{display:grid;place-items:center;width:24px;height:24px;flex:none;border-radius:50%;background:#e3cffa;font-size:.76rem}
-.op-panel-m button i{display:block;font:500 .72rem/1.3 var(--body);font-style:normal;opacity:.8}
-.op-panel-m button[aria-pressed="true"]{background:#2a1838;color:#fff;border-color:#2a1838}
-.op-panel-m button[aria-pressed="true"] b{background:#ffd23f;color:#2a1838}
-.op-panel-m small{display:block;margin-top:10px;font:500 .72rem/1.35 var(--body);color:#6b5a77}
-/* OPCIONES-NAVIDAD-PANEL fin css */
+@media (min-width:761px){html[data-navc]:root body #inicio .hero-fx .rb.perla{display:none!important}}
 /* PORTADA · celular (fondo oscuro intenso) */
 @media (max-width:760px){
- html[data-navc="A"]:root body .m-hero{background:radial-gradient(circle at 50% 40%,#3f9e68 0%,#17603a 52%,#06210f 100%)!important}
  html[data-navc]:root body .m-logo-g img{box-shadow:0 0 0 calc(var(--lw,300px)*.0275) #fff,0 0 0 calc(var(--lw,300px)*.0275 + 3px) #ffd23f}
 }
-/* PORTADA · laptop y tablet (claro arriba, fuerte abajo; en modo oscuro, intenso como el celular) */
+/* laptop: nieve con sombra suave */
 @media (min-width:761px){
- html[data-navc="A"]:root body #inicio{background:radial-gradient(ellipse at 62% 22%,#f2fff7 0%,#b6eac6 38%,#3aa86a 100%)!important}
  html[data-navn="1"] body .nav-nieve i{box-shadow:0 0 3px rgba(40,20,60,.45)}
-}
-@media (min-width:761px) and (prefers-color-scheme:dark){
- html[data-navc="A"]:root body #inicio{background:radial-gradient(ellipse at 62% 30%,#3f9e68 0%,#17603a 52%,#06210f 100%)!important}
 }
 /* VASITOS · gorro de lana caído (elegido por Henry 20/12/2026): va PUESTO EN EL SORBETE (el sorbete entra bajo la piel blanca) y se tambalea sobre ese punto; la punta y el pompón caen hacia ADENTRO para no tapar los corazones lilas */
 .nav-gorro{display:none}
@@ -3397,7 +3377,7 @@ var mideBarra=(()=>{const tb=document.querySelector(".topbar"),r=document.docume
   </div>
 </dialog>
 
-<script src="productos-info.js?v=mxw4hlii"></script>
+<script src="productos-info.js?v=mxw6kv44"></script>
 <script>/* datos legales del pie (vienen de NEGOCIO en productos.js); si faltan, no se muestran; el Libro solo aparece si NEGOCIO.libro tiene enlace */
 (()=>{const N=typeof NEGOCIO==="object"?NEGOCIO:{};
  document.querySelectorAll("[data-si]").forEach(el=>{if(!N[el.dataset.si])el.remove()});
@@ -4240,7 +4220,7 @@ document.addEventListener("click",function(e){if(e.target.closest("[data-ck-abri
 <script>/* TODOS LOS DISPOSITIVOS · PRUEBA navideña (todo elegido) (Henry, 20/12/2026): PORTADA verde pino fija, RENO fijo "toma su bubble tea", gorro de lana en el sorbete, nieve y luces; ya sin panel ✦. Solo en pruebas: nunca en bobaloveperu.com */(function(){
 var H=location.hostname;if(/(^|\.)bobaloveperu\.com$/.test(H)||H==="webtestblp221026.netlify.app")return;
 var R=document.documentElement,q=new URLSearchParams(location.search),CEL=matchMedia("(max-width:760px)").matches;
-var st={c:({"1":"A","2":"B","3":"C"})[q.get("navc")]||"A",v:"2",d:"nl",r:"1"};
+var st={c:"C",v:"2",d:"nl",r:"1"};
 var gid=0;
 function piel(x0,x1,y,h,n,cv){var w=(x1-x0)/n,f=function(x){var t=(x-(x0+x1)/2)/((x1-x0)/2);return(y-cv*(1-t*t)).toFixed(1)},d="M"+x0+" "+f(x0),i,r;
  for(i=0;i<n;i++){var xa=x0+w*(i+1);r=(w*(i%2?.66:.58)).toFixed(1);d+=" A"+r+" "+r+" 0 0 1 "+xa.toFixed(1)+" "+f(xa)}
@@ -4312,9 +4292,9 @@ function ponHero(){var h=CEL?document.querySelector(".m-hero"):document.getEleme
 function fuegos(){if(matchMedia("(prefers-reduced-motion:reduce)").matches||!CONT||CONT.querySelector(".nav-fuegos"))return;
  var cv=document.createElement("canvas");cv.className="nav-fuegos";cv.setAttribute("aria-hidden","true");CONT.insertBefore(cv,CONT.firstChild);
  var cx=cv.getContext("2d"),W=0,Hh=0,DPR=Math.min(2,devicePixelRatio||1),ps=[],rk=[],corre=false,visible=true,pend=false,
-  claro=!CEL&&!matchMedia("(prefers-color-scheme:dark)").matches,
+  claro=false,
   PAL=[];
- function pal(){var c=R.dataset.navc,L=c==="B"?(claro?["#1f8a4c","#f2b705","#8a4fd1","#2e9c5d","#ff8a00"]:["#ffd23f","#ffffff","#7ee8a6","#ffe9a8","#c7f5d6"]):c==="C"?(claro?["#e01e37","#f2b705","#1f8a4c","#ff4f7b","#d62839"]:["#ff3b4d","#ffd23f","#ffffff","#4fd88a","#ff8ac2"]):(claro?["#e01e37","#f2b705","#8a4fd1","#ff4f7b","#d62839"]:["#ff3b4d","#ffd23f","#ffffff","#ff8ac2","#c7a3ee","#ff3b4d"]);return L[Math.floor(Math.random()*L.length)]}
+ function pal(){var L=["#ff3b4d","#ffd23f","#ffffff","#4fd88a","#ff8ac2"];return L[Math.floor(Math.random()*L.length)]}
  function mide(){var r=CONT.getBoundingClientRect();W=r.width;Hh=Math.min(r.height,CEL?r.height:innerHeight);cv.style.height=Hh+"px";cv.width=Math.round(W*DPR);cv.height=Math.round(Hh*DPR);cx.setTransform(DPR,0,0,DPR,0,0)}
  mide();addEventListener("resize",mide);
  function A(a,b){return a+Math.random()*(b-a)}
@@ -4368,18 +4348,6 @@ var GA=[];function sincGorros(){if(matchMedia("(prefers-reduced-motion:reduce)")
 (function pestanea(){var r=document.querySelector(".nav-reno");if(r){r.classList.add("parpadea");setTimeout(function(){r.classList.remove("parpadea");if(Math.random()<.25)setTimeout(function(){r.classList.add("parpadea");setTimeout(function(){r.classList.remove("parpadea")},130)},180)},140)}setTimeout(pestanea,1800+Math.random()*3200)})();
 function aplica(){R.dataset.navc=st.c;setTimeout(fuegos,0);R.dataset.navv=st.v;R.dataset.navn=st.d.indexOf("n")>-1?"1":"0";R.dataset.navl=st.d.indexOf("l")>-1?"1":"0";R.dataset.navr=st.r;
  ponVasitos();if(!ponHero()){setTimeout(aplica,250);return}ubica()}
-/* OPCIONES-NAVIDAD-PANEL script: colores de la temporada (Henry 20/12/2026) */
-R.classList.add("op-on-m");
-var dot=document.createElement("button");dot.type="button";dot.className="op-dot-m";dot.setAttribute("aria-label","Opciones para elegir");dot.textContent="✦";
-var pn=document.createElement("div");pn.className="op-panel-m";pn.setAttribute("role","dialog");pn.setAttribute("aria-label","Opciones para elegir");
-pn.innerHTML='<h4>Opciones para elegir</h4><p>Colores de Navidad</p><div class="op-g"><button type="button" data-c="A"><b>1</b><span>Verde pino<i>Fondo verde pino y rojo navideño en lo que se toca (actual)</i></span></button><button type="button" data-c="B"><b>2</b><span>Rojo navideño<i>Fondo rojo y verde pino en lo que se toca</i></span></button><button type="button" data-c="C"><b>3</b><span>Lila Boba Love navideño<i>Fondo lila de la marca, rojo en lo que se toca y verde pino de segundo color</i></span></button></div><small>Toca una opción y la web cambia. Este panel no aparece en la web publicada.</small>';
-document.body.appendChild(pn);document.body.appendChild(dot);
-function marca(){pn.querySelectorAll("[data-c]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.c===st.c)})}
-var ab=true;try{ab=sessionStorage.getItem("op-abierto-m")!=="0"}catch(e){}R.classList.toggle("op-abierto-m",ab);
-dot.onclick=function(){ab=!R.classList.contains("op-abierto-m");R.classList.toggle("op-abierto-m",ab);try{sessionStorage.setItem("op-abierto-m",ab?"1":"0")}catch(e){}};
-pn.addEventListener("click",function(e){var b=e.target.closest("button");if(!b||!b.dataset.c)return;st.c=b.dataset.c;R.dataset.navc=st.c;marca();var u=new URLSearchParams(location.search);["navv","navd","navr"].forEach(function(k){u.delete(k)});u.set("navc",{A:"1",B:"2",C:"3"}[st.c]);history.replaceState(null,"",location.pathname+"?"+u.toString())});
-marca();
-/* OPCIONES-NAVIDAD-PANEL fin script */
 aplica();addEventListener("resize",ubica);addEventListener("load",ubica);setInterval(ubica,1500);setInterval(sincGorros,700);sincGorros();
 })();</script>
 <!-- OPCIONES-NAVIDAD fin -->
