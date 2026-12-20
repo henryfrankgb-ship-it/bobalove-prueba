@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="es">
 <head>
+<meta name="robots" content="noindex,nofollow">
 
 <meta charset="utf-8">
-<meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <script>/* estructura por aparato (decidido 02/11/2026): celular = diseño de celular a 430 px que se ajusta a la pantalla; iPad = diseño de laptop a 1280 px reducido; laptop = diseño de laptop normal */
 (function(){var m=document.querySelector('meta[name=viewport]'),s=Math.min(screen.width,screen.height),w=/[?&]vista=laptop/.test(location.search)?1366:!s?0:s<600?430:s<1100?1280:0;if(w&&m)m.content='width='+w})()</script>
@@ -2973,58 +2973,66 @@ footer a.foot-priv{color:inherit;text-decoration:underline;text-underline-offset
 .foot-ck{background:none;border:0;padding:0;margin:0;color:inherit;font:inherit;font-size:.8em;opacity:.85;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 </style>
 <!-- COOKIES-GA fin css -->
-<!-- OPCIONES-NAVIDAD inicio (Henry, 20/12/2026): PRUEBA de conceptos navideños en TODOS los dispositivos con panel ✦. Solo en pruebas; al elegir, dejar fijo lo elegido y borrar todo entre estos marcadores. La franja mango y la zona de la hora NO cambian (REGLA PERMANENTE) -->
+<!-- OPCIONES-NAVIDAD inicio (Henry, 20/12/2026, v2): PRUEBA navideña en TODOS los dispositivos con panel ✦. Portada: A Verde pino (acento rojo) o B Rojo Navidad (acento verde); el acento va en gorros, luces y bufanda del reno; el dorado (mango de la marca) es el tercer color. Solo en pruebas; al elegir, dejar fijo lo elegido y borrar todo entre estos marcadores. La franja mango y la zona de la hora NO cambian (REGLA PERMANENTE) -->
 <style id="op-navidad-css">
-.nav-gorro,.nav-astas,.nav-nieve,.nav-reno,.nav-luces,.op-panel-m,.op-dot-m{display:none}
-/* COLORES · celular: la portada oscura */
+.nav-gorro,.nav-nieve,.nav-reno,.nav-trineo,.nav-luces,.op-panel-m,.op-dot-m{display:none}
+/* paleta: acento = el color que NO es la portada; dorado = mango de la marca */
+html[data-navc="A"]{--sec:#d62839;--sec2:#9e1426;--sec3:#ff6b78;--b1:#ff3b4d;--b2:#ffd23f;--b3:#fff1c4}
+html[data-navc="B"]{--sec:#2e9c5d;--sec2:#155c36;--sec3:#6fd69a;--b1:#3ad16f;--b2:#ffd23f;--b3:#fff1c4}
+/* PORTADA · celular (fondo oscuro intenso) */
 @media (max-width:760px){
+ html[data-navc="A"]:root body .m-hero{background:radial-gradient(circle at 50% 40%,#3f9e68 0%,#17603a 52%,#06210f 100%)!important}
  html[data-navc="B"]:root body .m-hero{background:radial-gradient(circle at 50% 40%,#e8475a 0%,#a8182c 50%,#3d0712 100%)!important}
- html[data-navc="C"]:root body .m-hero{background:radial-gradient(circle at 50% 40%,#3f9e68 0%,#17603a 52%,#06210f 100%)!important}
- html[data-navc="D"]:root body .m-hero{background:radial-gradient(circle at 50% 38%,#5d72c4 0%,#24306b 52%,#0a0f2e 100%)!important}
- html[data-navc="B"]:root body .m-logo-g img,html[data-navc="C"]:root body .m-logo-g img,html[data-navc="D"]:root body .m-logo-g img{box-shadow:0 0 0 calc(var(--lw,300px)*.0275) #fff,0 0 0 calc(var(--lw,300px)*.0275 + 3px) #ffe066}
- html[data-navr="1"] body .nav-reno{right:4px;top:46px;width:84px}
+ html[data-navc]:root body .m-logo-g img{box-shadow:0 0 0 calc(var(--lw,300px)*.0275) #fff,0 0 0 calc(var(--lw,300px)*.0275 + 3px) #ffd23f}
 }
-/* COLORES · laptop y tablet: el fondo claro del inicio toma un tono navideño suave (las letras siguen legibles) */
+/* PORTADA · laptop y tablet (claro arriba, fuerte abajo; en modo oscuro, intenso como el celular) */
 @media (min-width:761px){
+ html[data-navc="A"]:root body #inicio{background:radial-gradient(ellipse at 62% 22%,#f2fff7 0%,#b6eac6 38%,#3aa86a 100%)!important}
  html[data-navc="B"]:root body #inicio{background:radial-gradient(ellipse at 62% 22%,#fff4f6 0%,#ffc2cc 38%,#ee5c6d 100%)!important}
- html[data-navc="C"]:root body #inicio{background:radial-gradient(ellipse at 62% 22%,#f2fff7 0%,#b6eac6 38%,#3aa86a 100%)!important}
- html[data-navc="D"]:root body #inicio{background:radial-gradient(ellipse at 62% 22%,#f4f6ff 0%,#c0ccfb 38%,#5a6fc2 100%)!important}
- html[data-navr="1"] body .nav-reno{left:calc(50% - 40px);top:190px;width:115px}
+ html[data-navn="1"] body .nav-nieve i{box-shadow:0 0 3px rgba(40,20,60,.45)}
 }
-/* laptop y tablet en MODO OSCURO: colores intensos como en el celular (con fondo claro, las letras blancas no se leían; captura de Henry 20/12/2026) */
 @media (min-width:761px) and (prefers-color-scheme:dark){
+ html[data-navc="A"]:root body #inicio{background:radial-gradient(ellipse at 62% 30%,#3f9e68 0%,#17603a 52%,#06210f 100%)!important}
  html[data-navc="B"]:root body #inicio{background:radial-gradient(ellipse at 62% 30%,#e8475a 0%,#a8182c 50%,#3d0712 100%)!important}
- html[data-navc="C"]:root body #inicio{background:radial-gradient(ellipse at 62% 30%,#3f9e68 0%,#17603a 52%,#06210f 100%)!important}
- html[data-navc="D"]:root body #inicio{background:radial-gradient(ellipse at 62% 30%,#5d72c4 0%,#24306b 52%,#0a0f2e 100%)!important}
- html[data-navn="1"] body .nav-nieve i{background:#fff;box-shadow:0 0 3px rgba(109,63,168,.55)}
 }
-/* VASITOS: gorro de Papá Noel o astas de reno (se mueven con el vasito) */
-html[data-navv="2"] body .vas .nav-gorro,html[data-navv="3"] body .vas .nav-astas{display:block;position:absolute;z-index:3;pointer-events:none}
-.vas .nav-gorro{width:66%;left:16%;top:-1%;rotate:-14deg;filter:drop-shadow(0 3px 3px rgba(0,0,0,.35))}
-.vas.v2 .nav-gorro{left:12%;top:0;rotate:12deg;scale:-1 1}
-.vas .nav-astas{width:78%;left:9%;top:-4%;filter:drop-shadow(0 2px 2px rgba(0,0,0,.3))}
-.vas.v2 .nav-astas{left:5%;top:-3%}
-/* DETALLES: nieve, reno bailando y luces (se pueden combinar) */
+/* VASITOS · gorro de Papá Noel estilizado: va SOBRE la tapa, la banda de piel termina antes de las pestañas y del moño */
+html[data-navv="2"] body .vas .nav-gorro{display:block;position:absolute;z-index:3;pointer-events:none;width:60%;left:22%;top:-11%;rotate:-10deg;filter:drop-shadow(0 4px 4px rgba(0,0,0,.28))}
+html[data-navv="2"] body .vas.v2 .nav-gorro{left:17%;top:-10%;rotate:9deg}
+/* DETALLES · nieve y luces */
 html[data-navn="1"] body .nav-nieve{display:block;position:absolute;inset:0;z-index:5;pointer-events:none;overflow:hidden}
 .nav-nieve i{position:absolute;top:-12px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;background:#fff;opacity:var(--o);animation:navCae var(--d) linear var(--t) infinite}
-html[data-navr="1"] body .nav-reno{display:block;position:absolute;z-index:6;pointer-events:none}
-.nav-reno svg{display:block;width:100%;height:auto;overflow:visible;animation:navBaila 1.3s ease-in-out infinite;transform-origin:50% 92%}
-.nav-reno .rn-bi{transform-box:fill-box;transform-origin:100% 100%;animation:navBrazoI .65s ease-in-out infinite alternate}
-.nav-reno .rn-bd{transform-box:fill-box;transform-origin:0 100%;animation:navBrazoD .65s ease-in-out infinite alternate}
-.nav-reno .rn-pi{animation:navPie .65s ease-in-out infinite alternate}
-.nav-reno .rn-pd{animation:navPie .65s ease-in-out -.65s infinite alternate}
-.nav-reno .rn-nariz{animation:navNariz 1.3s ease-in-out infinite}
 html[data-navl="1"] body .nav-luces{display:block;position:absolute;left:0;right:0;top:-4px;height:44px;z-index:7;pointer-events:none}
 .nav-luces svg{display:block;width:100%;height:100%;overflow:visible}
 .nav-luces .bombi{animation:navBrilla 1.6s ease-in-out infinite}
 .nav-luces .bombi:nth-of-type(2n){animation-delay:-.8s}
 .nav-luces .bombi:nth-of-type(3n){animation-delay:-.4s}
+.nav-luces .c1{fill:var(--b1);filter:drop-shadow(0 0 4px var(--b1))}.nav-luces .c2{fill:var(--b2);filter:drop-shadow(0 0 4px var(--b2))}.nav-luces .c3{fill:var(--b3);filter:drop-shadow(0 0 4px var(--b3))}
+/* RENO · 1 se asoma por detrás (del logo en celular, de los vasitos en laptop) y saluda; 3 baila junto a los vasitos */
+html[data-navr="1"] body .nav-reno,html[data-navr="3"] body .nav-reno{display:block;position:absolute;left:var(--rx,0);top:var(--ry,0);width:var(--rw,80px);pointer-events:none}
+html[data-navr="1"] body .nav-reno{z-index:1;animation:navAsoma 9s cubic-bezier(.45,0,.3,1) infinite}
+html[data-navr="1"] body .cup-wrap>.nav-reno{z-index:auto}
+.nav-reno svg{rotate:var(--rb,0deg)}
+html[data-navr="3"] body .nav-reno{z-index:6}
+html[data-navr="3"] body .nav-reno svg{animation:navBaila 1.3s ease-in-out infinite}
+.nav-reno svg{display:block;width:100%;height:auto;overflow:visible;transform-origin:50% 92%}
+.nav-reno .rn-bufanda{fill:var(--sec)}
+.nav-reno .rn-bi{transform-box:fill-box;transform-origin:100% 100%;animation:navBrazoI .65s ease-in-out infinite alternate}
+.nav-reno .rn-bd{transform-box:fill-box;transform-origin:0 100%;animation:navBrazoD .65s ease-in-out infinite alternate}
+.nav-reno .rn-pi{animation:navPie .65s ease-in-out infinite alternate}
+.nav-reno .rn-pd{animation:navPie .65s ease-in-out -.65s infinite alternate}
+.nav-reno .rn-nariz{animation:navNariz 1.3s ease-in-out infinite}
+/* RENO · 2 cruza volando con el trineo cada 14 s */
+html[data-navr="2"] body .nav-trineo{display:block;position:absolute;left:0;top:var(--ty,18px);width:var(--tw,170px);z-index:6;pointer-events:none;animation:navVuela 14s linear infinite}
+.nav-trineo svg{display:block;width:100%;height:auto;overflow:visible;animation:navOla 1.4s ease-in-out infinite}
+.nav-trineo .tr-cuerpo{fill:var(--sec)}.nav-trineo .tr-sombra{fill:var(--sec2)}
+.nav-trineo .tr-pata{animation:navGalope .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 0}
+.nav-trineo .tr-pata.b{animation-delay:-.25s}
 /* panel ✦ (celular, tablet y laptop) */
 html.op-on-m .op-dot-m{display:grid;position:fixed;left:14px;bottom:calc(118px + env(safe-area-inset-bottom,0px));z-index:2100;width:52px;height:52px;place-items:center;border:3px solid #fff;border-radius:50%;background:linear-gradient(115deg,#ffe066,#ffd23f 45%,#ffab3d);color:#2a1838;font:900 1.35rem/1 var(--body);box-shadow:0 8px 22px -6px rgba(0,0,0,.5);cursor:pointer}
 html.op-on-m.op-abierto-m .op-panel-m{display:block;position:fixed;left:12px;right:12px;bottom:calc(178px + env(safe-area-inset-bottom,0px));z-index:2100;max-height:60vh;overflow:auto;padding:14px;border-radius:20px;background:#fff;color:#2a1838;border:2px solid #2a1838;box-shadow:6px 6px 0 #6d3fa8,0 20px 40px -12px rgba(0,0,0,.45)}
 @media (min-width:761px){
  html.op-on-m .op-dot-m{left:18px;bottom:70px}
- html.op-on-m.op-abierto-m .op-panel-m{right:auto;width:340px;left:18px;bottom:132px;max-height:calc(100vh - 170px)}
+ html.op-on-m.op-abierto-m .op-panel-m{right:auto;width:360px;left:18px;bottom:132px;max-height:calc(100vh - 170px)}
 }
 .op-panel-m h4{margin:0 0 8px;font:900 1rem/1.2 var(--body)}
 .op-panel-m p{margin:10px 0 6px;font:800 .68rem/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#6d3fa8}
@@ -3036,12 +3044,16 @@ html.op-on-m.op-abierto-m .op-panel-m{display:block;position:fixed;left:12px;rig
 .op-panel-m small{display:block;margin-top:10px;font:500 .72rem/1.35 var(--body);color:#6b5a77}
 @keyframes navCae{0%{transform:translate(0,0)}50%{transform:translate(14px,45vh)}100%{transform:translate(-6px,110vh)}}
 @keyframes navBaila{0%,100%{transform:translateY(0) rotate(-7deg)}25%{transform:translateY(-9px) rotate(0)}50%{transform:translateY(0) rotate(7deg)}75%{transform:translateY(-9px) rotate(0)}}
+@keyframes navAsoma{0%,12%{transform:translate(var(--hx,0),var(--hy,0))}22%{transform:translate(0,0) rotate(6deg)}30%,58%{transform:translate(0,0) rotate(0)}44%{transform:translate(0,0) rotate(-5deg)}68%,100%{transform:translate(var(--hx,0),var(--hy,0))}}
+@keyframes navVuela{0%{transform:translate(calc(var(--tw,170px)*-1.2),18px)}55%{transform:translate(calc(var(--cw,430px) + 20px),-6px)}100%{transform:translate(calc(var(--cw,430px) + 20px),-6px)}}
+@keyframes navOla{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-7px) rotate(2deg)}}
+@keyframes navGalope{from{transform:rotate(-22deg)}to{transform:rotate(22deg)}}
 @keyframes navBrazoI{from{transform:rotate(-25deg)}to{transform:rotate(25deg)}}
 @keyframes navBrazoD{from{transform:rotate(25deg)}to{transform:rotate(-25deg)}}
 @keyframes navPie{from{transform:translateY(0)}to{transform:translateY(-5px)}}
 @keyframes navNariz{0%,100%{filter:drop-shadow(0 0 2px #ff2b3d)}50%{filter:drop-shadow(0 0 9px #ff5a6a)}}
 @keyframes navBrilla{0%,100%{opacity:1}50%{opacity:.35}}
-@media (prefers-reduced-motion:reduce){.nav-nieve i,.nav-reno svg,.nav-reno *,.nav-luces .bombi{animation:none!important}}
+@media (prefers-reduced-motion:reduce){.nav-nieve i,.nav-reno,.nav-reno *,.nav-trineo,.nav-trineo *,.nav-luces .bombi{animation:none!important}}
 </style>
 <!-- OPCIONES-NAVIDAD fin css -->
 </head>
@@ -3320,7 +3332,7 @@ var mideBarra=(()=>{const tb=document.querySelector(".topbar"),r=document.docume
   </div>
 </dialog>
 
-<script src="productos-info.js?v=mxw0tku4"></script>
+<script src="productos-info.js?v=mxw1jh1m"></script>
 <script>/* datos legales del pie (vienen de NEGOCIO en productos.js); si faltan, no se muestran; el Libro solo aparece si NEGOCIO.libro tiene enlace */
 (()=>{const N=typeof NEGOCIO==="object"?NEGOCIO:{};
  document.querySelectorAll("[data-si]").forEach(el=>{if(!N[el.dataset.si])el.remove()});
@@ -4160,37 +4172,68 @@ document.addEventListener("click",function(e){if(e.target.closest("[data-ck-abri
 })();</script>
 <!-- COOKIES-GA fin -->
 <!-- OPCIONES-NAVIDAD inicio script -->
-<script>/* TODOS LOS DISPOSITIVOS · PRUEBA navideña con panel ✦ (Henry, 20/12/2026): COLORES (A–D), VASITOS (1–3) y DETALLES (nieve, reno, luces; se combinan). Solo en pruebas: nunca en bobaloveperu.com */(function(){
+<script>/* TODOS LOS DISPOSITIVOS · PRUEBA navideña v2 con panel ✦ (Henry, 20/12/2026): PORTADA (A verde pino / B rojo Navidad), VASITOS (1 sin / 2 gorro), DETALLES (nieve, luces; se combinan) y RENO (0 sin, 1 se asoma, 2 trineo, 3 baila). Solo en pruebas: nunca en bobaloveperu.com */(function(){
 var H=location.hostname;if(/(^|\.)bobaloveperu\.com$/.test(H)||H==="webtestblp221026.netlify.app")return;
 var R=document.documentElement,q=new URLSearchParams(location.search),CEL=matchMedia("(max-width:760px)").matches;
-var C=[["A","Colores de siempre"],["B","Rojo Navidad"],["C","Verde pino"],["D","Noche nevada"]],V=[["1","Sin accesorios"],["2","Gorro de Papá Noel"],["3","Astas de reno"]],D=[["n","Nieve cayendo"],["r","Reno bailando"],["l","Luces de colores"]];
-var st={c:q.get("navc")||"B",v:q.get("navv")||"2",d:q.has("navd")?q.get("navd"):"nrl"};
-var GORRO='<svg class="nav-gorro" viewBox="0 0 100 78" aria-hidden="true"><path d="M10 60 C20 30 46 6 80 10 C88 11 92 16 90 22 C78 30 72 44 74 60 Z" fill="#d62839"/><path d="M44 60 C52 40 66 24 86 18 C78 30 72 44 74 60 Z" fill="#a8182c"/><rect x="2" y="54" width="82" height="17" rx="8.5" fill="#fff"/><rect x="2" y="54" width="82" height="6" rx="3" fill="#f3eef6"/><circle cx="89" cy="17" r="9.5" fill="#fff"/><circle cx="86" cy="14" r="3" fill="#f3eef6"/></svg>';
-var ASTAS='<svg class="nav-astas" viewBox="0 0 120 60" aria-hidden="true"><g fill="none" stroke="#7a4a22" stroke-width="7" stroke-linecap="round"><path d="M34 52 C30 36 22 26 12 18"/><path d="M24 30 C18 30 10 32 4 30"/><path d="M18 22 C18 14 16 8 12 2"/><path d="M86 52 C90 36 98 26 108 18"/><path d="M96 30 C102 30 110 32 116 30"/><path d="M102 22 C102 14 104 8 108 2"/></g><path d="M22 54 Q60 40 98 54" fill="none" stroke="#d62839" stroke-width="7" stroke-linecap="round"/><circle cx="60" cy="47" r="5" fill="#ffe066"/></svg>';
-var RENO='<svg viewBox="0 0 100 132" aria-hidden="true"><g class="rn-pi"><rect x="35" y="98" width="10" height="26" rx="5" fill="#6b4220"/><rect x="33" y="118" width="14" height="8" rx="4" fill="#2a1838"/></g><g class="rn-pd"><rect x="55" y="98" width="10" height="26" rx="5" fill="#6b4220"/><rect x="53" y="118" width="14" height="8" rx="4" fill="#2a1838"/></g><path class="rn-bi" d="M32 80 Q20 72 14 60" fill="none" stroke="#6b4220" stroke-width="8" stroke-linecap="round"/><path class="rn-bd" d="M68 80 Q80 72 86 60" fill="none" stroke="#6b4220" stroke-width="8" stroke-linecap="round"/><ellipse cx="50" cy="86" rx="22" ry="20" fill="#9a6532"/><ellipse cx="50" cy="90" rx="13" ry="13" fill="#e8c393"/><rect x="31" y="64" width="38" height="9" rx="4.5" fill="#d62839"/><path d="M60 70 L66 86 L58 85 Z" fill="#d62839"/><g fill="none" stroke="#5b3a1a" stroke-width="4.5" stroke-linecap="round"><path d="M40 30 C36 18 31 13 27 5"/><path d="M33 17 C28 17 24 15 20 12"/><path d="M60 30 C64 18 69 13 73 5"/><path d="M67 17 C72 17 76 15 80 12"/></g><ellipse cx="29" cy="38" rx="8" ry="4.5" fill="#9a6532" transform="rotate(-25 29 38)"/><ellipse cx="71" cy="38" rx="8" ry="4.5" fill="#9a6532" transform="rotate(25 71 38)"/><circle cx="50" cy="46" r="20" fill="#9a6532"/><ellipse cx="50" cy="56" rx="12" ry="8.5" fill="#e8c393"/><circle cx="43" cy="42" r="2.8" fill="#1b1320"/><circle cx="57" cy="42" r="2.8" fill="#1b1320"/><circle cx="44" cy="41" r="1" fill="#fff"/><circle cx="58" cy="41" r="1" fill="#fff"/><path d="M44 60 Q50 64 56 60" fill="none" stroke="#5b3a1a" stroke-width="2" stroke-linecap="round"/><circle class="rn-nariz" cx="50" cy="51" r="6" fill="#ff2b3d"/><circle cx="48" cy="49" r="1.8" fill="#ffb3bb"/></svg>';
-function ponVasitos(){document.querySelectorAll(".vas").forEach(function(v){if(!v.querySelector(".nav-gorro"))v.insertAdjacentHTML("beforeend",GORRO+ASTAS)})}
-function ponHero(){var h=CEL?document.querySelector(".m-hero"):document.getElementById("inicio");if(!h)return false;if(h.querySelector(".nav-nieve"))return true;
+var C=[["A","Verde pino (acento rojo)"],["B","Rojo Navidad (acento verde)"]],V=[["1","Sin accesorios"],["2","Gorro de Papá Noel"]],D=[["n","Nieve cayendo"],["l","Luces de colores"]],RN=[["0","Sin reno"],["1","Se asoma y saluda"],["2","Cruza volando en trineo"],["3","Baila junto a los vasitos"]];
+var st={c:q.get("navc")||"A",v:q.get("navv")||"2",d:q.has("navd")?q.get("navd"):"nl",r:q.get("navr")||"1"};
+if(!/^[AB]$/.test(st.c))st.c="A";if(!/^[12]$/.test(st.v))st.v="2";if(!/^[0-3]$/.test(st.r))st.r="1";
+var gid=0;function GORRO(){gid++;var g="navG"+gid;return '<svg class="nav-gorro" viewBox="0 0 120 100" aria-hidden="true"><defs><linearGradient id="'+g+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--sec3)"/><stop offset=".45" style="stop-color:var(--sec)"/><stop offset="1" style="stop-color:var(--sec2)"/></linearGradient><radialGradient id="'+g+'p" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#dcd6e6"/></radialGradient></defs>'
+ +'<path d="M16 76 C20 46 40 20 70 13 C90 9 106 15 112 30 C104 27 96 28 90 34 C82 46 80 60 84 76 Z" fill="url(#'+g+')"/>'
+ +'<path d="M30 70 C36 46 52 28 72 22 C62 32 54 48 52 70 Z" fill="#fff" opacity=".16"/>'
+ +'<path d="M6 74 Q60 60 114 74 Q116 82 112 88 Q60 76 8 90 Q3 82 6 74 Z" fill="#fff"/>'
+ +'<path d="M8 88 Q60 75 112 87" fill="none" stroke="#dcd6e6" stroke-width="3" stroke-linecap="round"/>'
+ +'<g fill="#fff"><circle cx="14" cy="76" r="5"/><circle cx="30" cy="71" r="5"/><circle cx="48" cy="68" r="5"/><circle cx="66" cy="67" r="5"/><circle cx="84" cy="69" r="5"/><circle cx="100" cy="72" r="5"/></g>'
+ +'<circle cx="111" cy="31" r="10" fill="url(#'+g+'p)"/><circle cx="108" cy="27" r="3" fill="#fff"/></svg>'}
+var RENO='<svg viewBox="0 0 100 132" aria-hidden="true"><g class="rn-pi"><rect x="35" y="98" width="10" height="26" rx="5" fill="#6b4220"/><rect x="33" y="118" width="14" height="8" rx="4" fill="#2a1838"/></g><g class="rn-pd"><rect x="55" y="98" width="10" height="26" rx="5" fill="#6b4220"/><rect x="53" y="118" width="14" height="8" rx="4" fill="#2a1838"/></g><path class="rn-bi" d="M32 80 Q20 72 14 60" fill="none" stroke="#6b4220" stroke-width="8" stroke-linecap="round"/><path class="rn-bd" d="M68 80 Q80 72 86 60" fill="none" stroke="#6b4220" stroke-width="8" stroke-linecap="round"/><ellipse cx="50" cy="86" rx="22" ry="20" fill="#9a6532"/><ellipse cx="50" cy="90" rx="13" ry="13" fill="#e8c393"/><rect class="rn-bufanda" x="31" y="64" width="38" height="9" rx="4.5"/><path class="rn-bufanda" d="M60 70 L66 86 L58 85 Z"/><g fill="none" stroke="#5b3a1a" stroke-width="4.5" stroke-linecap="round"><path d="M40 30 C36 18 31 13 27 5"/><path d="M33 17 C28 17 24 15 20 12"/><path d="M60 30 C64 18 69 13 73 5"/><path d="M67 17 C72 17 76 15 80 12"/></g><ellipse cx="29" cy="38" rx="8" ry="4.5" fill="#9a6532" transform="rotate(-25 29 38)"/><ellipse cx="71" cy="38" rx="8" ry="4.5" fill="#9a6532" transform="rotate(25 71 38)"/><circle cx="50" cy="46" r="20" fill="#9a6532"/><ellipse cx="50" cy="56" rx="12" ry="8.5" fill="#e8c393"/><circle cx="43" cy="42" r="2.8" fill="#1b1320"/><circle cx="57" cy="42" r="2.8" fill="#1b1320"/><circle cx="44" cy="41" r="1" fill="#fff"/><circle cx="58" cy="41" r="1" fill="#fff"/><path d="M44 60 Q50 64 56 60" fill="none" stroke="#5b3a1a" stroke-width="2" stroke-linecap="round"/><circle class="rn-nariz" cx="50" cy="51" r="6" fill="#ff2b3d"/><circle cx="48" cy="49" r="1.8" fill="#ffb3bb"/></svg>';
+var TRINEO='<svg viewBox="0 0 230 96" aria-hidden="true">'
+ +'<path d="M104 54 L146 50" stroke="#ffd23f" stroke-width="2.5"/>'
+ +'<path class="tr-cuerpo" d="M8 36 Q8 66 40 68 L98 68 Q110 68 112 56 L112 30 Q92 42 60 38 L20 34 Z"/><path class="tr-sombra" d="M14 58 Q22 66 40 68 L98 68 Q106 68 110 62 Q70 64 14 58 Z"/>'
+ +'<path d="M8 36 Q8 30 16 30" fill="none" stroke="#ffd23f" stroke-width="3.5" stroke-linecap="round"/><path d="M2 80 L100 80 Q118 80 120 66" fill="none" stroke="#ffd23f" stroke-width="4" stroke-linecap="round"/><path d="M34 68 L30 80 M84 68 L88 80" stroke="#ffd23f" stroke-width="3"/>'
+ +'<rect x="30" y="16" width="22" height="20" rx="2" fill="#ffd23f"/><rect x="39" y="16" width="4" height="20" class="tr-cuerpo"/><path d="M41 16 Q34 8 31 13 Q35 17 41 16 Q48 8 51 13 Q47 17 41 16 Z" class="tr-cuerpo"/>'
+ +'<rect x="56" y="22" width="18" height="16" rx="2" fill="#fff"/><rect x="63" y="22" width="4" height="16" fill="#ffd23f"/>'
+ +'<g stroke="#6b4220" stroke-width="5" stroke-linecap="round"><path class="tr-pata" d="M158 60 L150 78"/><path class="tr-pata b" d="M166 60 L174 78"/><path class="tr-pata b" d="M188 58 L184 78"/><path class="tr-pata" d="M196 58 L206 74"/></g>'
+ +'<ellipse cx="176" cy="52" rx="30" ry="13" fill="#9a6532"/><path d="M196 46 Q204 34 210 30 L216 38 Q208 44 204 52 Z" fill="#9a6532"/><ellipse cx="214" cy="30" rx="12" ry="8.5" fill="#9a6532"/>'
+ +'<path d="M148 48 Q142 44 144 40" stroke="#9a6532" stroke-width="5" stroke-linecap="round" fill="none"/>'
+ +'<g fill="none" stroke="#5b3a1a" stroke-width="3" stroke-linecap="round"><path d="M210 22 C206 12 200 8 196 2"/><path d="M204 12 C200 12 196 10 194 8"/><path d="M216 22 C218 12 222 8 226 4"/></g>'
+ +'<circle cx="217" cy="27" r="1.8" fill="#1b1320"/><circle cx="226" cy="31" r="4" fill="#ff2b3d" style="filter:drop-shadow(0 0 4px #ff5a6a)"/>'
+ +'<rect x="168" y="44" width="14" height="6" rx="3" class="tr-cuerpo"/></svg>';
+function ponVasitos(){document.querySelectorAll(".vas").forEach(function(v){if(!v.querySelector(".nav-gorro"))v.insertAdjacentHTML("beforeend",GORRO())})}
+var CONT=null;
+function ponHero(){var h=CEL?document.querySelector(".m-hero"):document.getElementById("inicio");if(!h)return false;CONT=h;if(h.querySelector(".nav-nieve"))return true;
  var n='<div class="nav-nieve" aria-hidden="true">';for(var i=0;i<34;i++){var s=(3+Math.random()*5).toFixed(1);n+='<i style="--x:'+(Math.random()*100).toFixed(1)+'%;--s:'+s+'px;--o:'+(.5+Math.random()*.5).toFixed(2)+';--d:'+(7+Math.random()*7).toFixed(1)+'s;--t:-'+(Math.random()*14).toFixed(1)+'s"></i>'}
- h.insertAdjacentHTML("beforeend",n+'</div><div class="nav-reno" aria-hidden="true">'+RENO+'</div><div class="nav-luces" aria-hidden="true"></div>');
- /* guirnalda del ancho real de la portada: tramos de ~215 px que cuelgan */
+ h.insertAdjacentHTML("beforeend",n+'</div><div class="nav-trineo" aria-hidden="true">'+TRINEO+'</div><div class="nav-luces" aria-hidden="true"></div>');
+ var rh=document.createElement("div");rh.className="nav-reno";rh.setAttribute("aria-hidden","true");rh.innerHTML=RENO;var cwp=h.querySelector(".cup-wrap");if(!CEL&&cwp)cwp.insertBefore(rh,cwp.firstChild);else h.appendChild(rh);
  var W=Math.max(320,h.offsetWidth),seg=Math.max(1,Math.round(W/215)),sw=W/seg,d="M-4 6";for(var z=0;z<seg;z++){var x0=z*sw;d+=" Q "+(x0+sw/2).toFixed(1)+" 30 "+(x0+sw).toFixed(1)+" 6"}
  h.querySelector(".nav-luces").innerHTML='<svg viewBox="0 0 '+W+' 44" preserveAspectRatio="none"><path d="'+d+'" fill="none" stroke="#1b1320" stroke-width="2"/></svg>';
- var svg=h.querySelector(".nav-luces svg"),p=svg.querySelector("path"),L=p.getTotalLength(),cols=["#ff3b4d","#3ad16f","#ffd23f","#4da3ff","#ff7ad9"];
- var nb=Math.round(W/27);for(var k=1;k<nb;k++){var pt=p.getPointAtLength(L*k/nb),c=cols[k%cols.length];svg.insertAdjacentHTML("beforeend",'<g class="bombi"><rect x="'+(pt.x-2.5)+'" y="'+(pt.y-1)+'" width="5" height="5" rx="1" fill="#2a1838"/><ellipse cx="'+pt.x+'" cy="'+(pt.y+9)+'" rx="4.2" ry="6.5" fill="'+c+'" style="filter:drop-shadow(0 0 4px '+c+')"/></g>')}
+ var svg=h.querySelector(".nav-luces svg"),p=svg.querySelector("path"),L=p.getTotalLength(),nb=Math.round(W/27);
+ for(var k=1;k<nb;k++){var pt=p.getPointAtLength(L*k/nb),c="c"+(k%3+1);svg.insertAdjacentHTML("beforeend",'<g class="bombi"><rect x="'+(pt.x-2.5)+'" y="'+(pt.y-1)+'" width="5" height="5" rx="1" fill="#2a1838"/><ellipse class="'+c+'" cx="'+pt.x+'" cy="'+(pt.y+9)+'" rx="4.2" ry="6.5"/></g>')}
  return true}
-function aplica(){R.dataset.navc=st.c;R.dataset.navv=st.v;R.dataset.navn=st.d.indexOf("n")>-1?"1":"0";R.dataset.navr=st.d.indexOf("r")>-1?"1":"0";R.dataset.navl=st.d.indexOf("l")>-1?"1":"0";
- ponVasitos();if(!ponHero())setTimeout(aplica,250);marca();var u=new URLSearchParams(location.search);u.set("navc",st.c);u.set("navv",st.v);u.set("navd",st.d);history.replaceState(null,"",location.pathname+"?"+u.toString())}
+/* ubica el reno según lo que tiene alrededor (logo en el celular, vasitos en la laptop) */
+function ubica(){if(!CONT)return;var H=CONT.getBoundingClientRect(),rn=CONT.querySelector(".nav-reno"),tr=CONT.querySelector(".nav-trineo");if(!rn)return;
+ tr.style.setProperty("--cw",H.width+"px");tr.style.setProperty("--tw",(CEL?150:220)+"px");tr.style.setProperty("--ty",(CEL?14:24)+"px");
+ var cw=CONT.querySelector(".cup-wrap"),C2=cw?cw.getBoundingClientRect():null,lg=CONT.querySelector(".m-logo-g"),LG=lg?lg.getBoundingClientRect():null,P=rn.offsetParent?rn.offsetParent.getBoundingClientRect():H,s=rn.style;
+ s.setProperty("--rb","0deg");s.setProperty("--hx","0px");s.setProperty("--hy","0px");
+ if(st.r==="1"){
+  if(CEL&&LG&&LG.width){/* celular: sale en diagonal por detrás del logo (arriba a la derecha) */var r=LG.width/2,cx=LG.left+r,cy=LG.top+r,ax=cx+r*.906,ay=cy-r*.423,w=Math.round(LG.width*.27);
+   s.setProperty("--rw",w+"px");s.setProperty("--rx",Math.round(ax-P.left-w*.38)+"px");s.setProperty("--ry",Math.round(ay-P.top-w*1.05)+"px");s.setProperty("--rb","22deg");s.setProperty("--hx",Math.round(-w*.75)+"px");s.setProperty("--hy",Math.round(w*.35)+"px")}
+  else if(C2){/* laptop: sale por el costado izquierdo del vasito de pestañas */var w2=118;s.setProperty("--rw",w2+"px");s.setProperty("--rx",Math.round(C2.left-P.left+30)+"px");s.setProperty("--ry",Math.round(C2.top-P.top+C2.height*.2)+"px");s.setProperty("--rb","-12deg");s.setProperty("--hx",Math.round(w2*.7)+"px");s.setProperty("--hy","0px")}}
+ else if(st.r==="3"&&C2){var w3=CEL?62:110;s.setProperty("--rw",w3+"px");
+  if(CEL){s.setProperty("--rx",Math.round(C2.left-P.left+C2.width/2-w3/2)+"px");s.setProperty("--ry",Math.round(C2.bottom-P.top-w3*1.32-4)+"px")}
+  else{s.setProperty("--rx",Math.round(C2.left-P.left-w3+20)+"px");s.setProperty("--ry",Math.round(C2.bottom-P.top-w3*1.32)+"px")}}}
+function aplica(){R.dataset.navc=st.c;R.dataset.navv=st.v;R.dataset.navn=st.d.indexOf("n")>-1?"1":"0";R.dataset.navl=st.d.indexOf("l")>-1?"1":"0";R.dataset.navr=st.r;
+ ponVasitos();if(!ponHero()){setTimeout(aplica,250);return}ubica();marca();var u=new URLSearchParams(location.search);u.set("navc",st.c);u.set("navv",st.v);u.set("navd",st.d);u.set("navr",st.r);history.replaceState(null,"",location.pathname+"?"+u.toString())}
 R.classList.add("op-on-m");
 var dot=document.createElement("button");dot.type="button";dot.className="op-dot-m";dot.setAttribute("aria-label","Opciones para elegir");dot.textContent="✦";
 var pn=document.createElement("div");pn.className="op-panel-m";pn.setAttribute("role","dialog");pn.setAttribute("aria-label","Opciones para elegir");
 var bt=function(k,arr){return arr.map(function(o){return'<button type="button" data-'+k+'="'+o[0]+'"><b>'+o[0].toUpperCase()+'</b>'+o[1]+'</button>'}).join("")};
-pn.innerHTML='<h4>Opciones para elegir</h4><p>Colores de la portada</p><div class="op-g">'+bt("c",C)+'</div><p>Vasitos</p><div class="op-g">'+bt("v",V)+'</div><p>Detalles (se pueden combinar)</p><div class="op-g">'+bt("d",D)+'</div><small>Toca una opción y la web cambia. Este panel no aparece en la web publicada.</small>';
+pn.innerHTML='<h4>Opciones para elegir</h4><p>Colores de la portada</p><div class="op-g">'+bt("c",C)+'</div><p>Vasitos</p><div class="op-g">'+bt("v",V)+'</div><p>Detalles (se pueden combinar)</p><div class="op-g">'+bt("d",D)+'</div><p>Reno</p><div class="op-g">'+bt("r",RN)+'</div><small>Toca una opción y la web cambia. Este panel no aparece en la web publicada.</small>';
 document.body.appendChild(pn);document.body.appendChild(dot);
-function marca(){pn.querySelectorAll("[data-c]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.c===st.c)});pn.querySelectorAll("[data-v]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.v===st.v)});pn.querySelectorAll("[data-d]").forEach(function(b){b.setAttribute("aria-pressed",st.d.indexOf(b.dataset.d)>-1)})}
+function marca(){pn.querySelectorAll("[data-c]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.c===st.c)});pn.querySelectorAll("[data-v]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.v===st.v)});pn.querySelectorAll("[data-d]").forEach(function(b){b.setAttribute("aria-pressed",st.d.indexOf(b.dataset.d)>-1)});pn.querySelectorAll("[data-r]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.r===st.r)})}
 var ab=true;try{ab=sessionStorage.getItem("op-abierto-m")!=="0"}catch(e){}R.classList.toggle("op-abierto-m",ab);
 dot.onclick=function(){ab=!R.classList.contains("op-abierto-m");R.classList.toggle("op-abierto-m",ab);try{sessionStorage.setItem("op-abierto-m",ab?"1":"0")}catch(e){}};
-pn.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;if(b.dataset.c)st.c=b.dataset.c;if(b.dataset.v)st.v=b.dataset.v;if(b.dataset.d){var x=b.dataset.d;st.d=st.d.indexOf(x)>-1?st.d.replace(x,""):st.d+x}aplica();scrollTo({top:0,behavior:"smooth"})});
-aplica();
+pn.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;if(b.dataset.c)st.c=b.dataset.c;if(b.dataset.v)st.v=b.dataset.v;if(b.dataset.r)st.r=b.dataset.r;if(b.dataset.d){var x=b.dataset.d;st.d=st.d.indexOf(x)>-1?st.d.replace(x,""):st.d+x}aplica();scrollTo({top:0,behavior:"smooth"})});
+aplica();addEventListener("resize",ubica);addEventListener("load",ubica);setInterval(ubica,1500);
 })();</script>
 <!-- OPCIONES-NAVIDAD fin -->
 </body>
