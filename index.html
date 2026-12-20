@@ -3103,41 +3103,12 @@ html:root[data-navc] body .mb-menu a:hover::before,html:root[data-navc] body .mb
 @keyframes navNariz{0%,100%{filter:drop-shadow(0 0 2px #ff2b3d)}50%{filter:drop-shadow(0 0 9px #ff5a6a)}}
 @keyframes navBrilla{0%,100%{opacity:1}50%{opacity:.35}}
 @media (prefers-reduced-motion:reduce){.nav-nieve i,.nav-reno,.nav-reno *,.nav-luces .bombi{animation:none!important}}
-/* PANEL ✦ (celular, tablet y laptop) · OPCIONES-NAVIDAD-PALETA (Henry 20/12/2026: 3 paletas 60-30-10; gorros siempre rojos) */
-.op-panel-m,.op-dot-m{display:none}
-html.op-on-m .op-dot-m{display:grid;position:fixed;left:14px;bottom:calc(118px + env(safe-area-inset-bottom,0px));z-index:2100;width:52px;height:52px;place-items:center;border:3px solid #fff;border-radius:50%;background:linear-gradient(115deg,#ffe066,#ffd23f 45%,#ffab3d);color:#2a1838;font:900 1.35rem/1 var(--body);box-shadow:0 8px 22px -6px rgba(0,0,0,.5);cursor:pointer}
-html.op-on-m.op-abierto-m .op-panel-m{display:block;position:fixed;left:12px;right:12px;bottom:calc(178px + env(safe-area-inset-bottom,0px));z-index:2100;max-height:60vh;overflow:auto;padding:14px;border-radius:20px;background:#fff;color:#2a1838;border:2px solid #2a1838;box-shadow:6px 6px 0 #6d3fa8,0 20px 40px -12px rgba(0,0,0,.45)}
-@media (min-width:761px){
- html.op-on-m .op-dot-m{left:18px;bottom:70px}
- html.op-on-m.op-abierto-m .op-panel-m{right:auto;width:340px;left:18px;bottom:132px;max-height:calc(100vh - 170px)}
-}
-.op-panel-m h4{margin:0 0 8px;font:900 1rem/1.2 var(--body)}
-.op-panel-m p{margin:10px 0 6px;font:800 .68rem/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#6d3fa8}
-.op-panel-m .op-g{display:grid;gap:6px}
-.op-panel-m button{display:flex;align-items:center;gap:8px;width:100%;padding:9px 10px;border:2px solid #e3cffa;border-radius:12px;background:#f7f1fd;color:#2a1838;font:700 .84rem/1.2 var(--body);text-align:left;cursor:pointer}
-.op-panel-m button b{display:grid;place-items:center;width:24px;height:24px;flex:none;border-radius:50%;background:#e3cffa;font-size:.76rem}
-.op-panel-m button i{display:block;font:500 .72rem/1.3 var(--body);font-style:normal;opacity:.8}
-.op-panel-m button em{display:flex;gap:3px;margin-top:5px}.op-panel-m button em s{display:block;height:9px;border-radius:3px;border:1px solid rgba(0,0,0,.15)}
-.op-panel-m button[aria-pressed="true"]{background:#2a1838;color:#fff;border-color:#2a1838}
-.op-panel-m button[aria-pressed="true"] b{background:#ffd23f;color:#2a1838}
-.op-panel-m small{display:block;margin-top:10px;font:500 .72rem/1.35 var(--body);color:#6b5a77}
-/* OPCIONES-NAVIDAD-PALETA fin css del panel */
 /* paletas: 60 % fondo · 30 % blanco nieve · 10 % rojo (gorros, Contáctanos y lo que se toca) */
 html[data-navp="1"]{--g:#5a2f94;--g2:#8a5bc4;--b1:#ff3b4d;--b2:#e9d8ff;--b3:#ffffff}
 html[data-navp][data-navc]:root body .m-logo-g img{box-shadow:0 0 0 calc(var(--lw,300px)*.0275) #fff,0 0 0 calc(var(--lw,300px)*.0275 + 3px) var(--aro,#d62839)}
-/* 2 ESCARCHA DE INVIERNO: 60 blanco hielo · 30 ciruela de la marca · 10 rojo (solo gorros y acentos chicos) */
-html[data-navp="2"]{--tq:#3b2560;--tqA:#4b3077;--tqB:#2f1d4d;--tqD:#24163b;--tqL:#9c84c4;--tqT:#fff;--g:#3b2560;--g2:#6d3fa8;--b1:#e0283c;--b2:#6d3fa8;--b3:#e8b93a;--aro:#3b2560}
-html[data-navp="2"]:root body .m-hero{background:radial-gradient(circle at 50% 40%,#ffffff 0%,#eef0fa 55%,#d9def2 100%)!important}
 /* 3 NOCHE DORADA: 60 noche ciruela casi negra · 30 dorado champaña · 10 rojo (gorros) */
 html[data-navp="3"]{--tq:#e2b85a;--tqA:#f0cd7c;--tqB:#cfa245;--tqD:#a87d2a;--tqL:#ffe7ad;--tqT:#1b1320;--g:#a87d2a;--g2:#e2b85a;--b1:#ff3b4d;--b2:#f0cd7c;--b3:#fff6dd;--aro:#e2b85a}
-html[data-navp="3"]:root body .m-hero{background:radial-gradient(circle at 50% 38%,#3a2648 0%,#1f1428 55%,#0f0a14 100%)!important}
 @media (min-width:761px){
- html[data-navp="2"][data-navc]:root body #inicio{background:radial-gradient(ellipse at 62% 30%,#ffffff 0%,#eef0fa 55%,#d9def2 100%)!important;--ink:#2a1838;--muted:#5d4f6c;color:#2a1838}
- html[data-navp="2"][data-navc]:root body #inicio .shop{color:#2a1838!important}
- html[data-navp="2"][data-navc]:root body #inicio .bub{background:rgba(109,63,168,.14)!important}
- html[data-navp="2"][data-navc]:root body #heroChips li,html[data-navp="2"][data-navc]:root body #heroChips li span,html[data-navp="2"][data-navc]:root body #heroChips a,html[data-navp="2"][data-navc]:root body #heroChips a *{color:#2a1838!important}
- html[data-navp="2"][data-navc]:root body #heroChips .hc-est{color:#3b2560!important}
- html[data-navp="2"][data-navc]:root body #heroChips .hc-sub{color:#5d4f6c!important}
  html[data-navp="3"][data-navc]:root body #heroChips .hc-sub{color:#d9c9a8!important}
  html[data-navp="3"][data-navc]:root body #inicio{background:radial-gradient(ellipse at 62% 30%,#3a2648 0%,#1f1428 55%,#0f0a14 100%)!important;--ink:#fbf3e2;--muted:#d9c9a8;color:#fbf3e2}
  html[data-navp="3"][data-navc]:root body #inicio .shop{color:#f0cd7c!important}
@@ -3147,7 +3118,6 @@ html[data-navp="3"]:root body .m-hero{background:radial-gradient(circle at 50% 3
  html:root[data-navp][data-navc] body nav[aria-label="Secciones"] a:not(.on){color:var(--g)!important;box-shadow:0 0 0 1.5px color-mix(in srgb,var(--g2) 35%,#fff) inset}
  html:root[data-navp="3"][data-navc] body nav[aria-label="Secciones"] a:not(.on){color:#5a3f10!important}
 }
-html[data-navp="2"] .nav-luces svg path{stroke:#3b2560}
 /* GORRO NATURAL (Henry 20/12/2026): puesto SOBRE la tapa como se pone un gorro (la piel abraza la tapa, el sorbete sale por arriba atravesándolo), mismo dibujo que los vasitos: relleno plano, contorno negro y borde blanco de sticker; deja ver pestañas y moño */
 html[data-navv="2"] body .vas .nav-gorro.g-tapa{display:block;position:absolute;z-index:3;pointer-events:none;left:0;top:0;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 5px 4px rgba(0,0,0,.22))}
 html[data-navv="2"] body .vas.v1 .nav-gorro.g-tapa{rotate:5deg;transform-origin:50% 19%}
@@ -3175,7 +3145,7 @@ html[data-navv="2"] body .vas.v2 .nav-gorro.g-tapa{rotate:-5deg;transform-origin
   <div class="mbar" id="mbar">
     <button class="mb-hamb" id="mbHamb" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mbMenu"><span></span><span></span><span></span></button>
     <button class="mb-lupa" id="mbLupa" type="button" aria-label="Buscar producto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
-    <a class="mb-logo" href="#inicio" aria-label="Boba Love, ir al inicio"><img src="fotos/logo-circulo.webp" alt="Boba Love Bubble Tea Shop" width="340" height="340"></a>
+    <a class="mb-logo" href="#inicio" title="Ir al inicio"><img src="fotos/logo-circulo.webp" alt="" width="340" height="340"></a>
     <nav class="mb-menu" id="mbMenu" aria-label="Menú" hidden>
       <a href="#inicio">Inicio</a><a href="#menu">Carta</a><a href="#pedido">Videos</a><a href="#visitanos">Visítanos</a>
     </nav>
@@ -3431,7 +3401,7 @@ var mideBarra=(()=>{const tb=document.querySelector(".topbar"),r=document.docume
   </div>
 </dialog>
 
-<script src="productos-info.js?v=mxwa3khp"></script>
+<script src="productos-info.js?v=mxwao5vh"></script>
 <script>/* datos legales del pie (vienen de NEGOCIO en productos.js); si faltan, no se muestran; el Libro solo aparece si NEGOCIO.libro tiene enlace */
 (()=>{const N=typeof NEGOCIO==="object"?NEGOCIO:{};
  document.querySelectorAll("[data-si]").forEach(el=>{if(!N[el.dataset.si])el.remove()});
@@ -4259,7 +4229,7 @@ var go=function(){var h=document.querySelector(".m-hero");if(!h)return setTimeou
 go()})();</script>
 <!-- PORTADA-LOGO fin -->
 <!-- COOKIES-GA inicio script -->
-<div class="ck" id="avisoCookies" role="dialog" aria-label="Aviso de cookies" hidden><p>Queremos mejorar tu experiencia con cookies de analítica. ¿Nos ayudas? <a href="privacidad.html">Más información</a></p><div class="ck-b"><button type="button" class="ck-no" data-ck="no">No, gracias</button><button type="button" class="ck-si" data-ck="si">Sí, acepto</button></div></div>
+<div class="ck" id="avisoCookies" role="dialog" aria-label="Aviso de cookies" hidden><p>Queremos mejorar tu experiencia con cookies de analítica. ¿Nos ayudas? <a href="privacidad.html">Más información sobre cookies</a></p><div class="ck-b"><button type="button" class="ck-no" data-ck="no">No, gracias</button><button type="button" class="ck-si" data-ck="si">Sí, acepto</button></div></div>
 <script>/* COOKIES + GOOGLE ANALYTICS 4 (G-SCJB1VFJ6B): GA se carga SOLO si la persona acepta; la elección se recuerda en este navegador y se puede cambiar desde "Configurar cookies" del pie (Henry, 01/12/2026) */(function(){
 var ID="G-SCJB1VFJ6B",K="bl-cookies",av=document.getElementById("avisoCookies");if(!av)return;
 function lee(){try{return localStorage.getItem(K)}catch(e){return null}}
@@ -4273,7 +4243,8 @@ document.addEventListener("click",function(e){if(e.target.closest("[data-ck-abri
 <!-- COOKIES-GA fin -->
 <!-- OPCIONES-NAVIDAD inicio script -->
 <script>/* TODOS LOS DISPOSITIVOS · PRUEBA navideña (todo elegido) (Henry, 20/12/2026): PORTADA verde pino fija, RENO fijo "toma su bubble tea", gorro de lana en el sorbete, nieve y luces; ya sin panel ✦. Solo en pruebas: nunca en bobaloveperu.com */(function(){
-var H=location.hostname;if(/(^|\.)bobaloveperu\.com$/.test(H)||H==="webtestblp221026.netlify.app")return;
+/* TEMPORADA (Henry 20/12/2026): la versión navideña se ve hasta el 31/12/2026 23:59 hora de Lima; desde el 01/01/2027 00:00 (UTC−5) la web vuelve SOLA a la versión normal, sin publicar de nuevo. Prueba: ?navidad=0 la apaga */
+if(Date.now()>=Date.parse("2027-01-01T00:00:00-05:00")||/[?&]navidad=0/.test(location.search))return;
 var R=document.documentElement,q=new URLSearchParams(location.search),CEL=matchMedia("(max-width:760px)").matches;
 var st={c:"C",v:"2",d:"nl",r:"1"};
 var gid=0;
@@ -4358,7 +4329,7 @@ function fuegos(){if(matchMedia("(prefers-reduced-motion:reduce)").matches||!CON
  var cx=cv.getContext("2d"),W=0,Hh=0,DPR=Math.min(2,devicePixelRatio||1),ps=[],rk=[],corre=false,visible=true,pend=false,
   claro=false,
   PAL=[];
- function pal(){var L={"1":["#ff3b4d","#ffffff","#c7a3ee","#ff8ac2"],"2":["#e0283c","#6d3fa8","#3b2560","#e8b93a"],"3":["#f0cd7c","#fff6dd","#e2b85a","#ff3b4d"]}[R.dataset.navp]||["#ff3b4d","#ffd23f","#ffffff","#4fd88a","#ff8ac2"];return L[Math.floor(Math.random()*L.length)]}
+ function pal(){var L={"1":["#ff3b4d","#ffffff","#c7a3ee","#ff8ac2"],"3":["#f0cd7c","#fff6dd","#e2b85a","#ff3b4d"]}[R.dataset.navp]||["#ff3b4d","#ffd23f","#ffffff","#4fd88a","#ff8ac2"];return L[Math.floor(Math.random()*L.length)]}
  function mide(){var r=CONT.getBoundingClientRect();W=r.width;Hh=Math.min(r.height,CEL?r.height:innerHeight);cv.style.height=Hh+"px";cv.width=Math.round(W*DPR);cv.height=Math.round(Hh*DPR);cx.setTransform(DPR,0,0,DPR,0,0)}
  mide();addEventListener("resize",mide);
  function A(a,b){return a+Math.random()*(b-a)}
@@ -4392,7 +4363,8 @@ var LW=0;function ponLuces(){var tb=document.querySelector(".topbar");if(!tb)ret
  for(var k=1;k<nb;k++){var pt=p.getPointAtLength(L*k/nb),c="c"+(k%3+1);svg.insertAdjacentHTML("beforeend",'<g class="bombi"><rect x="'+(pt.x-2.5)+'" y="'+(pt.y-1)+'" width="5" height="5" rx="1" fill="#2a1838"/><ellipse class="'+c+'" cx="'+pt.x+'" cy="'+(pt.y+9)+'" rx="4.2" ry="6.5"/></g>')}}
 /* ubica el reno según lo que tiene alrededor (logo y vasitos en el celular, vasitos en la laptop) */
 var SH=0;function ubica(){if(!CONT)return;var rn=CONT.querySelector(".nav-reno");if(!rn)return;
- var cwp=CONT.querySelector(".cup-wrap");if(cwp&&!CEL){cwp.style.scale="none";cwp.style.translate="none"}var C2=cwp?cwp.getBoundingClientRect():null,P=rn.offsetParent?rn.offsetParent.getBoundingClientRect():CONT.getBoundingClientRect(),s=rn.style,w;if(!C2)return;
+ var cwp=CONT.querySelector(".cup-wrap");if(cwp&&!CEL&&scrollY>2&&cwp.style.scale)return;   /* laptop: solo se mide con la página arriba (rolando las medidas salen mal y los vasitos desaparecían) */
+ if(cwp&&!CEL){var sc0=cwp.style.scale,tr0=cwp.style.translate;cwp.style.scale="none";cwp.style.translate="none"}var C2=cwp?cwp.getBoundingClientRect():null,P=rn.offsetParent?rn.offsetParent.getBoundingClientRect():CONT.getBoundingClientRect(),s=rn.style,w;if(!C2)return;
  if(CEL){w=124;s.setProperty("--rw",w+"px");s.setProperty("--rx",Math.round(C2.left-P.left+C2.width/2-w/2)+"px");s.setProperty("--ry",Math.round(C2.bottom-P.top-w*1.25-2)+"px");return}
  /* laptop (Henry 20/12/2026): los 2 vasitos lo MÁS GRANDES posible sin tocar nada en todo el salto: arriba los foquitos de las luces, abajo el arco de la foto (y las letras si quedaran debajo), a la izquierda el reno y a la derecha Contáctanos; 8–16 px libres. Los gorros suben ~12 % del alto al saltar */
  var vs=cwp.querySelectorAll(".vas"),l0=1e9,r0=-1e9;vs.forEach(function(v){var x=C2.left+v.offsetLeft;l0=Math.min(l0,x);r0=Math.max(r0,x+v.offsetWidth)});
@@ -4411,7 +4383,7 @@ var SH=0;function ubica(){if(!CONT)return;var rn=CONT.querySelector(".nav-reno")
  var ajusta=function(zl){var zc=(zl+Rr)/2,Kw=(Rr-zl)/W0,K=Math.min(1.6,Kw),Ab=bot0,vl=zl,i;for(i=0;i<8;i++){vl=zc-W0*K/2;Ab=Math.min(bajo(vl+.08*W0*K,vl+.88*W0*K),AA);if(cR>vl)Ab=Math.min(Ab,cT-8);K=Math.min(1.6,Kw,(Ab-At)/(bot0-top0))}return{K:K,vl:zc-W0*K/2,Ab:Ab}};
  /* pantallas angostas: si la fila de letras deja poco espacio, los vasitos pueden ir sobre ella (sin tocarla) */
  var A1=ajusta(zl),A2=ajusta(hr+12+90+12),Z=A2.K>A1.K*1.05?A2:A1,K=Z.K*1.15,Ab=Z.Ab;vl=Z.vl+W0*Z.K/2-W0*K/2;vl=Math.min(vl,Rr-W0*K);var nb=Ab;   /* Henry 20/12/2026: +15 % con los pies fijos a la altura de "Abierto ahora" */
- cwp.style.transformOrigin="0 0";cwp.style.scale=K.toFixed(3);cwp.style.translate=Math.round(vl-C2.left-(l0-C2.left)*K)+"px "+Math.round(nb-C2.top-(bot0-C2.top)*K)+"px";SH=0;
+ if(!(K>.5&&K<1.9)){cwp.style.scale=sc0;cwp.style.translate=tr0;return}cwp.style.transformOrigin="0 0";cwp.style.scale=K.toFixed(3);cwp.style.translate=Math.round(vl-C2.left-(l0-C2.left)*K)+"px "+Math.round(nb-C2.top-(bot0-C2.top)*K)+"px";SH=0;
  /* reno: centrado en el hueco entre el título y los vasitos */
  var gap=vl-hr;w=Math.round(Math.max(90,Math.min(150,gap-24)));
  s.setProperty("--rw",w+"px");s.setProperty("--rx",Math.round(hr+(gap-w)/2-P.left)+"px");s.setProperty("--ry",Math.round(C2.bottom-P.top-w*1.25)+"px")}
@@ -4428,24 +4400,8 @@ var GA=[];function sincGorros(){if(matchMedia("(prefers-reduced-motion:reduce)")
 (function pestanea(){var r=document.querySelector(".nav-reno");if(r){r.classList.add("parpadea");setTimeout(function(){r.classList.remove("parpadea");if(Math.random()<.25)setTimeout(function(){r.classList.add("parpadea");setTimeout(function(){r.classList.remove("parpadea")},130)},180)},140)}setTimeout(pestanea,1800+Math.random()*3200)})();
 function aplica(){R.dataset.navc=st.c;setTimeout(fuegos,0);R.dataset.navv=st.v;R.dataset.navn=st.d.indexOf("n")>-1?"1":"0";R.dataset.navl=st.d.indexOf("l")>-1?"1":"0";R.dataset.navr=st.r;
  ponVasitos();if(!ponHero()){setTimeout(aplica,250);return}ubica()}
-/* OPCIONES-NAVIDAD-PALETA script: 3 paletas 60-30-10 para que Henry/la jefa elijan (20/12/2026) */
-(function(){var q=new URLSearchParams(location.search).get("navp");R.dataset.navp=/^[123]$/.test(q||"")?q:"1";
-R.classList.add("op-on-m");
-var sw=function(a,b,c){return '<em><s style="width:36px;background:'+a+'"></s><s style="width:18px;background:'+b+'"></s><s style="width:6px;background:'+c+'"></s></em>'};
-var dot=document.createElement("button");dot.type="button";dot.className="op-dot-m";dot.setAttribute("aria-label","Opciones para elegir");dot.textContent="✦";
-var pn=document.createElement("div");pn.className="op-panel-m";pn.setAttribute("role","dialog");pn.setAttribute("aria-label","Opciones para elegir");
-pn.innerHTML='<h4>Opciones para elegir</h4><p>Colores de Navidad (60 · 30 · 10)</p><div class="op-g">'
-+'<button type="button" data-p="1"><b>1</b><span>Noche lila nevada<i>60 lila Boba Love · 30 blanco nieve · 10 rojo (recomendada)</i>'+sw("#5a2f94","#ffffff","#d62839")+'</span></button>'
-+'<button type="button" data-p="2"><b>2</b><span>Escarcha de invierno<i>60 blanco hielo · 30 ciruela Boba Love · 10 rojo (solo gorros)</i>'+sw("#eef0fa","#3b2560","#d62839")+'</span></button>'
-+'<button type="button" data-p="3"><b>3</b><span>Noche dorada<i>60 noche ciruela · 30 dorado champaña · 10 rojo (solo gorros)</i>'+sw("#1f1428","#e2b85a","#d62839")+'</span></button>'
-+'</div><small>Toca una opción y la web cambia. Este panel no aparece en la web publicada.</small>';
-document.body.appendChild(pn);document.body.appendChild(dot);
-function marca(){pn.querySelectorAll("[data-p]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.p===R.dataset.navp)})}
-var ab=true;try{ab=sessionStorage.getItem("op-abierto-m")!=="0"}catch(e){}R.classList.toggle("op-abierto-m",ab);
-dot.onclick=function(){ab=!R.classList.contains("op-abierto-m");R.classList.toggle("op-abierto-m",ab);try{sessionStorage.setItem("op-abierto-m",ab?"1":"0")}catch(e){}};
-pn.addEventListener("click",function(e){var b=e.target.closest("button");if(!b||!b.dataset.p)return;R.dataset.navp=b.dataset.p;marca();var u=new URLSearchParams(location.search);u.set("navp",b.dataset.p);history.replaceState(null,"",location.pathname+"?"+u.toString())});
-marca()})();
-/* OPCIONES-NAVIDAD-PALETA fin script */
+/* PALETA ELEGIDA (Henry 20/12/2026): celular = 1 Noche lila nevada; laptop y tablet = 3 Noche dorada. Panel y opción 2 borrados */
+R.dataset.navp=CEL?"1":"3";
 aplica();addEventListener("resize",ubica);addEventListener("load",ubica);setInterval(ubica,1500);setInterval(sincGorros,700);sincGorros();
 })();</script>
 <!-- OPCIONES-NAVIDAD fin -->
