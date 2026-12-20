@@ -2994,10 +2994,10 @@ html[data-navc="A"]{--sec:#d62839;--sec2:#9e1426;--sec3:#ff6b78;--b1:#ff3b4d;--b
 /* VASITOS · 2 gorro de lana caído (la punta se dobla hacia afuera y el pompón se mece) · 3 gorrito ladeado pequeño. Ambos sobre la tapa, sin tapar ojos, pestañas ni moño */
 .nav-gorro{display:none}
 html[data-navv="2"] body .vas .nav-gorro.g-lana,html[data-navv="3"] body .vas .nav-gorro.g-mini{display:block;position:absolute;z-index:3;pointer-events:none;filter:drop-shadow(0 4px 4px rgba(0,0,0,.25))}
-html[data-navv="2"] body .vas .nav-gorro.g-lana{width:68%;left:20%;top:-9%;rotate:-4deg}
-html[data-navv="2"] body .vas.v1 .nav-gorro.g-lana{scale:-1 1;left:12%;rotate:4deg}
-html[data-navv="3"] body .vas .nav-gorro.g-mini{width:42%;left:48%;top:-11%;rotate:16deg}
-html[data-navv="3"] body .vas.v1 .nav-gorro.g-mini{scale:-1 1;left:10%;rotate:-16deg}
+html[data-navv="2"] body .vas .nav-gorro.g-lana{width:62%;left:30%;top:-8%;rotate:9deg}
+html[data-navv="2"] body .vas.v1 .nav-gorro.g-lana{scale:-1 1;left:8%;rotate:-9deg}
+html[data-navv="3"] body .vas .nav-gorro.g-mini{width:40%;left:54%;top:-10%;rotate:20deg}
+html[data-navv="3"] body .vas.v1 .nav-gorro.g-mini{scale:-1 1;left:6%;rotate:-20deg}
 .nav-gorro .g-punta{transform-box:view-box;transform-origin:var(--po,96px 48px);animation:navPompon 3.2s ease-in-out infinite}
 .nav-gorro.g-mini .g-punta{--po:92px 50px}
 .vas.v2 .nav-gorro .g-punta{animation-delay:-1.4s}
@@ -3043,6 +3043,14 @@ html[data-navr="4"] body .nav-trineo{display:block;position:absolute;left:0;top:
 .nav-trineo .tr-pata{animation:navGalope .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 0}
 .nav-trineo .tr-pata.b{animation-delay:-.25s}
 .nav-trineo .tr-chispa{animation:navBrilla 1s ease-in-out infinite}.nav-trineo .tr-chispa:nth-of-type(2n){animation-delay:-.5s}
+/* BOTONES navideños (Henry 20/12/2026): Contáctanos rojo con ícono blanco (laptop y celular); laptop: Inicio/Carta/Videos/Visítanos blancos con letra lila y el activo rojo */
+html:root[data-navc] body .redes-fab:not(.nv-x) .rf-btn.rf-btn{background:linear-gradient(145deg,#e83a4b,#c81d30)!important;color:#fff!important;border-color:#fff!important}
+html:root[data-navc] body .redes-fab:not(.nv-x) .rf-btn.rf-btn::after{background:#d62839!important}
+@media (min-width:761px){
+ html:root[data-navc] body nav[aria-label="Secciones"] a:not(.on){background:#fff!important;color:#5a2f94!important;box-shadow:0 0 0 1.5px #e3cffa inset}
+ html:root[data-navc] body nav[aria-label="Secciones"] a:not(.on):hover{background:#fff1f2!important;color:#c81d30!important}
+ html:root[data-navc] body nav[aria-label="Secciones"] a.on{background:#d62839!important;color:#fff!important}
+}
 /* panel ✦ (celular, tablet y laptop) */
 html.op-on-m .op-dot-m{display:grid;position:fixed;left:14px;bottom:calc(118px + env(safe-area-inset-bottom,0px));z-index:2100;width:52px;height:52px;place-items:center;border:3px solid #fff;border-radius:50%;background:linear-gradient(115deg,#ffe066,#ffd23f 45%,#ffab3d);color:#2a1838;font:900 1.35rem/1 var(--body);box-shadow:0 8px 22px -6px rgba(0,0,0,.5);cursor:pointer}
 html.op-on-m.op-abierto-m .op-panel-m{display:block;position:fixed;left:12px;right:12px;bottom:calc(178px + env(safe-area-inset-bottom,0px));z-index:2100;max-height:60vh;overflow:auto;padding:14px;border-radius:20px;background:#fff;color:#2a1838;border:2px solid #2a1838;box-shadow:6px 6px 0 #6d3fa8,0 20px 40px -12px rgba(0,0,0,.45)}
@@ -3356,7 +3364,7 @@ var mideBarra=(()=>{const tb=document.querySelector(".topbar"),r=document.docume
   </div>
 </dialog>
 
-<script src="productos-info.js?v=mxw2h2kq"></script>
+<script src="productos-info.js?v=mxw2ygga"></script>
 <script>/* datos legales del pie (vienen de NEGOCIO en productos.js); si faltan, no se muestran; el Libro solo aparece si NEGOCIO.libro tiene enlace */
 (()=>{const N=typeof NEGOCIO==="object"?NEGOCIO:{};
  document.querySelectorAll("[data-si]").forEach(el=>{if(!N[el.dataset.si])el.remove()});
@@ -4296,6 +4304,10 @@ function ubica(){if(!CONT)return;var H=CONT.getBoundingClientRect(),rn=CONT.quer
  else if(st.r==="5"){/* cuelga de las luces */w=CEL?60:96;s.setProperty("--rw",w+"px");s.setProperty("--ry",(CEL?16:22)+"px");
   if(CEL)s.setProperty("--rx",Math.round(H.width-w-12)+"px");
   else if(C2)s.setProperty("--rx",Math.round(C2.left-P.left-w+6)+"px")}}
+/* gorros: cuando los vasitos brindan (fiesta 60–78 %) el gorro se ladea hacia afuera para que no choquen; va sincronizado con la animación del vasito */
+var GA=[];function sincGorros(){document.querySelectorAll(".vas").forEach(function(v,i){var f=v.getAnimations().filter(function(a){return /^fiesta/.test(a.animationName)})[0];if(!f)return;var d=f.effect.getTiming().duration,sg=v.classList.contains("v1")?-1:1;
+ v.querySelectorAll(".nav-gorro").forEach(function(g,j){var k=i*2+j;if(!GA[k]){GA[k]=g.animate([{offset:0,translate:"0 0",transform:"rotate(0)"},{offset:.58,translate:"0 0",transform:"rotate(0)"},{offset:.65,translate:(sg*28)+"% 10%",transform:"rotate("+(sg*24)+"deg)"},{offset:.72,translate:(sg*25)+"% 9%",transform:"rotate("+(sg*20)+"deg)"},{offset:.8,translate:"0 0",transform:"rotate(0)"},{offset:1,translate:"0 0",transform:"rotate(0)"}],{duration:d,iterations:Infinity,easing:"ease-in-out"})}
+  if(Math.abs((GA[k].currentTime||0)%d-(f.currentTime||0)%d)>40)GA[k].currentTime=(f.currentTime||0)%d;f.playState==="paused"?GA[k].pause():GA[k].play()})})}
 /* parpadeo natural (al azar, a veces doble) */
 (function pestanea(){var r=document.querySelector(".nav-reno");if(r){r.classList.add("parpadea");setTimeout(function(){r.classList.remove("parpadea");if(Math.random()<.25)setTimeout(function(){r.classList.add("parpadea");setTimeout(function(){r.classList.remove("parpadea")},130)},180)},140)}setTimeout(pestanea,1800+Math.random()*3200)})();
 function aplica(){R.dataset.navc=st.c;R.dataset.navv=st.v;R.dataset.navn=st.d.indexOf("n")>-1?"1":"0";R.dataset.navl=st.d.indexOf("l")>-1?"1":"0";R.dataset.navr=st.r;
@@ -4310,7 +4322,7 @@ function marca(){pn.querySelectorAll("[data-c]").forEach(function(b){b.setAttrib
 var ab=true;try{ab=sessionStorage.getItem("op-abierto-m")!=="0"}catch(e){}R.classList.toggle("op-abierto-m",ab);
 dot.onclick=function(){ab=!R.classList.contains("op-abierto-m");R.classList.toggle("op-abierto-m",ab);try{sessionStorage.setItem("op-abierto-m",ab?"1":"0")}catch(e){}};
 pn.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;if(b.dataset.c)st.c=b.dataset.c;if(b.dataset.v)st.v=b.dataset.v;if(b.dataset.r)st.r=b.dataset.r;if(b.dataset.d){var x=b.dataset.d;st.d=st.d.indexOf(x)>-1?st.d.replace(x,""):st.d+x}aplica();scrollTo({top:0,behavior:"smooth"})});
-aplica();addEventListener("resize",ubica);addEventListener("load",ubica);setInterval(ubica,1500);
+aplica();addEventListener("resize",ubica);addEventListener("load",ubica);setInterval(ubica,1500);setInterval(sincGorros,700);sincGorros();
 })();</script>
 <!-- OPCIONES-NAVIDAD fin -->
 </body>
