@@ -2981,6 +2981,8 @@ html[data-navc]{--tq:#d62839;--tqA:#e83a4b;--tqB:#c81d30;--tqD:#a8182c;--tqL:#ff
 @media (min-width:761px){html[data-navc="C"]:root body #inicio{background:radial-gradient(ellipse at 62% 30%,#8a5bc4 0%,#5a2f94 52%,#2a1838 100%)!important}}
 html[data-navc="C"]{--sec:#d62839;--sec2:#9e1426;--sec3:#ff6b78;--b1:#ff3b4d;--b2:#ffd23f;--b3:#fff1c4}
 /* laptop: sin las perlas oscuras sueltas de la portada (Henry 20/12/2026) */
+/* laptop: la fila de redes, Ventanilla y horario va alineada bajo el título (a la izquierda) para dejar espacio a los vasitos (Henry 20/12/2026) */
+@media (min-width:761px){html[data-navc]:root body #heroChips{justify-content:flex-start!important}}
 /* laptop: sobre el lila profundo, letras claras (como en modo oscuro) y burbujas/corazones claros, sin bolas oscuras, en modo claro y oscuro */
 @media (min-width:761px){
  html[data-navc="C"]:root body #inicio{--ink:#f3eaf8;--muted:#cdbfd8;--taro:#c7a3ee;--taro-deep:#d9c0f5;--pink:#ffd9ef;color:#f3eaf8}
@@ -3004,7 +3006,7 @@ html[data-navc="C"]{--sec:#d62839;--sec2:#9e1426;--sec3:#ff6b78;--b1:#ff3b4d;--b
 .nav-gorro{display:none}
 html[data-navv="2"] body .vas .nav-gorro.g-lana{display:block;position:absolute;z-index:3;pointer-events:none;filter:drop-shadow(0 4px 4px rgba(0,0,0,.25));width:54%;top:-6%}
 html[data-navv="2"] body .vas.v1 .nav-gorro.g-lana{left:34.4%;rotate:12deg;transform-origin:42.7% 64.6%}
-html[data-navv="2"] body .vas.v2 .nav-gorro.g-lana{left:13.1%;rotate:-3deg;transform-origin:57.3% 64.6%}
+html[data-navv="2"] body .vas.v2 .nav-gorro.g-lana{left:25.6%;rotate:-12deg;transform-origin:57.3% 64.6%}   /* vaso de corbata (Henry 20/12/2026): el gorro va centrado en la punta del sorbete (56,5 % del vaso, igual que el de pestañas) y ladeado como su espejo 
 .nav-gorro .g-punta{transform-box:view-box;transform-origin:var(--po,96px 48px)}
 /* DETALLES · nieve y luces */
 /* nieve en TODA la web (Henry 20/12/2026): capa fija sobre la pantalla, debajo de la barra de arriba; con sombra suave para verse sobre fondos claros */
@@ -3379,7 +3381,7 @@ var mideBarra=(()=>{const tb=document.querySelector(".topbar"),r=document.docume
   </div>
 </dialog>
 
-<script src="productos-info.js?v=mxw7w59y"></script>
+<script src="productos-info.js?v=mxw88jep"></script>
 <script>/* datos legales del pie (vienen de NEGOCIO en productos.js); si faltan, no se muestran; el Libro solo aparece si NEGOCIO.libro tiene enlace */
 (()=>{const N=typeof NEGOCIO==="object"?NEGOCIO:{};
  document.querySelectorAll("[data-si]").forEach(el=>{if(!N[el.dataset.si])el.remove()});
@@ -3972,7 +3974,7 @@ function pos1(){var m=med(),ri=palabra&&palabra.getBoundingClientRect(),abajo=in
  if(shop)abajo=Math.min(abajo,shop.getBoundingClientRect().bottom+scrollY+170);   /* pantallas muy altas (?vista=laptop en celular): no baja hasta la carta */
  var y=abajo-m.o-18;
  if(!der()&&shop&&!(ri&&ri.left>=m.w+24))y=Math.max(y,shop.getBoundingClientRect().bottom+scrollY+10);   /* margen angosto: no tapa las letras */
- var x=10;if(der()){var hh=document.querySelector(".hero-chips .hc-hora"),q=hh&&hh.getBoundingClientRect();x=q&&q.width?Math.round(q.right+scrollX+34+189):innerWidth-260;x=Math.max(10,Math.min(x,innerWidth-m.w-100))}   /* PRUEBA derecha: bajo los vasitos, a la derecha de la píldora */
+ var x=10;if(der()){var hh=document.querySelector(".hero-chips .hc-hora"),q=hh&&hh.getBoundingClientRect();x=q&&q.width&&!document.documentElement.dataset.navc?Math.round(q.right+scrollX+34+189):(document.documentElement.dataset.navc?innerWidth-m.w-100:innerWidth-260);x=Math.max(10,Math.min(x,innerWidth-m.w-100))}   /* PRUEBA derecha: bajo los vasitos, a la derecha de la píldora */
  f.classList.toggle("der",der());f.style.setProperty("--fx",x+"px");f.style.setProperty("--fy",Math.round(y)+"px")}
 /* su sitio para siempre: el espacio oscuro bajo "Bubble Tea Shop", a la izquierda del arco de la foto (el círculo de Henry) */
 function pos2(){var m=med(),rw=win.getBoundingClientRect(),rp=palabra.getBoundingClientRect(),sb=shop?shop.getBoundingClientRect().bottom:rp.bottom;
@@ -4332,14 +4334,20 @@ var LW=0;function ponLuces(){var tb=document.querySelector(".topbar");if(!tb)ret
 var SH=0;function ubica(){if(!CONT)return;var rn=CONT.querySelector(".nav-reno");if(!rn)return;
  var cwp=CONT.querySelector(".cup-wrap");if(cwp&&!CEL){cwp.style.scale="none";cwp.style.translate="none"}var C2=cwp?cwp.getBoundingClientRect():null,P=rn.offsetParent?rn.offsetParent.getBoundingClientRect():CONT.getBoundingClientRect(),s=rn.style,w;if(!C2)return;
  if(CEL){w=124;s.setProperty("--rw",w+"px");s.setProperty("--rx",Math.round(C2.left-P.left+C2.width/2-w/2)+"px");s.setProperty("--ry",Math.round(C2.bottom-P.top-w*1.25-2)+"px");return}
- /* laptop: corre los vasitos a la derecha (sin tocar el botón Contáctanos) y sienta al reno en el hueco que queda junto al título */
+ /* laptop (Henry 20/12/2026): los 2 vasitos lo MÁS GRANDES posible sin tocar nada en todo el salto: arriba los foquitos de las luces, abajo el arco de la foto (y las letras si quedaran debajo), a la izquierda el reno y a la derecha Contáctanos; 8–16 px libres. Los gorros suben ~12 % del alto al saltar */
  var vs=cwp.querySelectorAll(".vas"),l0=1e9,r0=-1e9;vs.forEach(function(v){var x=C2.left+v.offsetLeft;l0=Math.min(l0,x);r0=Math.max(r0,x+v.offsetWidth)});
- var TY=0,fb=document.querySelector(".rf-btn"),fl=fb?fb.getBoundingClientRect().left:innerWidth;SH=Math.max(0,Math.min(90,Math.round(fl-28-r0)));/* laptop (Henry 20/12/2026): los 2 vasitos NO tocan las luces de arriba ni las letras de abajo en ningún momento del salto: se achican lo justo anclados por los pies (los gorros suben ~12 % del alto al saltar) */
- var Hc=C2.height,top0=C2.top-.12*Hc,bot0=C2.top+1.008*Hc,lb=0;document.querySelectorAll(".nav-luces svg *").forEach(function(e){var r=e.getBoundingClientRect();if(r.width)lb=Math.max(lb,r.bottom)});var At=(lb||C2.top)+8,li=document.querySelector("#heroChips li"),Ab=li&&li.getBoundingClientRect().height?li.getBoundingClientRect().top-8:bot0,
-  K=Math.min(1,(Ab-At)/(bot0-top0)),nb=Math.min(bot0,Ab);if(nb-K*(bot0-top0)<At)nb=At+K*(bot0-top0);
- cwp.style.transformOrigin="50% "+Math.round(bot0-C2.top)+"px";cwp.style.scale=K.toFixed(3);cwp.style.translate=SH+"px "+Math.round(nb-bot0)+"px";
- var h1=CONT.querySelector("h1"),hr=h1?h1.getBoundingClientRect().right:l0-160,cxw=C2.left+C2.width/2,gap=cxw+(l0-cxw)*K+SH-hr;w=Math.round(Math.max(112,Math.min(150,gap-30)));
- s.setProperty("--rw",w+"px");s.setProperty("--rx",Math.round(hr+(gap-w)/2-P.left)+"px");s.setProperty("--ry",Math.round(C2.bottom-TY-P.top-w*1.25)+"px")}
+ var TY=0,fb=document.querySelector(".rf-btn"),fl=fb?fb.getBoundingClientRect().left:innerWidth,Rr=fl-16;
+ var Hc=C2.height,top0=C2.top-.12*Hc,bot0=C2.top+1.008*Hc,lb=0;document.querySelectorAll(".nav-luces svg *").forEach(function(e){var r=e.getBoundingClientRect();if(r.width)lb=Math.max(lb,r.bottom)});var At=(lb||C2.top)+8;
+ var h1=CONT.querySelector("h1"),hr=h1?h1.getBoundingClientRect().right:l0-160,Kh=(Rr-(hr+12+96+12))/(r0-l0);
+ var lis=document.querySelectorAll("#heroChips li"),cT=1e9,cR=-1e9;lis.forEach(function(e){var r=e.getBoundingClientRect();if(r.height){cT=Math.min(cT,r.top);cR=Math.max(cR,r.right)}});
+ var wn=document.getElementById("window"),WR=wn?wn.getBoundingClientRect():null,rad=function(p,i,ref){var v=String(p).split(" ")[i]||String(p).split(" ")[0];return v.indexOf("%")>-1?parseFloat(v)/100*ref:parseFloat(v)||0},
+  arco=function(x){if(!WR||!WR.height||x<WR.left||x>WR.right)return 1e9;var cs=getComputedStyle(wn),izq=x<WR.left+WR.width/2,p=izq?cs.borderTopLeftRadius:cs.borderTopRightRadius,rx=rad(p,0,WR.width),ry=rad(p,1,WR.height),d=izq?(WR.left+rx)-x:x-(WR.right-rx);if(d<=0||!rx)return WR.top;d=Math.min(d,rx);return WR.top+ry*(1-Math.sqrt(1-(d/rx)*(d/rx)))};
+ var K=Math.min(1.3,Kh),Ab,vl,i,x;for(i=0;i<4;i++){vl=Rr-(r0-l0)*K;Ab=1e9;for(x=vl;x<=Rr;x+=12)Ab=Math.min(Ab,arco(x));if(Ab>=1e9)Ab=bot0;Ab-=8;if(cR>vl)Ab=Math.min(Ab,cT-8);K=Math.min(1.3,Kh,(Ab-At)/(bot0-top0))}
+ vl=Rr-(r0-l0)*K;var nb=Ab-Math.max(0,(Ab-At)-K*(bot0-top0))/2;
+ cwp.style.transformOrigin="0 0";cwp.style.scale=K.toFixed(3);cwp.style.translate=Math.round(Rr-C2.left-(r0-C2.left)*K)+"px "+Math.round(nb-C2.top-(bot0-C2.top)*K)+"px";SH=0;
+ /* reno: centrado en el hueco entre el título y los vasitos */
+ var gap=vl-hr;w=Math.round(Math.max(90,Math.min(150,gap-24)));
+ s.setProperty("--rw",w+"px");s.setProperty("--rx",Math.round(hr+(gap-w)/2-P.left)+"px");s.setProperty("--ry",Math.round(C2.bottom-P.top-w*1.25)+"px")}
 /* gorros: cuando los vasitos brindan (fiesta 60–78 %) el gorro se ladea hacia afuera para que no choquen; va sincronizado con la animación del vasito */
 var GA=[];function sincGorros(){if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;document.querySelectorAll(".vas").forEach(function(v,i){var f=v.getAnimations().filter(function(a){return /^fiesta/.test(a.animationName)})[0];if(!f)return;var d=f.effect.getTiming().duration,sg=v.classList.contains("v1")?-1:1;
  v.querySelectorAll(".nav-gorro").forEach(function(g,j){var k=i*4+j*2;if(!GA[k]){var b=parseFloat(getComputedStyle(g).rotate)||0,R=function(x){return(b+sg*x)+"deg"},K=function(o,r,sx,sy){return{offset:o,rotate:R(r),transform:"scale("+sx+","+sy+")"}};
