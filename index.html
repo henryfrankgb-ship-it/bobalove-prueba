@@ -3036,6 +3036,10 @@ html:root[data-navc] body .redes-fab:not(.nv-x) .rf-btn.rf-btn::after{background
  html:root[data-navc] body nav[aria-label="Secciones"] a:not(.on):hover{background:#fff1f2!important;color:#c81d30!important}
  html:root[data-navc] body nav[aria-label="Secciones"] a.on{background:#d62839!important;color:#fff!important}
 }
+/* "¡LLÉVAME!" rojo con letra blanca y RAYA DEL PIE rojo → blanco → verde (Henry 20/12/2026) */
+html:root[data-navc] body .fig-vaso .fv-glob{background:#d62839!important;color:#fff!important}
+html:root[data-navc] body footer .foot-der::before{background:linear-gradient(90deg,#d62839,#fff 50%,#2e9c5d)!important}
+@media (min-width:761px){html:root[data-navc] body footer .foot-der{border-image:linear-gradient(#d62839,#fff 50%,#2e9c5d) 1!important}}
 /* MENÚ del celular (Henry 20/12/2026): letras blancas con punto rojo navideño; al tocar, fondo rojo */
 html:root[data-navc] body .mb-menu a{color:#fff!important}
 html:root[data-navc] body .mb-menu a::before{content:"";display:inline-block;width:7px;height:7px;margin:0 10px 0 -17px;border-radius:50%;background:#e8283b;box-shadow:0 0 6px #ff4a5c;vertical-align:.12em}
@@ -3335,7 +3339,7 @@ var mideBarra=(()=>{const tb=document.querySelector(".topbar"),r=document.docume
   </div>
 </dialog>
 
-<script src="productos-info.js?v=mxw3mhmv"></script>
+<script src="productos-info.js?v=mxw3qmef"></script>
 <script>/* datos legales del pie (vienen de NEGOCIO en productos.js); si faltan, no se muestran; el Libro solo aparece si NEGOCIO.libro tiene enlace */
 (()=>{const N=typeof NEGOCIO==="object"?NEGOCIO:{};
  document.querySelectorAll("[data-si]").forEach(el=>{if(!N[el.dataset.si])el.remove()});
